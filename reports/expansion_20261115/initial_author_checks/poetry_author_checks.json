@@ -1,0 +1,12 @@
+{
+  "question_ids": 25,
+  "normalized_prompts": 25,
+  "original_poems": 9,
+  "duplicates_with_previous_8848": 0,
+  "position_counts": {
+    "1": 9,
+    "2": 8,
+    "0": 8
+  },
+  "sha256": "1e861d5d01b625dbf2a0042066b28dee2b667b2f41a813de6869a424ce951717"
+}

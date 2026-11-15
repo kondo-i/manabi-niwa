@@ -1,20 +1,52 @@
+"""Read published assets and compare them to the promoted, committed source."""
 from pathlib import Path
-import hashlib,json,subprocess,concurrent.futures
-base='https://kondo-study-lab.vast-stone-7426.chatgpt.site'
-local=Path('/workspace/manabi-site/dist');out=Path('/workspace/manabi-delivery/live-20261114');out.mkdir(exist_ok=True)
-files=['index.html','release.json','data/catalog.json','app.js','content.js','data/packs/repair-science-g3-buoyancy-p1.json','data/packs/repair-math-g2-boxplots-p1.json','data/packs/japanese-g2-auxiliary-context-balance-001.json','data/figures/buoyancy-forces.svg','data/figures/boxplot-reading.svg','data/figures/boxplot-scores.svg','data/figures/boxplot-waiting.svg','data/figures/boxplot-same.svg']
-def check(f):
- p=out/f;p.parent.mkdir(parents=True,exist_ok=True)
- subprocess.run(['curl','-fsSL','--compressed','--max-time','30',base+'/'+f,'-o',str(p)],check=True)
- expected=hashlib.sha256((local/f).read_bytes()).hexdigest();actual=hashlib.sha256(p.read_bytes()).hexdigest()
- assert actual==expected,f
- return {'file':f,'sha256':actual,'matches_promoted_source':True}
-with concurrent.futures.ThreadPoolExecutor(max_workers=4) as x:results=list(x.map(check,files))
-c=json.loads((out/'data/catalog.json').read_text());release=json.loads((out/'release.json').read_text())
-assert len(c['units'])==347 and len(c['examSections'])==276 and release['unique_questions']==8848
-for uid in ['repair-science-g3-buoyancy','repair-math-g2-boxplots']:
- s=next(s for s in c['examSections'] if s['id']==uid)
- assert len(s['ids'])==25
-report={'url':base,'status':'verified by native deployment and HTTP file reads','version_number':25,'site_source_sha':'2514cc015ebe4cf38775e08cf2a01174666a4b40','curriculum_source_sha':'387e03a7518a0ab6c0af780464bdc4942e4d71cd','regular_units':347,'exam_sections':276,'question_ids':8848,'files_verified':results,'browser_qa':False,'iphone_qa':False}
-(out/'live_verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-print(json.dumps({k:v for k,v in report.items() if k!='files_verified'},ensure_ascii=False))
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import subprocess
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--local',type=Path,required=True)
+    p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--version',type=int,required=True)
+    p.add_argument('--site-source-sha',required=True)
+    p.add_argument('--url',default='https://kondo-study-lab.vast-stone-7426.chatgpt.site')
+    p.add_argument('--corrections',type=Path)
+    args=p.parse_args()
+    local=args.local.resolve();out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)
+    release=json.loads((local/'release.json').read_text())
+    catalog=json.loads((local/'data/catalog.json').read_text())
+    patched={q['id'] for q in json.loads(args.corrections.read_text())} if args.corrections else set()
+    files={'index.html','release.json','data/catalog.json','app.js','content.js'}
+    for unit in catalog['units']:
+        for pack in unit['packs']:
+            qs=json.loads((local/pack['file']).read_text())
+            if unit['id'].startswith('expand-') or any(q['id'] in patched for q in qs):
+                files.add(pack['file'])
+                files.update(q['figure']['src'] for q in qs if q.get('figure'))
+    def check(f):
+        dest=out/f;dest.parent.mkdir(parents=True,exist_ok=True)
+        subprocess.run(['curl','-fsSL','--compressed','--max-time','30',args.url+'/'+f,'-o',str(dest)],check=True)
+        expected=hashlib.sha256((local/f).read_bytes()).hexdigest()
+        actual=hashlib.sha256(dest.read_bytes()).hexdigest()
+        assert expected==actual,f
+        return {'file':f,'sha256':actual,'matches_promoted_source':True}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        results=list(pool.map(check,sorted(files)))
+    actual=json.loads((out/'data/catalog.json').read_text())
+    assert len(actual['units'])==release['regular_units']
+    assert len(actual['examSections'])==release['exam_sections']
+    assert json.loads((out/'release.json').read_text())==release
+    report={'url':args.url,'status':'verified by native publication and HTTP reads',
+            'version_number':args.version,'site_source_sha':args.site_source_sha,
+            'curriculum_source_sha':release['curriculum_source_sha'],
+            'regular_units':release['regular_units'],'exam_sections':release['exam_sections'],
+            'question_ids':release['unique_questions'],'files_verified':results,
+            'browser_qa':False,'iphone_qa':False}
+    (out/'live_verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps({k:v for k,v in report.items() if k!='files_verified'},ensure_ascii=False))
+
+if __name__=='__main__':main()

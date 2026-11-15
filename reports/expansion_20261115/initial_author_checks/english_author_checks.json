@@ -1,0 +1,24 @@
+[
+  {
+    "file": "english_reading_g1.json",
+    "count": 25,
+    "distinct_prompts": 25,
+    "positions": {
+      "0": 9,
+      "1": 8,
+      "2": 8
+    },
+    "sha256": "99b7a49a2ff222f7a8b58ba61869c08533f7b3fbca26cb4bfc88559149132f51"
+  },
+  {
+    "file": "english_participles.json",
+    "count": 25,
+    "distinct_prompts": 25,
+    "positions": {
+      "0": 9,
+      "1": 8,
+      "2": 8
+    },
+    "sha256": "a622c589cef6d78b434c2092327a870a48094e93f1ebd5970ae64406f44633eb"
+  }
+]

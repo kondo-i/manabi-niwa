@@ -1,0 +1,193 @@
+{
+  "uniqueQuestions": 8998,
+  "priorQuestionsPreserved": 8817,
+  "questionsClarified": 0,
+  "questionsWithReviewedChoices": 31,
+  "newUniquePromptQuestions": 150,
+  "audioFiles": 75,
+  "practiceStarts": 706,
+  "examStarts": 564,
+  "regular25": 353,
+  "exam25": 282,
+  "gradeSubject": [
+    {
+      "grade": 1,
+      "subject": "science",
+      "regular": 36,
+      "exam": 23
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "regular": 32,
+      "exam": 19
+    },
+    {
+      "grade": 1,
+      "subject": "english",
+      "regular": 29,
+      "exam": 21
+    },
+    {
+      "grade": 1,
+      "subject": "japanese",
+      "regular": 29,
+      "exam": 26
+    },
+    {
+      "grade": 1,
+      "subject": "social",
+      "regular": 21,
+      "exam": 16
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "regular": 25,
+      "exam": 19
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "regular": 17,
+      "exam": 15
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "regular": 16,
+      "exam": 14
+    },
+    {
+      "grade": 2,
+      "subject": "japanese",
+      "regular": 42,
+      "exam": 40
+    },
+    {
+      "grade": 2,
+      "subject": "social",
+      "regular": 19,
+      "exam": 17
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "regular": 25,
+      "exam": 22
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "regular": 17,
+      "exam": 15
+    },
+    {
+      "grade": 3,
+      "subject": "english",
+      "regular": 18,
+      "exam": 14
+    },
+    {
+      "grade": 3,
+      "subject": "japanese",
+      "regular": 12,
+      "exam": 11
+    },
+    {
+      "grade": 3,
+      "subject": "social",
+      "regular": 15,
+      "exam": 10
+    }
+  ],
+  "completedG3ScienceRuns": [
+    {
+      "mode": "practice",
+      "score": 25
+    },
+    {
+      "mode": "exam",
+      "score": 25,
+      "distribution": [
+        8,
+        8,
+        9
+      ]
+    }
+  ],
+  "completedPublicationRuns": [
+    {
+      "unit": "repair-science-g3-buoyancy",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "repair-math-g2-boxplots",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "expand-japanese-g1-poetry",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "expand-english-g1-reading",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "expand-english-g3-participles",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "expand-science-g2-heat",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "expand-social-g3-consumers",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    },
+    {
+      "unit": "expand-math-g2-probability",
+      "practiceScore": 25,
+      "mixedExamScore": 25,
+      "distribution": [
+        12,
+        13
+      ]
+    }
+  ]
+}

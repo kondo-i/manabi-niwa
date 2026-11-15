@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="270" viewBox="0 0 350 270" role="img" aria-labelledby="title desc">
+<title id="title">公平な硬貨を独立に2回投げる樹形図</title>
+<desc id="desc">1回目は表と裏の2枝、それぞれから2回目の表と裏に分かれる。表表・表裏・裏表・裏裏の4通り。各枝の確率は1/2、各末端の確率は1/4。</desc>
+<rect width="350" height="270" fill="#fff"/>
+<g font-family="sans-serif" font-size="16" fill="#24324f">
+<text x="12" y="24">1回目</text><text x="124" y="24">2回目</text><text x="250" y="24">出方</text>
+</g>
+<g stroke="#718596" stroke-width="2" fill="none">
+<path d="M28 143L110 82M28 143L110 205M145 82L225 51M145 82L225 113M145 205L225 174M145 205L225 236"/>
+</g>
+<g font-family="sans-serif" font-size="16" fill="#24324f">
+<text x="8" y="149">始</text>
+<text x="112" y="88">表</text><text x="112" y="211">裏</text>
+<text x="228" y="57">表</text><text x="228" y="119">裏</text><text x="228" y="180">表</text><text x="228" y="242">裏</text>
+<text x="258" y="57">表表</text><text x="258" y="119">表裏</text><text x="258" y="180">裏表</text><text x="258" y="242">裏裏</text>
+<text x="51" y="99">1/2</text><text x="51" y="201">1/2</text>
+<text x="166" y="54">1/2</text><text x="166" y="121">1/2</text><text x="166" y="177">1/2</text><text x="166" y="244">1/2</text>
+<text x="306" y="57">1/4</text><text x="306" y="119">1/4</text><text x="306" y="180">1/4</text><text x="306" y="242">1/4</text>
+</g>
+</svg>

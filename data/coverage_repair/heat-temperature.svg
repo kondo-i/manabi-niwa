@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="290" viewBox="0 0 350 290" role="img" aria-labelledby="title desc">
+<title id="title">反応AとBの温度変化</title>
+<desc id="desc">学習用の温度変化。横軸は時間0〜4分、縦軸は温度10〜30℃。Aは橙の実線で20、24、28、26、23℃、Bは青の破線で20、16、12、15、18℃。室温20℃。</desc>
+<rect width="350" height="290" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#24324f">
+<text x="10" y="20" font-size="16">反応A・Bの温度変化</text>
+<text x="215" y="21" fill="#ad4b14">A 実線</text><text x="280" y="21" fill="#245eaa">B 破線</text>
+<text x="6" y="42">温度(℃)</text><text x="155" y="282">時間(分)</text>
+</g>
+<g stroke="#ddd" stroke-width="1"><path d="M50 50H310M50 95H310M50 140H310M50 185H310M50 230H310M115 50V245M180 50V245M245 50V245M310 50V245"/></g>
+<path d="M50 45V245H320" stroke="#333" stroke-width="2" fill="none"/>
+<g font-family="sans-serif" font-size="14" fill="#24324f" text-anchor="middle">
+<text x="35" y="55">30</text><text x="35" y="100">25</text><text x="35" y="145">20</text><text x="35" y="190">15</text><text x="35" y="235">10</text>
+<text x="50" y="263">0</text><text x="115" y="263">1</text><text x="180" y="263">2</text><text x="245" y="263">3</text><text x="310" y="263">4</text>
+</g>
+<path d="M50 140L115 104L180 68L245 86L310 113" stroke="#ad4b14" stroke-width="3" fill="none"/>
+<path d="M50 140L115 176L180 212L245 185L310 158" stroke="#245eaa" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<g fill="#ad4b14"><circle cx="50" cy="140" r="3"/><circle cx="115" cy="104" r="3"/><circle cx="180" cy="68" r="3"/><circle cx="245" cy="86" r="3"/><circle cx="310" cy="113" r="3"/></g>
+<g fill="#245eaa"><circle cx="50" cy="140" r="3"/><circle cx="115" cy="176" r="3"/><circle cx="180" cy="212" r="3"/><circle cx="245" cy="185" r="3"/><circle cx="310" cy="158" r="3"/></g>
+</svg>

@@ -38,6 +38,20 @@ def apply_publication_corrections(dist, catalog):
     assert found == set(patches), 'Missing question for publication correction'
 
 
+def apply_reviewed_choices(dist, catalog, bank):
+    patches = {q['id']:q for q in read_json(ROOT / 'data/coverage_repair/choice_review_corrections.json')}
+    assert set(patches) <= set(bank)
+    for qid, patch in patches.items():
+        bank[qid].update(patch)
+    for unit in catalog['units']:
+        for pack in unit['packs']:
+            path = dist / pack['file']
+            rows = read_json(path)
+            if any(q['id'] in patches for q in rows):
+                write_json(path, [bank[q['id']] for q in rows])
+                pack['revision'] = digest(path.read_bytes())[:12]
+
+
 def add_reviewed_material(dist, catalog, bank, existing, sections):
     """Add bounded, source-reviewed supplements; keep original item IDs intact."""
     materials = [
@@ -53,6 +67,12 @@ def add_reviewed_material(dist, catalog, bank, existing, sections):
          '力と運動', '水圧・浮力の実験'),
         ('math_boxplots.json', 'repair-math-g2-boxplots', 2, 'math',
          'データの活用', '箱ひげ図の読み取りと比較'),
+        ('japanese_poetry.json', 'expand-japanese-g1-poetry', 1, 'japanese', '読解', '詩の表現と根拠のある読み取り'),
+        ('english_reading_g1.json', 'expand-english-g1-reading', 1, 'english', '読解', '短文・案内・対話の読み取り'),
+        ('english_participles.json', 'expand-english-g3-participles', 3, 'english', '分詞', '過去分詞による名詞の修飾'),
+        ('science_heat.json', 'expand-science-g2-heat', 2, 'science', '化学変化と原子・分子', '化学変化と熱・発熱と吸熱'),
+        ('social_consumers.json', 'expand-social-g3-consumers', 3, 'social', '経済と暮らし', '消費者と契約・権利と責任'),
+        ('math_probability.json', 'expand-math-g2-probability', 2, 'math', '確率', '樹形図と二段階の確率'),
     ]
     descriptions = {
         'repair-math-g1-primes': '素数の意味、素因数分解の手順、誤りの直し方と活用を練習する25問。',
@@ -61,6 +81,12 @@ def add_reviewed_material(dist, catalog, bank, existing, sections):
         'repair-japanese-g2-conjugation': '動詞・形容詞・形容動詞の活用を、文脈と接続から確かめる25問。',
         'repair-science-g3-buoyancy': '水中での力やばねばかりの記録から、水圧と浮力を考える25問。',
         'repair-math-g2-boxplots': '実際の箱ひげ図から中央値や散らばりを読み、資料から言えることを比べる25問。',
+        'expand-japanese-g1-poetry': '独自の短い詩を読み、表現の効果と根拠を確かめる25問。',
+        'expand-english-g1-reading': '短文・予定・掲示・対話から、必要な情報や理由を読み取る25問。',
+        'expand-english-g3-participles': '現在分詞との意味の違いや文脈から、過去分詞による修飾を考える25問。',
+        'expand-science-g2-heat': '温度の記録や比較実験から、発熱・吸熱と熱の移り方を考える25問。',
+        'expand-social-g3-consumers': '売買の合意や広告・制度の条件を読み、消費者の権利と責任を考える25問。',
+        'expand-math-g2-probability': '樹形図や場合の数から、二段階の試行の確率を理由とともに求める25問。',
     }
     for filename, uid, grade, subject, chapter, title in materials:
         questions = read_json(ROOT / 'data/coverage_repair' / filename)
@@ -302,6 +328,7 @@ def main():
         sections.append(section(uid, int(grade), subject, chapter, title, ids, [uid], 'new'))
         existing[uid] = [bank[qid] for qid in ids]
     add_reviewed_material(dist, catalog, bank, existing, sections)
+    apply_reviewed_choices(dist, catalog, bank)
     unit_counts = {u['id']:len(existing[u['id']]) for u in catalog['units']}
     assert min(len({prompt_key(q['prompt']) for q in existing[u['id']]}) for u in catalog['units']) >= MINIMUM
     assert all(len({prompt_key(bank[qid]['prompt']) for qid in s['ids']}) >= MINIMUM for s in sections)

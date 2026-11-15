@@ -1,0 +1,187 @@
+[
+  {
+    "id": "EX-ENG3P-005",
+    "before": {
+      "id": "EX-ENG3P-005",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "「ケンが撮った写真」を表しているものは？ 写真を撮った人はケンである。",
+      "choices": [
+        "pictures taking Ken",
+        "Ken taken by pictures",
+        "pictures taken by Ken"
+      ],
+      "answer": 2,
+      "explanation": "写真は撮られる側なのでtaken、ケンは撮る人なのでby Kenで表す。takingでは写真が撮る側になり、意図した意味にならない。",
+      "status": "prototype",
+      "learningContent": "主客の意味と不規則過去分詞"
+    },
+    "after": {
+      "id": "EX-ENG3P-005",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "「ケンが撮った写真」を表しているものは？ 写真を撮った人はケンである。",
+      "choices": [
+        "pictures taking Ken",
+        "pictures taken for Ken",
+        "pictures taken by Ken"
+      ],
+      "answer": 2,
+      "explanation": "写真は撮られる側なのでtaken、ケンは撮る人なのでby Kenで表す。takingでは写真が撮る側になる。for Kenはケンのために撮ったことを示し、撮影者がケンとは限らない。",
+      "status": "prototype",
+      "learningContent": "主客の意味と不規則過去分詞"
+    }
+  },
+  {
+    "id": "EX-ENG3P-007",
+    "before": {
+      "id": "EX-ENG3P-007",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "This is a song. It was written by my sister.\n二文を一文にする。過去分詞でsongを説明し、関係代名詞は使わない。正しい文は？",
+      "choices": [
+        "This is a song writing by my sister.",
+        "This is a song written by my sister.",
+        "This is written a song by my sister."
+      ],
+      "answer": 1,
+      "explanation": "songの後にwritten by my sisterを置き、姉または妹が書いた歌と説明する。writtenの前へwasを残すと、名詞の後ろのまとまりが別の文になってしまう。",
+      "status": "prototype",
+      "learningContent": "二文を後置修飾で結合"
+    },
+    "after": {
+      "id": "EX-ENG3P-007",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "This is a song. It was written by my sister.\n二文を一文にする。過去分詞でsongを説明し、関係代名詞は使わない。正しい文は？",
+      "choices": [
+        "This is a song writing by my sister.",
+        "This is a song written by my sister.",
+        "This is written a song by my sister."
+      ],
+      "answer": 1,
+      "explanation": "songの後にwritten by my sisterを置き、姉または妹が書いた歌と説明する。この一文では、関係代名詞を使わずにsongの後へwas writtenを続けることはできない。名詞を説明するwritten by my sisterと、文の動詞isを区別しよう。",
+      "status": "prototype",
+      "learningContent": "二文を後置修飾で結合"
+    }
+  },
+  {
+    "id": "EX-ENG3P-016",
+    "before": {
+      "id": "EX-ENG3P-016",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "books written by Aya と books read by Aya の違いとして正しい説明は？",
+      "choices": [
+        "前はアヤが読んだ本、後はアヤが書いた本",
+        "前はアヤが書いた本、後はアヤが読んだ本",
+        "どちらもアヤが買った本"
+      ],
+      "answer": 1,
+      "explanation": "writtenはwriteの過去分詞、readはここではreadの過去分詞。どちらもbooksを説明するが、本とアヤの関わり方が異なる。buyの意味は示していない。",
+      "status": "prototype",
+      "learningContent": "似た構造の動作の違い"
+    },
+    "after": {
+      "id": "EX-ENG3P-016",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "books written by Aya と books read by Aya の違いとして正しい説明は？\nここでは、どちらもアヤがすでに終えた行動を表しているものとする。",
+      "choices": [
+        "前はアヤが読んだ本、後はアヤが書いた本",
+        "前はアヤが書いた本、後はアヤが読んだ本",
+        "どちらもアヤが買った本"
+      ],
+      "answer": 1,
+      "explanation": "writtenはwriteの過去分詞、readはここではreadの過去分詞。前はアヤが書いた本、後はアヤが読んだ本という関わり方を表す。行動が終わったという時の解釈は設問の条件による。過去分詞という形だけで、文全体の時制は決まらない。",
+      "status": "prototype",
+      "learningContent": "似た構造の動作の違い"
+    }
+  },
+  {
+    "id": "EX-ENG3P-017",
+    "before": {
+      "id": "EX-ENG3P-017",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "The book given by Ken is on the table.\nこの一文だけでは分からないことは？",
+      "choices": [
+        "その本を贈ったのが誰か",
+        "ケンがその本を誰に贈ったか",
+        "その本がどこにあるか"
+      ],
+      "answer": 1,
+      "explanation": "by Kenから贈った人、on the tableから現在の場所は分かる。しかし受け取った人は書かれていない。文にない情報を補わないようにしよう。",
+      "status": "prototype",
+      "learningContent": "後置修飾から言える情報の限界"
+    },
+    "after": {
+      "id": "EX-ENG3P-017",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "The book given by Ken is on the table.\nこの一文だけでは分からないことは？",
+      "choices": [
+        "その本を渡したのが誰か",
+        "ケンがその本を誰に渡したか",
+        "その本がどこにあるか"
+      ],
+      "answer": 1,
+      "explanation": "by Kenから渡した人、on the tableから現在の場所は分かる。しかし受け取った人は書かれていない。giveを「贈る」とだけ限定せず、文にない受取人や目的を補わないようにしよう。",
+      "status": "prototype",
+      "learningContent": "後置修飾から言える情報の限界"
+    }
+  },
+  {
+    "id": "EX-ENG3P-023",
+    "before": {
+      "id": "EX-ENG3P-023",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "Please use the door marked EXIT.\n指示に合う行動は？\n語注：marked＝印が付けられた、EXIT＝出口",
+      "choices": [
+        "EXITと表示されたドアを使う",
+        "今ドアにEXITの印を書き込む",
+        "EXITという名前の人にドアを作ってもらう"
+      ],
+      "answer": 0,
+      "explanation": "marked EXITはdoorを後ろから説明する。指示の動詞はuseで、印を付ける作業を頼んでいるのではない。",
+      "status": "prototype",
+      "learningContent": "掲示の指示と修飾内容を区別"
+    },
+    "after": {
+      "id": "EX-ENG3P-023",
+      "unitId": "expand-english-g3-participles",
+      "grade": 3,
+      "subject": "english",
+      "type": "choice",
+      "prompt": "Please use the door marked EXIT.\n指示に合う行動は？\n語注：marked＝印が付けられた、EXIT＝出口",
+      "choices": [
+        "EXITと表示されたドアを使う",
+        "今ドアにEXITの印を書き込む",
+        "EXITと表示されていないドアを使う"
+      ],
+      "answer": 0,
+      "explanation": "marked EXITはdoorを後ろから説明する。指示の動詞はuseで、印を付ける作業を頼んでいるのではない。",
+      "status": "prototype",
+      "learningContent": "掲示の指示と修飾内容を区別"
+    }
+  }
+]

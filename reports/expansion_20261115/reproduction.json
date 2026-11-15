@@ -1,0 +1,50 @@
+{
+  "baseline_curriculum_sha": "ff549b7124b21c3360d4c989018b0b21f737f6be",
+  "baseline_bank_questions": 8848,
+  "new_questions": 150,
+  "changed_existing": 31,
+  "deleted": 0,
+  "new_question_ids_reviewed": 150,
+  "existing_question_ids_reviewed": 31,
+  "review_change_counts_new": {
+    "poetry_review_changes.json": 3,
+    "english_review_changes.json": 5,
+    "heat_review_changes.json": 18,
+    "consumers_changes.json": 19
+  },
+  "probability_changed_new_ids": [
+    "EX-MATH2P-004",
+    "EX-MATH2P-012",
+    "EX-MATH2P-025"
+  ],
+  "total_new_ids_improved_in_review": 48,
+  "source_sha256": {
+    "data/coverage_repair/answer_clarifications.json": "96607692bf8749e6d6112fd3fce949bcb172d76f5b2d57966ca109182ead4f99",
+    "data/coverage_repair/boxplot-reading.svg": "a1f5407455edbcbd22c58ca25bf5cc920f41735e32355997d3dc14015e5c7db8",
+    "data/coverage_repair/boxplot-same.svg": "bfb99f498996eab4c1eb769f78088a175bb6e7f665120aec10e8e629a7225fbc",
+    "data/coverage_repair/boxplot-scores.svg": "9e4507eae3be3491e198c44713b224320738e892fde073a7012f4bc2b238ad00",
+    "data/coverage_repair/boxplot-waiting.svg": "6a814bdaaca7f0a7a1db6e2ed9dd8774ea4bad3892983114c23d7dc171cb8671",
+    "data/coverage_repair/buoyancy-forces.svg": "5400f8a8bfb3a1816493b5590b17497874ecfd43de9930872be720b7c04f6be2",
+    "data/coverage_repair/choice_review_corrections.json": "3ac26a60bd9147d10acae57848dbf491ae378a498cef8b86ce6f33aad970e41a",
+    "data/coverage_repair/english_obligation.json": "b9c53242bb69d7bc7763d2aceb901eed66f10a55e3376ff0d9ae421bfbc02274",
+    "data/coverage_repair/english_participles.json": "000a206991636dc6fe20ef78b950cb100faf4c8e6fc498317f00791124b991df",
+    "data/coverage_repair/english_reading_g1.json": "99b7a49a2ff222f7a8b58ba61869c08533f7b3fbca26cb4bfc88559149132f51",
+    "data/coverage_repair/heat-temperature.svg": "86420b693c8475912deafb477ed1f645033250a03df5baed456924a5b426ab6b",
+    "data/coverage_repair/japanese_conjugation.json": "ea49fd27d5dc97ecad0d92e883ad4c0eecfd801b22789a740242b05c89e9ffdb",
+    "data/coverage_repair/japanese_poetry.json": "55c8ff318ca523c00c2b182a68d972ebb2166bb7b2dcef242b791bb1f8fd0223",
+    "data/coverage_repair/math_boxplots.json": "2569d68e7dd5218a1f32a0d7f55d0970ca7401ff43ae24dcc21e9356025ee270",
+    "data/coverage_repair/math_primes.json": "0d133a2d0a1fe44c32d5625a78d4bb8cbb4cb084b004b3bf458d410f84f77d63",
+    "data/coverage_repair/math_probability.json": "91affe27bb9460365e762b480c3d16282dd0841ea01e17958a2752a1481f16fb",
+    "data/coverage_repair/motion-distance.svg": "bec3a81b470eaf81c0e10987c5c57d290fee1702d3868d65b9fce0889c6d81f3",
+    "data/coverage_repair/probability-two-coins.svg": "2eade005fee43b9d80ff54c3565e819a4428cd11ccb17f907fc1fc320ed59e40",
+    "data/coverage_repair/science_buoyancy.json": "e3348ee056253763108d3f1770486961caae9eee628e6485782fb88eb18ed318",
+    "data/coverage_repair/science_heat.json": "8df78faa35b775da46e1deba463799bdc7b212e9428655997b15f7bc1c2ad7b0",
+    "data/coverage_repair/science_material.json": "3a8bb7133e3b42d3bdf89d07e6d9c791f77955d993ffb5ea5608dd625738cdbe",
+    "data/coverage_repair/social_consumers.json": "c50f381bc3b0b8c05c46451abf0862d92138387c056ca525d388bd319dd23685"
+  },
+  "vocabulary_sha": "733c50ca5d46aea2b5367a90f8f06e62d23b746e",
+  "vocabulary_sha256": "f84a54070d254a16a35416a58ef8a5111df12e739e0d3972fa8988ad8436749a",
+  "browser_qa_this_release": false,
+  "iphone_qa": false,
+  "site_source_helper": "not installed; use stdin-only in-memory credential Git fallback as in previous publication"
+}

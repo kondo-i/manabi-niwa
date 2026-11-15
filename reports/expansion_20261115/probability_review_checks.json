@@ -1,0 +1,52 @@
+{
+  "review_date": "2026-11-15",
+  "questions": 25,
+  "numeric_answers_independently_enumerated": {
+    "EX-MATH2P-001": "1/4",
+    "EX-MATH2P-002": "1/2",
+    "EX-MATH2P-003": "3/4",
+    "EX-MATH2P-005": "1/4",
+    "EX-MATH2P-006": "1/6",
+    "EX-MATH2P-007": "1/12",
+    "EX-MATH2P-008": "1/6",
+    "EX-MATH2P-009": "3/4",
+    "EX-MATH2P-010": "11/36",
+    "EX-MATH2P-011": "1/3",
+    "EX-MATH2P-012": "2/3",
+    "EX-MATH2P-013": "2/3",
+    "EX-MATH2P-014": "1/2",
+    "EX-MATH2P-017": "0",
+    "EX-MATH2P-018": "7/12",
+    "EX-MATH2P-020": "2/9",
+    "EX-MATH2P-022": "1/2"
+  },
+  "concept_answers_checked": {
+    "EX-MATH2P-004": "表と裏が1回ずつの種類には、順序の違う2通りが含まれる",
+    "EX-MATH2P-015": "Aは4/9、Bは1/3で、Aの方が大きい",
+    "EX-MATH2P-016": "AさんもBさんも1/3",
+    "EX-MATH2P-019": "1回の赤と青が同じ起こりやすさではない",
+    "EX-MATH2P-021": "和2は1通り、和7は6通りで、11種類は等確率ではない",
+    "EX-MATH2P-023": "AさんもBさんも1/6",
+    "EX-MATH2P-024": "戻すなら1/4、戻さないなら0なので決まらない",
+    "EX-MATH2P-025": "2回とも表の組が、必ずちょうど1組あるとは限らない"
+  },
+  "additional_results": {
+    "replacement_RR": "4/9",
+    "without_replacement_RR": "1/3",
+    "A_wins": "1/3",
+    "B_wins": "1/3",
+    "no_HH_in_4_groups": "81/256",
+    "exactly_one_HH_in_4_groups": "27/64"
+  },
+  "svg_branch_segments": 6,
+  "svg_leaves": 4,
+  "duplicates_with_8848": 0,
+  "correct_position_counts": {
+    "0": 9,
+    "1": 8,
+    "2": 8
+  },
+  "json_sha256": "91affe27bb9460365e762b480c3d16282dd0841ea01e17958a2752a1481f16fb",
+  "svg_sha256": "2eade005fee43b9d80ff54c3565e819a4428cd11ccb17f907fc1fc320ed59e40",
+  "browser_used": false
+}

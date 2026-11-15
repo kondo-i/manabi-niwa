@@ -1,0 +1,452 @@
+[
+  {
+    "id": "EX-JPN1P-001",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「朝の窓」】\n窓を開ける\n冷たい空気が頬に触れる\n遠い踏切の音が\n朝を告げる\n\n【問い】「冷たい空気が頬に触れる」で特に表している感覚は？",
+    "choices": [
+      "鼻でにおいを感じる感覚",
+      "肌で冷たさを感じる感覚",
+      "耳で音を聞く感覚"
+    ],
+    "answer": 1,
+    "explanation": "「冷たい」「頬に触れる」が、肌で感じる空気の冷たさを表す。感覚を読むときは、どの体の部分に、何がどう感じられるかを本文で確かめよう。",
+    "status": "prototype",
+    "learningContent": "感覚と根拠・触覚",
+    "poemId": "window"
+  },
+  {
+    "id": "EX-JPN1P-002",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「朝の窓」】\n窓を開ける\n冷たい空気が頬に触れる\n遠い踏切の音が\n朝を告げる\n\n【問い】耳で聞こえるものを描いている語句はどれ？",
+    "choices": [
+      "冷たい空気",
+      "開けた窓",
+      "遠い踏切の音"
+    ],
+    "answer": 2,
+    "explanation": "「踏切の音」は聴覚に結び付く。「空気」はここでは冷たさ、「窓」は物として描かれる。音を表す語がどこにあるかを確かめよう。",
+    "status": "prototype",
+    "learningContent": "感覚と根拠・聴覚",
+    "poemId": "window"
+  },
+  {
+    "id": "EX-JPN1P-003",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「朝の窓」】\n窓を開ける\n冷たい空気が頬に触れる\n遠い踏切の音が\n朝を告げる\n\n【問い】この詩の本文だけでは確かめられないことは？",
+    "choices": [
+      "気温が具体的に何度だったか",
+      "空気を冷たく感じていること",
+      "踏切の音が遠くから聞こえること"
+    ],
+    "answer": 0,
+    "explanation": "本文は空気を「冷たい」と表し、踏切の音を「遠い」と描くが、気温の数値は示していない。感じ方と、測定した具体的な数値を区別して読もう。",
+    "status": "prototype",
+    "learningContent": "描写から断定できる範囲",
+    "poemId": "window"
+  },
+  {
+    "id": "EX-JPN1P-004",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「雨あがり」】\n水たまりは\n小さな鏡\nしゃがむぼくの顔と\n切れた雲を映している\n\n【問い】「水たまりは／小さな鏡」では「ようだ」などを使わず、別の物にたとえている。この比喩の種類は？",
+    "choices": [
+      "直喩",
+      "隠喩",
+      "反復"
+    ],
+    "answer": 1,
+    "explanation": "「鏡のようだ」とはせず、水たまりをそのまま「鏡」と表す比喩が隠喩。「ようだ」などでたとえを明示する直喩や、言葉を繰り返す反復と区別しよう。",
+    "status": "prototype",
+    "learningContent": "隠喩の特徴",
+    "poemId": "puddle"
+  },
+  {
+    "id": "EX-JPN1P-005",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「雨あがり」】\n水たまりは\n小さな鏡\nしゃがむぼくの顔と\n切れた雲を映している\n\n【問い】この詩で、水たまりを鏡にたとえる根拠となる共通点は？",
+    "choices": [
+      "四角い枠に囲まれる点",
+      "自ら光を出して輝く点",
+      "ものの姿を映す点"
+    ],
+    "answer": 2,
+    "explanation": "直後に顔と雲を「映している」とあるので、水たまりと鏡の共通点は姿を映すこと。たとえの意味は、近くの具体的な描写を根拠に考えよう。",
+    "status": "prototype",
+    "learningContent": "比喩の共通点と本文根拠",
+    "poemId": "puddle"
+  },
+  {
+    "id": "EX-JPN1P-006",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「雨あがり」】\n水たまりは\n小さな鏡\nしゃがむぼくの顔と\n切れた雲を映している\n\n【問い】詩の中の「ぼく」について、本文からいえることは？",
+    "choices": [
+      "水たまりに顔を映している語り手である",
+      "詩の実際の作者と同じ人物だと確定できる",
+      "この詩を読んでいる読者を直接指している"
+    ],
+    "answer": 0,
+    "explanation": "「しゃがむぼくの顔」を水たまりが映していると描かれている。「ぼく」は詩の中で語る人物であり、この本文だけで実際の作者や読者と同一だと決めることはできない。",
+    "status": "prototype",
+    "learningContent": "語り手と作者・読者の区別",
+    "poemId": "puddle"
+  },
+  {
+    "id": "EX-JPN1P-007",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「坂道」】\nあと一歩\nあと一歩\n坂の上から\n海のにおい\n\n【問い】同じ「あと一歩」を続けて二度置く表現技法は？",
+    "choices": [
+      "体言止め",
+      "反復",
+      "倒置"
+    ],
+    "answer": 1,
+    "explanation": "同じ言葉を繰り返す反復。ここでは「あと一歩」が二度続く。表現技法を選ぶ前に、実際にどの言葉がどう配置されているかを確かめよう。",
+    "status": "prototype",
+    "learningContent": "反復の特徴",
+    "poemId": "hill"
+  },
+  {
+    "id": "EX-JPN1P-008",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「坂道」】\nあと一歩\nあと一歩\n坂の上から\n海のにおい\n\n【問い】「あと一歩」を一度だけでなく二度続けることで、特に強まるものは？",
+    "choices": [
+      "歩みをやめて引き返す命令",
+      "すでに着いた場所の正確な地名",
+      "一歩ずつ進もうとする調子"
+    ],
+    "answer": 2,
+    "explanation": "「あと一歩」という同じ短い言葉を重ねることで、一歩ずつ進もうとする調子が強まる。本文に引き返す命令や地名はない。繰り返した部分の意味とリズムを合わせて考えよう。",
+    "status": "prototype",
+    "learningContent": "反復の効果",
+    "poemId": "hill"
+  },
+  {
+    "id": "EX-JPN1P-009",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「坂道」】\nあと一歩\nあと一歩\n坂の上から\n海のにおい\n\n【問い】「あと一歩」を二度続けていることだけを根拠に、「坂の上まで必ずあと二歩だ」と決められる？",
+    "choices": [
+      "決められない。言葉を二度繰り返すことと、実際の歩数は別である",
+      "決められる。言葉を二度繰り返せば、残りの歩数も必ず二歩になる",
+      "決められる。詩は四行なので、二歩進むことを二回示している"
+    ],
+    "answer": 0,
+    "explanation": "「あと一歩」が二度続いても、繰り返しの回数が実際の残りの歩数になるわけではない。ここでは、一歩ずつ進もうとする調子を重ねている。詩にある数をすべて無視するのではなく、その数や反復が何を表しているかを本文に即して考えよう。",
+    "status": "prototype",
+    "learningContent": "表現と数量情報の区別",
+    "poemId": "hill"
+  },
+  {
+    "id": "EX-JPN1P-010",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「冬の駅」】\nホームには白い息\n列車の中にはほどけたえり巻き\n外では肩をすくめ\n中では肩を下ろす\n\n【問い】題名の「冬」に関わる、寒さを想像する手がかりの組は？",
+    "choices": [
+      "「ホーム」と「列車」",
+      "「白い息」と「えり巻き」",
+      "「外」と「中」"
+    ],
+    "answer": 1,
+    "explanation": "白い息やえり巻きは寒さを想像する具体的な手がかりになる。ホームや列車は場所・乗り物、外と中は位置の区別で、それだけで寒さを表す語ではない。季節の読みは題名と具体的な描写を結び付けよう。",
+    "status": "prototype",
+    "learningContent": "題名と情景の根拠",
+    "poemId": "station"
+  },
+  {
+    "id": "EX-JPN1P-011",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「冬の駅」】\nホームには白い息\n列車の中にはほどけたえり巻き\n外では肩をすくめ\n中では肩を下ろす\n\n【問い】列車の中の、衣類の状態を描いている語句は？",
+    "choices": [
+      "ホームには白い息",
+      "外では肩をすくめ",
+      "ほどけたえり巻き"
+    ],
+    "answer": 2,
+    "explanation": "「列車の中にはほどけたえり巻き」が、衣類であるえり巻きの状態を描く。「白い息」はホームの描写、「肩をすくめ」は外の姿勢。本文だけでは、えり巻きがいつほどけたかまでは決められない。場所と対象、描かれた状態を対応させて読もう。",
+    "status": "prototype",
+    "learningContent": "場所と描写の対応",
+    "poemId": "station"
+  },
+  {
+    "id": "EX-JPN1P-012",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「冬の駅」】\nホームには白い息\n列車の中にはほどけたえり巻き\n外では肩をすくめ\n中では肩を下ろす\n\n【問い】外と中の姿勢の違いを、本文どおりにまとめたものは？",
+    "choices": [
+      "外では肩をすくめ、中では肩を下ろしている",
+      "外では肩を下ろし、中では肩をすくめている",
+      "外でも中でも、同じように肩をすくめている"
+    ],
+    "answer": 0,
+    "explanation": "最後の二行を対応させると、外は「すくめ」、中は「下ろす」。外と中を並べ、体の様子の違いを対比している。どちらの動作がどの場所かを逆にしないようにしよう。",
+    "status": "prototype",
+    "learningContent": "対比と具体的な姿勢",
+    "poemId": "station"
+  },
+  {
+    "id": "EX-JPN1P-013",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「風の庭」】\n風が木の枝を起こす\n葉がいっせいに手を振る\n窓辺のぼくも\n小さく手を振る\n\n【問い】「葉がいっせいに手を振る」のように、人でないものを人の動作にたとえる表現は？",
+    "choices": [
+      "体言止め",
+      "擬人法",
+      "倒置"
+    ],
+    "answer": 1,
+    "explanation": "葉を人に見立てて「手を振る」と表しているので擬人法。実際の葉の動きに人の動作を重ねることで、生き生きした様子を想像させる。何を人に見立てたかも確かめよう。",
+    "status": "prototype",
+    "learningContent": "擬人法の特徴",
+    "poemId": "wind"
+  },
+  {
+    "id": "EX-JPN1P-014",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「風の庭」】\n風が木の枝を起こす\n葉がいっせいに手を振る\n窓辺のぼくも\n小さく手を振る\n\n【問い】「葉がいっせいに手を振る」を比喩として読むとき、最も近い実際の様子は？",
+    "choices": [
+      "木の葉に本物の人間の手が生えている",
+      "葉がすべて枝を離れて地面へ落ちている",
+      "風を受けた葉が揺れている"
+    ],
+    "answer": 2,
+    "explanation": "前の行で風が枝に働きかけ、葉が「手を振る」と描かれる。風による揺れを人の手の動きに見立てたもの。比喩を文字どおりの体の変化や、本文にない落葉と取り違えないようにしよう。",
+    "status": "prototype",
+    "learningContent": "擬人表現の言い換え",
+    "poemId": "wind"
+  },
+  {
+    "id": "EX-JPN1P-015",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「風の庭」】\n風が木の枝を起こす\n葉がいっせいに手を振る\n窓辺のぼくも\n小さく手を振る\n\n【問い】「窓辺のぼくも」の「も」が結び付けている動作の組は？",
+    "choices": [
+      "葉が手を振ることと、ぼくが手を振ること",
+      "風が枝を起こすことと、ぼくが眠りから起きること",
+      "葉が地面へ落ちることと、ぼくが窓を閉めること"
+    ],
+    "answer": 0,
+    "explanation": "「葉が…手を振る」に続き「ぼくも…手を振る」とある。「も」は葉とぼくに共通する動作をつなぐ。眠りから起きることや窓を閉めることは本文にない。",
+    "status": "prototype",
+    "learningContent": "助詞と描写のつながり",
+    "poemId": "wind"
+  },
+  {
+    "id": "EX-JPN1P-016",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「放課後」】\nひとり分の足音が\n長い廊下を渡る\n遠くで時計が\nかちりと鳴る\n\n【問い】廊下の静けさを読み取る根拠として、本文に合うものは？",
+    "choices": [
+      "大勢の話し声が重なっていると描かれている",
+      "一人分の足音や遠い時計の小さな音が描かれている",
+      "雨の激しさが数字で示されている"
+    ],
+    "answer": 1,
+    "explanation": "足音と遠い時計の音に注意が向けられ、その音が目立つ静かな廊下を想像できる。大勢の声や雨の数値は書かれていない。想像を支える具体的な叙述を挙げよう。",
+    "status": "prototype",
+    "learningContent": "静けさの根拠を挙げる",
+    "poemId": "hall"
+  },
+  {
+    "id": "EX-JPN1P-017",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「放課後」】\nひとり分の足音が\n長い廊下を渡る\n遠くで時計が\nかちりと鳴る\n\n【問い】時計の音を「かちり」と表した効果に最も合うものは？",
+    "choices": [
+      "大勢の声が長く重なる感じを伝える",
+      "音が全く鳴っていないことを示す",
+      "小さく、短く鳴る音の感じを伝える"
+    ],
+    "answer": 2,
+    "explanation": "「かちり」は硬い物が小さく短く鳴る感じを伝える擬音語。時計が「鳴る」とあるので、完全な無音という意味ではない。音を表す語と前後の動作を一緒に読もう。",
+    "status": "prototype",
+    "learningContent": "擬音語と表現効果",
+    "poemId": "hall"
+  },
+  {
+    "id": "EX-JPN1P-018",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「放課後」】\nひとり分の足音が\n長い廊下を渡る\n遠くで時計が\nかちりと鳴る\n\n【問い】「ひとり分の足音」から、本文に即していえることは？",
+    "choices": [
+      "この場面では一人分の足音が描かれている",
+      "学校全体に人が一人しかいないと確定できる",
+      "語り手が学校で最も孤独だと確定できる"
+    ],
+    "answer": 0,
+    "explanation": "書かれているのはこの場面の足音であり、学校全体の人数や他人と比べた孤独の程度ではない。描写された範囲を越えて断定しないようにしよう。",
+    "status": "prototype",
+    "learningContent": "描写と過剰な断定の区別",
+    "poemId": "hall"
+  },
+  {
+    "id": "EX-JPN1P-019",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「届けたい」】\n届けたい\n海の向こうの君に\nこの小さな歌を\n\n【問い】述語「届けたい」を先に置き、その後に相手や届ける物を示す、通常の語順を入れ替えた表現は？",
+    "choices": [
+      "反復",
+      "倒置",
+      "体言止め"
+    ],
+    "answer": 1,
+    "explanation": "述語を文末に置くと「海の向こうの君に、この小さな歌を届けたい」となる。詩では「届けたい」を先頭へ出しているので倒置。「届けたい」という思いを先に示す配置に着目しよう。",
+    "status": "prototype",
+    "learningContent": "倒置の特徴",
+    "poemId": "song"
+  },
+  {
+    "id": "EX-JPN1P-020",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「届けたい」】\n届けたい\n海の向こうの君に\nこの小さな歌を\n\n【問い】この詩の内容を変えずに、述語を文の終わりに置いたものは？",
+    "choices": [
+      "海の向こうの君が、この小さな歌を届けた。",
+      "海の向こうの君には、この歌を届けたくない。",
+      "海の向こうの君に、この小さな歌を届けたい。"
+    ],
+    "answer": 2,
+    "explanation": "元の詩は、語り手が君へ歌を届けたいと願う内容。述語を最後に移しても、相手・物・願いを保つ。主語を君に替えたり、否定に替えたりすると内容が変わる。",
+    "status": "prototype",
+    "learningContent": "倒置を通常語順へ戻す",
+    "poemId": "song"
+  },
+  {
+    "id": "EX-JPN1P-021",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「届けたい」】\n届けたい\n海の向こうの君に\nこの小さな歌を\n\n【問い】歌を届けたい相手を示している語句は？",
+    "choices": [
+      "海の向こうの君に",
+      "この小さな歌を",
+      "届けたい"
+    ],
+    "answer": 0,
+    "explanation": "「君に」が届け先の相手を示し、「海の向こうの」がその君のいる場所を説明する。「歌を」は届ける物、「届けたい」は願い。語句が文の中で何を表すかを区別しよう。",
+    "status": "prototype",
+    "learningContent": "相手・対象・願いの区別",
+    "poemId": "song"
+  },
+  {
+    "id": "EX-JPN1P-022",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「夏の川」】\n石をよけ\n草をよけ\n川は光を運んでいく\n岸には動かぬ古い橋\n\n【問い】最初の二行「石をよけ／草をよけ」の形について、本文に合う説明は？",
+    "choices": [
+      "一行目を疑問、二行目を命令にしている",
+      "「〜をよけ」という同じ形を並べている",
+      "一つの物に別々の二つの名前を付けている"
+    ],
+    "answer": 1,
+    "explanation": "「石をよけ」と「草をよけ」は「〜をよけ」という同じ形を並べ、流れの動きを重ねて描く。疑問や命令の文ではない。繰り返す語と、入れ替わる語の両方を見よう。",
+    "status": "prototype",
+    "learningContent": "並行する形と反復",
+    "poemId": "river"
+  },
+  {
+    "id": "EX-JPN1P-023",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「夏の川」】\n石をよけ\n草をよけ\n川は光を運んでいく\n岸には動かぬ古い橋\n\n【問い】動きと静止を対照させている組は？",
+    "choices": [
+      "止まっている川と、走っていく橋",
+      "姿を消してしまう川と橋",
+      "光を運ぶ川と、動かぬ橋"
+    ],
+    "answer": 2,
+    "explanation": "川は「運んでいく」と動きを、橋は「動かぬ」と静止を表す。反対の状態を並べる対照を読み取るには、それぞれの対象と動きを表す語を対応させよう。",
+    "status": "prototype",
+    "learningContent": "動静の対照",
+    "poemId": "river"
+  },
+  {
+    "id": "EX-JPN1P-024",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「夏の川」】\n石をよけ\n草をよけ\n川は光を運んでいく\n岸には動かぬ古い橋\n\n【問い】「川は光を運んでいく」を比喩として読むとき、最も近い情景は？",
+    "choices": [
+      "川面の光が流れに沿って動いて見える",
+      "光が箱に詰められて船で運ばれている",
+      "川全体が一つの電灯に作り替えられている"
+    ],
+    "answer": 0,
+    "explanation": "水面に見える光の動きを、川が光を運ぶように表している。本文に光の箱や電灯の工事はない。比喩が、目に見えるどんな様子を生き生きと表すか考えよう。",
+    "status": "prototype",
+    "learningContent": "比喩と視覚的な情景",
+    "poemId": "river"
+  },
+  {
+    "id": "EX-JPN1P-025",
+    "unitId": "expand-japanese-g1-poetry",
+    "grade": 1,
+    "subject": "japanese",
+    "type": "choice",
+    "prompt": "【創作詩「川辺」】\n夕焼けの川辺に残る\n一つの赤い自転車\n\n【問い】最後を名詞「自転車」で結んでいる、この表現技法は？",
+    "choices": [
+      "反復",
+      "体言止め",
+      "倒置"
+    ],
+    "answer": 1,
+    "explanation": "文の最後を名詞などの体言で終える表現が体言止め。ここでは「自転車」で終えている。同じ語を繰り返しておらず、語順を逆転させた形でもない。",
+    "status": "prototype",
+    "learningContent": "体言止めの特徴",
+    "poemId": "bicycle"
+  }
+]

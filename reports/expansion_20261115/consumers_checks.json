@@ -1,0 +1,751 @@
+{
+  "date": "2026-11-15",
+  "file": "data/coverage_repair/social_consumers.json",
+  "question_count": 25,
+  "distinct_normalized_prompts": 25,
+  "duplicate_choices": 0,
+  "answer_position_counts": {
+    "0": 9,
+    "1": 8,
+    "2": 8
+  },
+  "length_screen_before_second_pass": {
+    "correct_unique_longest_count": 12,
+    "correct_unique_longest_ids": [
+      "EX-SOC3C-004",
+      "EX-SOC3C-009",
+      "EX-SOC3C-010",
+      "EX-SOC3C-012",
+      "EX-SOC3C-015",
+      "EX-SOC3C-016",
+      "EX-SOC3C-017",
+      "EX-SOC3C-021",
+      "EX-SOC3C-022",
+      "EX-SOC3C-023",
+      "EX-SOC3C-024",
+      "EX-SOC3C-025"
+    ],
+    "details": [
+      {
+        "id": "EX-SOC3C-001",
+        "lengths": [
+          30,
+          30,
+          32
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-002",
+        "lengths": [
+          26,
+          27,
+          27
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-003",
+        "lengths": [
+          25,
+          28,
+          25
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-004",
+        "lengths": [
+          31,
+          29,
+          30
+        ],
+        "answer": 0,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-005",
+        "lengths": [
+          26,
+          26,
+          25
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-006",
+        "lengths": [
+          2,
+          2,
+          2
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-007",
+        "lengths": [
+          6,
+          6,
+          6
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-008",
+        "lengths": [
+          25,
+          23,
+          24
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-009",
+        "lengths": [
+          28,
+          27,
+          30
+        ],
+        "answer": 2,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-010",
+        "lengths": [
+          31,
+          29,
+          26
+        ],
+        "answer": 0,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-011",
+        "lengths": [
+          3,
+          3,
+          3
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-012",
+        "lengths": [
+          27,
+          26,
+          31
+        ],
+        "answer": 2,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-013",
+        "lengths": [
+          7,
+          7,
+          7
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-014",
+        "lengths": [
+          34,
+          29,
+          31
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-015",
+        "lengths": [
+          28,
+          27,
+          32
+        ],
+        "answer": 2,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-016",
+        "lengths": [
+          43,
+          36,
+          35
+        ],
+        "answer": 0,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-017",
+        "lengths": [
+          33,
+          38,
+          32
+        ],
+        "answer": 1,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-018",
+        "lengths": [
+          6,
+          6,
+          6
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-019",
+        "lengths": [
+          37,
+          33,
+          38
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-020",
+        "lengths": [
+          26,
+          22,
+          25
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-021",
+        "lengths": [
+          37,
+          34,
+          40
+        ],
+        "answer": 2,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-022",
+        "lengths": [
+          33,
+          30,
+          30
+        ],
+        "answer": 0,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-023",
+        "lengths": [
+          4,
+          6,
+          5
+        ],
+        "answer": 1,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-024",
+        "lengths": [
+          32,
+          34,
+          38
+        ],
+        "answer": 2,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-025",
+        "lengths": [
+          35,
+          27,
+          28
+        ],
+        "answer": 0,
+        "correct_unique_longest": true
+      }
+    ]
+  },
+  "length_screen_after_second_pass": {
+    "correct_unique_longest_count": 1,
+    "correct_unique_longest_ids": [
+      "EX-SOC3C-023"
+    ],
+    "details": [
+      {
+        "id": "EX-SOC3C-001",
+        "lengths": [
+          30,
+          30,
+          32
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-002",
+        "lengths": [
+          26,
+          27,
+          27
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-003",
+        "lengths": [
+          25,
+          29,
+          25
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-004",
+        "lengths": [
+          26,
+          27,
+          28
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-005",
+        "lengths": [
+          26,
+          26,
+          28
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-006",
+        "lengths": [
+          2,
+          2,
+          2
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-007",
+        "lengths": [
+          6,
+          6,
+          6
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-008",
+        "lengths": [
+          22,
+          22,
+          25
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-009",
+        "lengths": [
+          29,
+          25,
+          28
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-010",
+        "lengths": [
+          26,
+          28,
+          27
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-011",
+        "lengths": [
+          3,
+          3,
+          3
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-012",
+        "lengths": [
+          29,
+          30,
+          30
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-013",
+        "lengths": [
+          7,
+          7,
+          7
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-014",
+        "lengths": [
+          36,
+          34,
+          37
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-015",
+        "lengths": [
+          32,
+          31,
+          31
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-016",
+        "lengths": [
+          31,
+          32,
+          32
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-017",
+        "lengths": [
+          37,
+          35,
+          36
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-018",
+        "lengths": [
+          6,
+          6,
+          6
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-019",
+        "lengths": [
+          37,
+          35,
+          39
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-020",
+        "lengths": [
+          25,
+          22,
+          24
+        ],
+        "answer": 1,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-021",
+        "lengths": [
+          31,
+          28,
+          30
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-022",
+        "lengths": [
+          31,
+          33,
+          31
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-023",
+        "lengths": [
+          4,
+          6,
+          5
+        ],
+        "answer": 1,
+        "correct_unique_longest": true
+      },
+      {
+        "id": "EX-SOC3C-024",
+        "lengths": [
+          24,
+          24,
+          24
+        ],
+        "answer": 2,
+        "correct_unique_longest": false
+      },
+      {
+        "id": "EX-SOC3C-025",
+        "lengths": [
+          35,
+          36,
+          34
+        ],
+        "answer": 0,
+        "correct_unique_longest": false
+      }
+    ]
+  },
+  "second_pass_changed_ids": [
+    "EX-SOC3C-003",
+    "EX-SOC3C-004",
+    "EX-SOC3C-005",
+    "EX-SOC3C-008",
+    "EX-SOC3C-009",
+    "EX-SOC3C-010",
+    "EX-SOC3C-012",
+    "EX-SOC3C-014",
+    "EX-SOC3C-015",
+    "EX-SOC3C-016",
+    "EX-SOC3C-017",
+    "EX-SOC3C-019",
+    "EX-SOC3C-020",
+    "EX-SOC3C-021",
+    "EX-SOC3C-022",
+    "EX-SOC3C-024",
+    "EX-SOC3C-025"
+  ],
+  "changed_ids_from_author": [
+    "EX-SOC3C-003",
+    "EX-SOC3C-004",
+    "EX-SOC3C-005",
+    "EX-SOC3C-008",
+    "EX-SOC3C-009",
+    "EX-SOC3C-010",
+    "EX-SOC3C-012",
+    "EX-SOC3C-013",
+    "EX-SOC3C-014",
+    "EX-SOC3C-015",
+    "EX-SOC3C-016",
+    "EX-SOC3C-017",
+    "EX-SOC3C-018",
+    "EX-SOC3C-019",
+    "EX-SOC3C-020",
+    "EX-SOC3C-021",
+    "EX-SOC3C-022",
+    "EX-SOC3C-024",
+    "EX-SOC3C-025"
+  ],
+  "data_sha256": "c50f381bc3b0b8c05c46451abf0862d92138387c056ca525d388bd319dd23685",
+  "manual_review": "設問・全選択肢・正答・解説を全25問再読。一意性は長さ統計とは別に判定。",
+  "arithmetic_cross_checks": {
+    "006_totals_yen": [
+      3300,
+      3200,
+      3500
+    ],
+    "007_six_payments_yen": 8000,
+    "018_receipt_day_inclusive_dates": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "per_id_final_manual_review": [
+    {
+      "id": "EX-SOC3C-001",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-002",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-003",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-004",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-005",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-006",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-007",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-008",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-009",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-010",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-011",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-012",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-013",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-014",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-015",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-016",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-017",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-018",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-019",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-020",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-021",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-022",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-023",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-024",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    },
+    {
+      "id": "EX-SOC3C-025",
+      "verdict": "採用可（今回確認した範囲）",
+      "all_choices_and_explanation_reread": true,
+      "correct_answer_index_preserved": true
+    }
+  ]
+}

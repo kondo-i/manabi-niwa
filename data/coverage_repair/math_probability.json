@@ -1,0 +1,447 @@
+[
+  {
+    "id": "EX-MATH2P-001",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "図のように、公平な硬貨を独立に2回投げる。2回とも表になる確率は？",
+    "choices": [
+      "1/4",
+      "1/2",
+      "1/3"
+    ],
+    "answer": 0,
+    "explanation": "順番を区別した出方は表表・表裏・裏表・裏裏の4通りで、どれも同様に確からしい。2回とも表は表表の1通りなので1/4。表裏と裏表を別々に数えよう。",
+    "status": "prototype",
+    "learningContent": "樹形図と等確率な全事象",
+    "figure": {
+      "src": "data/figures/probability-two-coins.svg",
+      "alt": "公平な硬貨を独立に2回投げる樹形図。1回目は表・裏の2枝。それぞれから2回目の表・裏へ分かれる。末端は表表・表裏・裏表・裏裏の4通りで、それぞれの確率は1/4。各枝の確率は1/2。"
+    }
+  },
+  {
+    "id": "EX-MATH2P-002",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "図のように、公平な硬貨を独立に2回投げる。表がちょうど1回出る確率は？",
+    "choices": [
+      "3/4",
+      "1/2",
+      "1/4"
+    ],
+    "answer": 1,
+    "explanation": "表がちょうど1回なのは表裏・裏表の2通り。4通りのうち2通りなので2/4＝1/2。「ちょうど1回」には表表を含めない。",
+    "status": "prototype",
+    "learningContent": "ちょうど1回と順序",
+    "figure": {
+      "src": "data/figures/probability-two-coins.svg",
+      "alt": "公平な硬貨を独立に2回投げる樹形図。1回目は表・裏の2枝。それぞれから2回目の表・裏へ分かれる。末端は表表・表裏・裏表・裏裏の4通りで、それぞれの確率は1/4。各枝の確率は1/2。"
+    }
+  },
+  {
+    "id": "EX-MATH2P-003",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "図のように、公平な硬貨を独立に2回投げる。少なくとも1回表が出る確率は？",
+    "choices": [
+      "1/4",
+      "1/2",
+      "3/4"
+    ],
+    "answer": 2,
+    "explanation": "「少なくとも1回」には表が1回と2回の場合が入る。表表・表裏・裏表の3通りなので3/4。逆の「1回も表が出ない」は裏裏の1通りで、1−1/4としても求められる。",
+    "status": "prototype",
+    "learningContent": "少なくともと余事象",
+    "figure": {
+      "src": "data/figures/probability-two-coins.svg",
+      "alt": "公平な硬貨を独立に2回投げる樹形図。1回目は表・裏の2枝。それぞれから2回目の表・裏へ分かれる。末端は表表・表裏・裏表・裏裏の4通りで、それぞれの確率は1/4。各枝の確率は1/2。"
+    }
+  },
+  {
+    "id": "EX-MATH2P-004",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "公平な硬貨を独立に2回投げる。ある生徒は出方を「表が2回・表と裏が1回ずつ・裏が2回」の3種類にまとめ、各種類の確率を1/3とした。直すべき点は？",
+    "choices": [
+      "表と裏が1回ずつの種類には、順序の違う2通りが含まれる",
+      "表が2回の種類には、順序の違う2通りが含まれる",
+      "裏が2回の種類には、順序の違う2通りが含まれる"
+    ],
+    "answer": 0,
+    "explanation": "表と裏が1回ずつの種類は表裏と裏表に分かれ、確率は2/4。表が2回と裏が2回の種類は各1/4で、まとめた3種類は同様に確からしくない。まず同じ起こりやすさの細かい出方に分けよう。",
+    "status": "prototype",
+    "learningContent": "等確率でないまとめ方の訂正",
+    "figure": {
+      "src": "data/figures/probability-two-coins.svg",
+      "alt": "公平な硬貨を独立に2回投げる樹形図。1回目は表・裏の2枝。それぞれから2回目の表・裏へ分かれる。末端は表表・表裏・裏表・裏裏の4通りで、それぞれの確率は1/4。各枝の確率は1/2。"
+    }
+  },
+  {
+    "id": "EX-MATH2P-005",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "公平な硬貨1枚と、1〜6の目が等確率で出るさいころ1個を、互いに独立に投げる。硬貨が表で、さいころが偶数になる確率は？",
+    "choices": [
+      "1/2",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": "全部で2×6＝12通り。条件に合うのは（表,2）（表,4）（表,6）の3通りなので3/12＝1/4。二つの条件を同時に満たす出方だけを数えよう。",
+    "status": "prototype",
+    "learningContent": "異なる二段階の条件の共通部分"
+  },
+  {
+    "id": "EX-MATH2P-006",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる二つのさいころA、Bを独立に投げる。各さいころは1〜6が等確率で出る。目の和が7になる確率は？",
+    "choices": [
+      "1/12",
+      "1/11",
+      "1/6"
+    ],
+    "answer": 2,
+    "explanation": "全部で6×6＝36通り。和7は（1,6）（2,5）（3,4）（4,3）（5,2）（6,1）の6通りなので6/36＝1/6。和そのものの11種類を同じ確率として数えない。",
+    "status": "prototype",
+    "learningContent": "さいころの二次元の数え上げ"
+  },
+  {
+    "id": "EX-MATH2P-007",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる二つのさいころA、Bを独立に投げる。各目は等確率である。目の和が4になる確率は？",
+    "choices": [
+      "1/12",
+      "1/6",
+      "1/18"
+    ],
+    "answer": 0,
+    "explanation": "和4は（1,3）（2,2）（3,1）の3通り。36通りのうち3通りなので3/36＝1/12。（2,2）は順序を入れ替えても同じ1通りなので、二重に数えない。",
+    "status": "prototype",
+    "learningContent": "重複を避ける場合の数"
+  },
+  {
+    "id": "EX-MATH2P-008",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる公平なさいころ2個を独立に投げる。二つの目が等しくなる確率は？",
+    "choices": [
+      "1/36",
+      "1/6",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": "ぞろ目は（1,1）から（6,6）まで6通り。36通り中6通りなので1/6。一つの特定のぞろ目だけを数えると1/36になってしまう。",
+    "status": "prototype",
+    "learningContent": "同じ値になる事象の列挙"
+  },
+  {
+    "id": "EX-MATH2P-009",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる公平なさいころ2個を独立に投げる。二つの目の積が偶数になる確率は？",
+    "choices": [
+      "1/4",
+      "1/2",
+      "3/4"
+    ],
+    "answer": 2,
+    "explanation": "積が奇数になるのは両方とも奇数のときだけで3×3＝9通り。積が偶数は残り36−9＝27通りなので27/36＝3/4。「少なくとも一方が偶数」と考えても同じ条件になる。",
+    "status": "prototype",
+    "learningContent": "積の偶奇と余事象"
+  },
+  {
+    "id": "EX-MATH2P-010",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる公平なさいころ2個を独立に投げる。少なくとも一方に6が出る確率は？",
+    "choices": [
+      "11/36",
+      "12/36",
+      "1/36"
+    ],
+    "answer": 0,
+    "explanation": "Aが6の6通りとBが6の6通りを足すと（6,6）を二重に数える。6＋6−1＝11通りなので11/36。両方とも6以外の25通りを36から引いても求められる。",
+    "status": "prototype",
+    "learningContent": "重なりのある事象と余事象"
+  },
+  {
+    "id": "EX-MATH2P-011",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "1、2、3を1枚ずつ書いた3枚のカードをよく混ぜ、続けて2枚引く。引いたカードは戻さず、各段階で残るどのカードも等確率で選ばれる。1枚目を十の位、2枚目を一の位にした2桁の整数が偶数になる確率は？",
+    "choices": [
+      "2/3",
+      "1/3",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "できる数は12、13、21、23、31、32の6通りで同様に確からしい。偶数は12と32の2通りなので2/6＝1/3。22は同じカードを2回使うため作れない。",
+    "status": "prototype",
+    "learningContent": "非復元抽出と順序つき整数"
+  },
+  {
+    "id": "EX-MATH2P-012",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "1、2、3を1枚ずつ書いた3枚のカードから1枚を引き、数字を記録して戻す。よく混ぜてもう1回引く。各回、どのカードも等確率で選ばれる。1回目を十の位、2回目を一の位にすると、奇数になる確率は？",
+    "choices": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 2,
+    "explanation": "全部で3×3＝9通り。一の位が1または3なら奇数で、十の位は3通りずつあるので6通り。6/9＝2/3。戻すので11や33も含める。",
+    "status": "prototype",
+    "learningContent": "復元抽出と一の位の条件"
+  },
+  {
+    "id": "EX-MATH2P-013",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "同じ大きさの赤玉2個と青玉1個を入れた袋から、玉を戻さずに2個続けて引く。各段階で残るどの玉も等確率で選ばれる。異なる色が出る確率は？",
+    "choices": [
+      "2/3",
+      "1/2",
+      "1/3"
+    ],
+    "answer": 0,
+    "explanation": "赤玉を赤1・赤2と区別すると、順序つきの出方は3×2＝6通り。赤青または青赤になるのは（赤1,青）（赤2,青）（青,赤1）（青,赤2）の4通りなので4/6＝2/3。",
+    "status": "prototype",
+    "learningContent": "色の同じ玉も区別した列挙"
+  },
+  {
+    "id": "EX-MATH2P-014",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "赤玉2個と青玉1個から、戻さずに2個引く。どの玉も等確率で選ばれる。1回目に赤玉を引いた後、2回目にも赤玉を引く確率は？",
+    "choices": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explanation": "赤玉を1個取り出した後は、赤1個・青1個の2個が残る。2回目の赤は1/2。引く前の赤2個・全3個という割合を、そのまま2回目へ使わないようにしよう。",
+    "status": "prototype",
+    "learningContent": "非復元後の枝の変化"
+  },
+  {
+    "id": "EX-MATH2P-015",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "赤玉2個と青玉1個を使う。各段階でどの玉も等確率で選ぶ。方法Aは1回ごとに戻して混ぜ、方法Bは戻さず、どちらも2回引く。2回とも赤になる確率の比較は？",
+    "choices": [
+      "Aは1/3、Bは4/9で、Bの方が大きい",
+      "AもBも4/9で、引き方によらず等しい",
+      "Aは4/9、Bは1/3で、Aの方が大きい"
+    ],
+    "answer": 2,
+    "explanation": "Aは各回の赤の確率が2/3なので4/9。Bは赤2個を区別した6通りのうち（赤1,赤2）（赤2,赤1）の2通りで1/3。戻すかどうかで残る玉の数が変わる。",
+    "status": "prototype",
+    "learningContent": "復元と非復元の比較"
+  },
+  {
+    "id": "EX-MATH2P-016",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "見た目と大きさが同じ3枚のくじのうち、当たりは1枚。Aさん、Bさんがこの順で1枚ずつ引き、戻さない。残るどのくじも等確率で選ばれる。引く前に比べた当たりやすさは？",
+    "choices": [
+      "AさんもBさんも1/3",
+      "Aさんは1/3、Bさんは1/2",
+      "Aさんは1/2、Bさんは1/3"
+    ],
+    "answer": 0,
+    "explanation": "くじを当・外1・外2とすると、順序つき6通りのうちAが当たりは2通り、Bが当たりも2通りで各1/3。Aが外れたと分かった後のBの確率1/2と、引く前の確率を区別しよう。",
+    "status": "prototype",
+    "learningContent": "くじを引く順番の公平さ"
+  },
+  {
+    "id": "EX-MATH2P-017",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "1、2、3を1枚ずつ書いたカードから、戻さず2枚引く。各段階で残るカードを等確率で選ぶ。1回目と2回目に同じ数字が出る確率は？",
+    "choices": [
+      "1/9",
+      "0",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": "各数字のカードは1枚ずつで、引いたカードを戻さないので同じ数字を2回引くことはできない。起こり得ない事象の確率は0。",
+    "status": "prototype",
+    "learningContent": "起こり得ない事象と確率0"
+  },
+  {
+    "id": "EX-MATH2P-018",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "公平な硬貨で表なら袋A、裏なら袋Bを選ぶ。その後、選んだ袋のどの玉も等確率で1個引く。Aには赤1個・青1個、Bには赤2個・青1個がある。赤玉を引く確率は？",
+    "choices": [
+      "1/2",
+      "3/5",
+      "7/12"
+    ],
+    "answer": 2,
+    "explanation": "袋A経由で赤になる確率は1/2×1/2＝1/4。袋B経由は1/2×2/3＝1/3。両方を足して1/4＋1/3＝7/12。二つの袋の全5個をひとまとめにして3/5とはできない。",
+    "status": "prototype",
+    "learningContent": "異なる枝の数と重みづけ"
+  },
+  {
+    "id": "EX-MATH2P-019",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "円を等しい面積の3区画に分け、赤1・赤2・青と書いたルーレットを2回回す。各区画に止まる確率は等しく、1回目と2回目は独立である。色だけの出方「赤赤・赤青・青赤・青青」を各1/4とする考えの誤りは？",
+    "choices": [
+      "1回の赤と青が同じ起こりやすさではない",
+      "2回目は必ず1回目と違う色になる",
+      "区画が同じ面積でも確率は求められない"
+    ],
+    "answer": 0,
+    "explanation": "赤は2区画分で2/3、青は1区画分で1/3。細かい区画名の順序つき出方9通りは等確率だが、色だけの4種類は等確率ではない。場合をまとめる前に同様に確からしいかを確かめよう。",
+    "status": "prototype",
+    "learningContent": "等確率な基本結果の選び方"
+  },
+  {
+    "id": "EX-MATH2P-020",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる公平なさいころ2個を独立に投げる。二つの目のうち、大きい数から小さい数を引くと2になる確率は？",
+    "choices": [
+      "1/6",
+      "2/9",
+      "1/9"
+    ],
+    "answer": 1,
+    "explanation": "（1,3）（2,4）（3,5）（4,6）と、それぞれを逆にした4通りで計8通り。8/36＝2/9。「Aの目−Bの目＝2」だけなら4通りだが、この設問では逆順も条件に合う。",
+    "status": "prototype",
+    "learningContent": "差の条件と順序の両向き"
+  },
+  {
+    "id": "EX-MATH2P-021",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "公平なさいころ2個を独立に投げる。目の和は2〜12の11種類なので、和が2になる確率は1/11だ、と説明した。誤りの理由は？",
+    "choices": [
+      "和2も和7も1通りずつなので、和の種類が足りない",
+      "目の和を考えると、確率の最大値が1を超える",
+      "和2は1通り、和7は6通りで、11種類は等確率ではない"
+    ],
+    "answer": 2,
+    "explanation": "和2は（1,1）だけで1/36。和7は順序つき6通りで6/36。和の種類の数を分母にする前に、それぞれの起こりやすさが同じか確かめよう。",
+    "status": "prototype",
+    "learningContent": "和の種類を等確率とする誤り"
+  },
+  {
+    "id": "EX-MATH2P-022",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "公平な硬貨を投げると、ここまで3回続けて表が出た。次の投げ方も同じで、各回の結果は互いに独立である。次に表が出る確率は？",
+    "choices": [
+      "1/2",
+      "1/4",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "独立な試行では、前の結果で次の表裏の確率は変わらない。公平な硬貨なので次も表は1/2。「そろそろ裏が出るはず」と考えて確率を変えないようにしよう。",
+    "status": "prototype",
+    "learningContent": "試行の独立性と過去の結果"
+  },
+  {
+    "id": "EX-MATH2P-023",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "区別できる公平なさいころ2個を独立に投げるゲーム。Aさんは「二つの目が等しい」と当たり、Bさんは「目の和が7」と当たり。他は両者とも外れとする。引き分けの回も含め、当たりやすさを比べると？",
+    "choices": [
+      "Aさんは1/36、Bさんは1/6",
+      "AさんもBさんも1/6",
+      "Aさんは1/6、Bさんは1/12"
+    ],
+    "answer": 1,
+    "explanation": "Aの当たりは（1,1）〜（6,6）の6通り。Bも和7の6通りで、ともに36通り中6通り＝1/6。条件の見た目ではなく、同様に確からしい出方の数を比べよう。",
+    "status": "prototype",
+    "learningContent": "確率を用いたゲームの公平さの説明"
+  },
+  {
+    "id": "EX-MATH2P-024",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "赤玉1個・青玉1個から2回引く問題で、「1回目の玉を戻すかどうか」が書かれていない。各回、残るどの玉も等確率で選ぶものとする。2回とも赤になる確率は一つに決まる？",
+    "choices": [
+      "戻すなら0、戻さないなら1/4なので決まらない",
+      "戻す場合も戻さない場合も1/4に決まる",
+      "戻すなら1/4、戻さないなら0なので決まらない"
+    ],
+    "answer": 2,
+    "explanation": "戻して混ぜるなら赤赤・赤青・青赤・青青の4通りで赤赤は1/4。戻さなければ赤は1個しかなく、赤赤は起こらない。計算前に、引いた玉を戻すかという条件を確認しよう。",
+    "status": "prototype",
+    "learningContent": "条件不足に気付いて必要情報を特定"
+  },
+  {
+    "id": "EX-MATH2P-025",
+    "unitId": "expand-math-g2-probability",
+    "grade": 2,
+    "subject": "math",
+    "type": "choice",
+    "prompt": "公平な硬貨を2回投げると、2回とも表になる確率は1/4。この「2回投げる」を1組として4組行い、組をまたぐ場合も含めて各回の結果は互いに独立とする。正しい説明は？",
+    "choices": [
+      "2回とも表の組が、必ずちょうど1組あるとは限らない",
+      "2回とも表の組が、必ずちょうど1組ある",
+      "2回とも表の組が、一つもなければ硬貨は公平ではない"
+    ],
+    "answer": 0,
+    "explanation": "確率1/4は、4組行えば必ず1組だけ当たるという保証ではない。たまたま0組や2組になることもある。少数回の結果だけで公平さを決めつけず、確率と確定した回数を区別しよう。",
+    "status": "prototype",
+    "learningContent": "確率と実現回数の区別",
+    "figure": {
+      "src": "data/figures/probability-two-coins.svg",
+      "alt": "公平な硬貨を独立に2回投げる樹形図。1回目は表・裏の2枝。それぞれから2回目の表・裏へ分かれる。末端は表表・表裏・裏表・裏裏の4通りで、それぞれの確率は1/4。各枝の確率は1/2。"
+    }
+  }
+]

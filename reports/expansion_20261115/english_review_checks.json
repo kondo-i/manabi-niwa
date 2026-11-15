@@ -1,0 +1,26 @@
+[
+  {
+    "file": "english_reading_g1.json",
+    "questions": 25,
+    "distinct_prompts": 25,
+    "duplicates_with_baseline_8848": 0,
+    "positions": {
+      "0": 9,
+      "2": 8,
+      "1": 8
+    },
+    "sha256": "99b7a49a2ff222f7a8b58ba61869c08533f7b3fbca26cb4bfc88559149132f51"
+  },
+  {
+    "file": "english_participles.json",
+    "questions": 25,
+    "distinct_prompts": 25,
+    "duplicates_with_baseline_8848": 0,
+    "positions": {
+      "2": 8,
+      "0": 9,
+      "1": 8
+    },
+    "sha256": "000a206991636dc6fe20ef78b950cb100faf4c8e6fc498317f00791124b991df"
+  }
+]

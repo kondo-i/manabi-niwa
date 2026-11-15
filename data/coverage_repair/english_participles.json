@@ -1,0 +1,427 @@
+[
+  {
+    "id": "EX-ENG3P-001",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「割れた窓」という名詞のまとまりを、breakの過去分詞を使って表すと？",
+    "choices": [
+      "a breaking window",
+      "a broke window",
+      "a broken window"
+    ],
+    "answer": 2,
+    "explanation": "窓が割られた・割れている側なので過去分詞brokenを使う。brokeは過去形で、この名詞を説明する形にはしない。",
+    "status": "prototype",
+    "learningContent": "1語の過去分詞の前置修飾"
+  },
+  {
+    "id": "EX-ENG3P-002",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「日本で製造された椅子」という意味になるように選ぼう。\nchairs (　) in Japan",
+    "choices": [
+      "made",
+      "making",
+      "make"
+    ],
+    "answer": 0,
+    "explanation": "椅子は作る動作をする側ではなく、作られる側。過去分詞madeを用い、made in Japanが前のchairsを説明する。",
+    "status": "prototype",
+    "learningContent": "後置修飾と受け身の意味"
+  },
+  {
+    "id": "EX-ENG3P-003",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "I have a letter written by Sara.\n手紙を書いたのは誰？",
+    "choices": [
+      "サラ",
+      "話し手",
+      "本文から書き手は分からない"
+    ],
+    "answer": 0,
+    "explanation": "written by Saraがletterを後ろから説明し、by Saraが書き手を示す。I haveは話し手が持っていることで、書いたという意味ではない。",
+    "status": "prototype",
+    "learningContent": "行為者byと所有者の区別"
+  },
+  {
+    "id": "EX-ENG3P-004",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "The book written by my teacher is on the desk.\nwritten by my teacherが直接説明している名詞は？",
+    "choices": [
+      "book",
+      "teacher",
+      "desk"
+    ],
+    "answer": 0,
+    "explanation": "説明されるのは直前のbook。「私の先生によって書かれた本」というまとまりを取り出そう。teacherは書き手、deskは本のある場所。",
+    "status": "prototype",
+    "learningContent": "修飾先の名詞を特定"
+  },
+  {
+    "id": "EX-ENG3P-005",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「ケンが撮った写真」を表しているものは？ 写真を撮った人はケンである。",
+    "choices": [
+      "pictures taking Ken",
+      "pictures taken for Ken",
+      "pictures taken by Ken"
+    ],
+    "answer": 2,
+    "explanation": "写真は撮られる側なのでtaken、ケンは撮る人なのでby Kenで表す。takingでは写真が撮る側になる。for Kenはケンのために撮ったことを示し、撮影者がケンとは限らない。",
+    "status": "prototype",
+    "learningContent": "主客の意味と不規則過去分詞"
+  },
+  {
+    "id": "EX-ENG3P-006",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "A: a boy taking pictures\nB: pictures taken by a boy\n意味の組み合わせが正しいのは？",
+    "choices": [
+      "Aは写真を撮っている少年、Bは少年が撮った写真",
+      "Aは写真に撮られた少年、Bは少年が撮っている動作",
+      "AもBも少年が写真に撮られていること"
+    ],
+    "answer": 0,
+    "explanation": "Aではboyがtakingの動作主。Bではpicturesがtakenの対象。同じtakeでも、説明される名詞が何かによって能動・受動を分ける。",
+    "status": "prototype",
+    "learningContent": "現在分詞と過去分詞の意味比較"
+  },
+  {
+    "id": "EX-ENG3P-007",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "This is a song. It was written by my sister.\n二文を一文にする。過去分詞でsongを説明し、関係代名詞は使わない。正しい文は？",
+    "choices": [
+      "This is a song writing by my sister.",
+      "This is a song written by my sister.",
+      "This is written a song by my sister."
+    ],
+    "answer": 1,
+    "explanation": "songの後にwritten by my sisterを置き、姉または妹が書いた歌と説明する。この一文では、関係代名詞を使わずにsongの後へwas writtenを続けることはできない。名詞を説明するwritten by my sisterと、文の動詞isを区別しよう。",
+    "status": "prototype",
+    "learningContent": "二文を後置修飾で結合"
+  },
+  {
+    "id": "EX-ENG3P-008",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "The cake made by Yui looks good.\nこの文で「おいしそうに見える」という述語の中心になっている動詞は？",
+    "choices": [
+      "made",
+      "by",
+      "looks"
+    ],
+    "answer": 2,
+    "explanation": "made by Yuiはcakeを説明するまとまり。主語全体はThe cake made by Yuiで、文の述語はlooks good。過去分詞を文の動詞と取り違えないようにしよう。",
+    "status": "prototype",
+    "learningContent": "長い主語と文の動詞"
+  },
+  {
+    "id": "EX-ENG3P-009",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "生徒が「ケンが作った椅子は丈夫だ」を The chair was made by Ken is strong. と書いた。名詞の後ろを過去分詞のまとまりにして直すと？",
+    "choices": [
+      "The chair made by Ken is strong.",
+      "The chair was making by Ken is strong.",
+      "The chair made by Ken strong."
+    ],
+    "answer": 0,
+    "explanation": "made by Kenをchairの説明とし、文の動詞はisにする。この文ではwasとisをそのまま二つ並べない。最後の選択肢には述語に必要なisがない。",
+    "status": "prototype",
+    "learningContent": "余分なbe動詞の誤用訂正"
+  },
+  {
+    "id": "EX-ENG3P-010",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「箱を運んでいる少年」という意味を選ぼう。箱が少年を運ぶのではなく、少年が箱を運んでいる。",
+    "choices": [
+      "the boy carried by a box",
+      "the boy carrying a box",
+      "the box carried by a boy"
+    ],
+    "answer": 1,
+    "explanation": "boyが運ぶ側なので現在分詞carrying。the box carried by a boyは少年に運ばれる箱で、説明される中心の名詞も異なる。",
+    "status": "prototype",
+    "learningContent": "受け身と能動の修飾を対比"
+  },
+  {
+    "id": "EX-ENG3P-011",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「私の祖父が書いた本は人気がある」に合う形を選ぼう。\nThe books written by my grandfather (　) popular.",
+    "choices": [
+      "is",
+      "are",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "主語の中心は複数のbooksなのでare。byの直後のgrandfatherが単数でも、その語を主語と取り違えない。written by ...はbooksの説明。",
+    "status": "prototype",
+    "learningContent": "修飾を除いた主語と一致"
+  },
+  {
+    "id": "EX-ENG3P-012",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「この店で売られていない本」という意味に合う名詞のまとまりは？",
+    "choices": [
+      "books not selling this shop",
+      "books did not sell at this shop",
+      "books not sold at this shop"
+    ],
+    "answer": 2,
+    "explanation": "booksは売られる側なのでsoldを使い、その説明の前にnotを置く。did not sellはそれだけで述語の形となり、指定された名詞のまとまりにはしない。",
+    "status": "prototype",
+    "learningContent": "過去分詞の否定修飾"
+  },
+  {
+    "id": "EX-ENG3P-013",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "The meals cooked in this kitchen are for the students.\n本文に合うものは？\n語注：meals＝食事",
+    "choices": [
+      "生徒がすべての食事をこの台所で作る",
+      "この台所は生徒によって作られた",
+      "この台所で作られた食事は生徒のためのものだ"
+    ],
+    "answer": 2,
+    "explanation": "cooked in this kitchenが説明するのはmeals。for the studentsは食事の対象を示し、生徒が料理したとまでは述べていない。",
+    "status": "prototype",
+    "learningContent": "場所の説明と行為者の推論限界"
+  },
+  {
+    "id": "EX-ENG3P-014",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "この会議では全員が日本語を話している。\nThe language (　) at this meeting is Japanese.\n「話されている言語」に合う形は？",
+    "choices": [
+      "speaking",
+      "spoke",
+      "spoken"
+    ],
+    "answer": 2,
+    "explanation": "languageは人々に話される対象なので過去分詞spoken。speakingは話す側を示す形で、ここで表したい意味と異なる。",
+    "status": "prototype",
+    "learningContent": "過去形と過去分詞の区別"
+  },
+  {
+    "id": "EX-ENG3P-015",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "The bridge built in 1920 is still in use.\nこの文の時の捉え方として適切なのは？\n語注：still in use＝今も使われている",
+    "choices": [
+      "建設は1920年で、今も使われている",
+      "建設も使用も1920年だけのこと",
+      "今から1920年後に建設される"
+    ],
+    "answer": 0,
+    "explanation": "built in 1920はbridgeの説明で、建設時を示す。文の述語is still in useは現在も使われていること。過去分詞があるから文全体が過去とは決めない。",
+    "status": "prototype",
+    "learningContent": "過去分詞と文全体の時制"
+  },
+  {
+    "id": "EX-ENG3P-016",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "books written by Aya と books read by Aya の違いとして正しい説明は？\nここでは、どちらもアヤがすでに終えた行動を表しているものとする。",
+    "choices": [
+      "前はアヤが読んだ本、後はアヤが書いた本",
+      "前はアヤが書いた本、後はアヤが読んだ本",
+      "どちらもアヤが買った本"
+    ],
+    "answer": 1,
+    "explanation": "writtenはwriteの過去分詞、readはここではreadの過去分詞。前はアヤが書いた本、後はアヤが読んだ本という関わり方を表す。行動が終わったという時の解釈は設問の条件による。過去分詞という形だけで、文全体の時制は決まらない。",
+    "status": "prototype",
+    "learningContent": "似た構造の動作の違い"
+  },
+  {
+    "id": "EX-ENG3P-017",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "The book given by Ken is on the table.\nこの一文だけでは分からないことは？",
+    "choices": [
+      "その本を渡したのが誰か",
+      "ケンがその本を誰に渡したか",
+      "その本がどこにあるか"
+    ],
+    "answer": 1,
+    "explanation": "by Kenから渡した人、on the tableから現在の場所は分かる。しかし受け取った人は書かれていない。giveを「贈る」とだけ限定せず、文にない受取人や目的を補わないようにしよう。",
+    "status": "prototype",
+    "learningContent": "後置修飾から言える情報の限界"
+  },
+  {
+    "id": "EX-ENG3P-018",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「パーティーに招待された生徒」を、inviteの過去分詞を使って表すものは？\n語注：invite＝招待する",
+    "choices": [
+      "students inviting the party",
+      "students invite to the party",
+      "students invited to the party"
+    ],
+    "answer": 2,
+    "explanation": "生徒は招待される側なのでinvited。invitingでは生徒が招待する側になり、相手や内容の構造も意図と合わない。",
+    "status": "prototype",
+    "learningContent": "招待する側とされる側"
+  },
+  {
+    "id": "EX-ENG3P-019",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「ケンによって作られた木の机」という意味の組み合わせは？",
+    "choices": [
+      "a desk made of wood by Ken",
+      "a desk made by wood of Ken",
+      "a desk making wood by Ken"
+    ],
+    "answer": 0,
+    "explanation": "made of woodは材料、by Kenは作った人を示す。材料のwoodを行為者としてby woodにしないよう、前置詞が結ぶ役割を確かめよう。",
+    "status": "prototype",
+    "learningContent": "材料と行為者の前置詞"
+  },
+  {
+    "id": "EX-ENG3P-020",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「駅で見つかったかばんは私のものだ」に合う形は？\nThe bag (　) at the station is mine.",
+    "choices": [
+      "finded",
+      "finding",
+      "found"
+    ],
+    "answer": 2,
+    "explanation": "bagは見つけられた側なのでfindの過去分詞found。findedという形にはならず、findingは見つける側の動作を表す。",
+    "status": "prototype",
+    "learningContent": "不規則変化と修飾の意味"
+  },
+  {
+    "id": "EX-ENG3P-021",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "children interested in science\nこの名詞のまとまりの意味として適切なのは？",
+    "choices": [
+      "子どもたちに興味をもっている科学",
+      "科学に興味をもっている子どもたち",
+      "科学を退屈に感じさせる子どもたち"
+    ],
+    "answer": 1,
+    "explanation": "interested in scienceがchildrenの状態を説明し、「科学に興味がある子どもたち」となる。中心の名詞はchildren。interestedはここでは人の興味のある状態を表す。",
+    "status": "prototype",
+    "learningContent": "過去分詞による状態の説明"
+  },
+  {
+    "id": "EX-ENG3P-022",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "「リーダーに選ばれた生徒はミカだ」に合うものは？\n語注：choose＝選ぶ、leader＝リーダー",
+    "choices": [
+      "The student chosen as leader is Mika.",
+      "The student choosing as leader is Mika.",
+      "The student chose as leader is Mika."
+    ],
+    "answer": 0,
+    "explanation": "生徒は選ばれた側なので過去分詞chosenを使う。choseは過去形。chosen as leaderをstudentの説明にして、文の述語is Mikaにつなげる。",
+    "status": "prototype",
+    "learningContent": "受動の説明と不規則過去分詞"
+  },
+  {
+    "id": "EX-ENG3P-023",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "Please use the door marked EXIT.\n指示に合う行動は？\n語注：marked＝印が付けられた、EXIT＝出口",
+    "choices": [
+      "EXITと表示されたドアを使う",
+      "今ドアにEXITの印を書き込む",
+      "EXITと表示されていないドアを使う"
+    ],
+    "answer": 0,
+    "explanation": "marked EXITはdoorを後ろから説明する。指示の動詞はuseで、印を付ける作業を頼んでいるのではない。",
+    "status": "prototype",
+    "learningContent": "掲示の指示と修飾内容を区別"
+  },
+  {
+    "id": "EX-ENG3P-024",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "Room A has desks made of wood. Room B has desks made of metal.\n木製の机がある部屋を選ぶと？\n語注：metal＝金属",
+    "choices": [
+      "Room B",
+      "Room A",
+      "本文だけでは部屋を選べない"
+    ],
+    "answer": 1,
+    "explanation": "Room Aのdesksにはmade of woodという説明が付き、Room Bはmade of metal。説明される物と材料の組を各文で対応させよう。",
+    "status": "prototype",
+    "learningContent": "二つの説明の照合"
+  },
+  {
+    "id": "EX-ENG3P-025",
+    "unitId": "expand-english-g3-participles",
+    "grade": 3,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "This is a photo taken by Mei. It shows a bridge built by Ken.\nメイとケンがしたことの組として、本文に合うのは？",
+    "choices": [
+      "メイが橋を造り、ケンが写真を撮った",
+      "メイが写真を撮り、ケンが橋を造った",
+      "メイもケンも橋を造った"
+    ],
+    "answer": 1,
+    "explanation": "taken by Meiはphotoの撮影者、built by Kenはbridgeの建設者を示す。二つの名詞と、それぞれを後ろから説明するまとまりを分けて読もう。",
+    "status": "prototype",
+    "learningContent": "二つの修飾関係を統合"
+  }
+]

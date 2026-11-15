@@ -1,0 +1,16 @@
+{
+  "reviewed_questions": 25,
+  "distinct_prompts": 25,
+  "original_poems": 9,
+  "position_counts": {
+    "1": 9,
+    "2": 8,
+    "0": 8
+  },
+  "review_changes": [
+    "EX-JPN1P-009",
+    "EX-JPN1P-011",
+    "EX-JPN1P-019"
+  ],
+  "sha256": "55c8ff318ca523c00c2b182a68d972ebb2166bb7b2dcef242b791bb1f8fd0223"
+}

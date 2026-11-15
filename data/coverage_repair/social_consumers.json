@@ -1,0 +1,592 @@
+[
+  {
+    "id": "EX-SOC3C-001",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "文房具店で、生徒が「このノートを表示価格の300円で買います」と伝え、店員が「その条件で売ります」と答えた。法律上の売買契約について、基本的な説明として適切なのは？",
+    "choices": [
+      "商品と代金について、売り手と買い手の意思が一致すると成立する",
+      "商品と代金が決まっていても、代金を払い終えるまでは成立しない",
+      "商品と代金が決まっていても、どの売買でも印鑑を押すまで成立しない"
+    ],
+    "answer": 0,
+    "explanation": "売買契約は、売る側と買う側の合意が基本。支払い・商品の受取りと、契約の成立は同じ時点とは限らない。まず「何を、いくらで売買するか」に合意したかを確かめよう。",
+    "status": "prototype",
+    "learningContent": "契約が成立するための合意",
+    "sourceRefs": [
+      "A"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-002",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "店で買う商品と価格を確かめ、店員と買う人が口頭で売買に合意した。このような通常の売買契約で、契約書や印鑑について正しい説明は？",
+    "choices": [
+      "契約書がなければ、売り手だけが自由に価格を変えられる",
+      "契約書や印鑑がなくても、口頭の合意で成立することがある",
+      "契約書と印鑑の両方がない限り、売買契約は一切成立しない"
+    ],
+    "answer": 1,
+    "explanation": "通常の売買契約は口頭でも成立し得る。書面がないことを「約束を守らなくてよい」と考えない。内容を後で確認できる記録を残すことは、トラブルを防ぐのに役立つ。",
+    "status": "prototype",
+    "learningContent": "口頭の合意と契約書",
+    "sourceRefs": [
+      "A"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-003",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "本を1,000円で売買する契約が成立した。特別な事情がない通常の売買で、買う人の義務と権利の組は？",
+    "choices": [
+      "約束した本を渡す義務と、買った店に代金を求める権利",
+      "代金を支払う義務と、合意後に自分の判断で代金を変更する権利",
+      "代金を支払う義務と、約束した本の引渡しを求める権利"
+    ],
+    "answer": 2,
+    "explanation": "買う人は代金を支払い、約束された本を受け取る。売る人は本を渡し、代金を受け取る。契約は双方の権利と義務を生む。合意した代金を買う人だけの判断で変更する権利があるわけではない。",
+    "status": "prototype",
+    "learningContent": "売買契約の権利と義務",
+    "sourceRefs": [
+      "A"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-004",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "生徒が店の広告を読み、棚の商品の値札も見たが、まだ買うと伝えたり商品を注文したりしていない。この事実だけからいえることは？",
+    "choices": [
+      "見ただけでは、商品の購入について合意したとはいえない",
+      "値札を見た時点で、商品の購入について合意したことになる",
+      "広告を読んだ時点で、商品の購入について合意したことになる"
+    ],
+    "answer": 0,
+    "explanation": "広告や値札を見ることと、購入を申し込んで合意することは別。契約を考えるときは、どのような意思表示をしたかを確かめよう。",
+    "status": "prototype",
+    "learningContent": "広告と購入の意思",
+    "sourceRefs": [
+      "A"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-005",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "修理サービスを頼む前に説明を読んだが、追加料金がかかる条件が分からない。納得して契約するための行動として適切なのは？",
+    "choices": [
+      "基本料金の説明が分かれば、追加料金は契約後に確認する",
+      "追加料金が生じる条件を質問し、確認できてから申し込む",
+      "前の客の料金を参考にし、今回の追加料金は確かめず申し込む"
+    ],
+    "answer": 1,
+    "explanation": "契約する前に、料金や提供される内容を具体的に確かめる。不明点を残したまま申し込むより、条件を理解して合意することが大切。説明の記録も残そう。",
+    "status": "prototype",
+    "learningContent": "契約条件が不明なときの判断",
+    "sourceRefs": [
+      "A",
+      "E"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-006",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "同じ新品の品物を1個買う。品質・保証は同じで、次の代金と送料以外に費用はない。\n店A：商品2,900円、送料400円\n店B：商品3,200円、送料無料\n店C：商品3,000円、送料500円\n支払総額が最も少ない店は？",
+    "choices": [
+      "店A",
+      "店C",
+      "店B"
+    ],
+    "answer": 2,
+    "explanation": "総額はAが3,300円、Bが3,200円、Cが3,500円。商品価格だけでなく、今回の条件では送料まで足して比べる。比較したい条件をそろえることも大切。",
+    "status": "prototype",
+    "learningContent": "表示資料・支払総額の比較",
+    "sourceRefs": [
+      "F"
+    ],
+    "sourceUrls": [
+      "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen487.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-007",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "通販の最終確認画面に次の条件がある。\n初回500円、2回目以降は1回1,500円。\n最低6回の購入が必要。送料・手数料はかからない。\nこの条件どおり6回購入するときの支払総額は？",
+    "choices": [
+      "8,000円",
+      "3,000円",
+      "9,000円"
+    ],
+    "answer": 0,
+    "explanation": "初回500円に、2回目から6回目までの5回分を足す。500＋1,500×5＝8,000円。「初回500円」だけを見ず、購入回数と2回目以降の金額を合わせて確認しよう。",
+    "status": "prototype",
+    "learningContent": "定期購入の最低支払総額",
+    "sourceRefs": [
+      "F"
+    ],
+    "sourceUrls": [
+      "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen487.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-008",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "通販広告は「お試し価格」を大きく表示している。1回だけ購入し、継続購入は望まないとき、注文確定前に優先して確認する組は？",
+    "choices": [
+      "初回の価格、商品の容量、届く予定日、支払方法",
+      "定期購入の有無、購入回数、支払総額、解約条件",
+      "口コミの件数、商品の人気、売上の順位、広告の掲載日"
+    ],
+    "answer": 1,
+    "explanation": "最終確認画面で契約条件を確認する。初回価格が低くても、複数回の購入が条件の場合がある。広告の印象と、実際に申し込む契約の条件を分けて読もう。",
+    "status": "prototype",
+    "learningContent": "注文前の最終確認画面",
+    "sourceRefs": [
+      "F"
+    ],
+    "sourceUrls": [
+      "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen487.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-009",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "通販商品の口コミは「最高」「とてもよい」という短い感想ばかりで、使った条件や理由が書かれていない。情報の受け取り方として適切なのは？",
+    "choices": [
+      "高い評価をした人の感想を中心に読み、商品仕様の確認に代える",
+      "口コミの件数を中心に比べ、商品の条件の比較に代える",
+      "商品の仕様や低い評価の理由も読み、自分の使用条件と比べる"
+    ],
+    "answer": 2,
+    "explanation": "口コミは一つの情報だが、使う人や条件によって評価は異なる。仕様、費用、低い評価の理由なども確認し、自分の目的と合うか考えよう。",
+    "status": "prototype",
+    "learningContent": "口コミの根拠と情報の比較",
+    "sourceRefs": [
+      "A"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-010",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "事業者は商品の仕組みや契約条件を詳しく知っているが、初めて買う消費者は十分に知らない場合がある。消費者保護の仕組みが必要な理由として適切なのは？",
+    "choices": [
+      "情報や交渉力の格差から生じる消費者の不利益を防ぐため",
+      "商品の品質や価格の選択を、消費者の代わりに行政が行うため",
+      "契約前の情報収集を減らし、消費者の購入手続を早めるため"
+    ],
+    "answer": 0,
+    "explanation": "消費者と事業者には、情報の質・量や交渉力の格差がある。消費者自身の確認とともに、適切な情報提供や不当な取引を防ぐ制度が必要になる。",
+    "status": "prototype",
+    "learningContent": "消費者と事業者の情報格差",
+    "sourceRefs": [
+      "B"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-011",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "買物の契約トラブルで、どの消費生活相談窓口に相談すればよいか分からない。身近な窓口につながる消費者ホットラインの番号は？",
+    "choices": [
+      "117",
+      "188",
+      "119"
+    ],
+    "answer": 1,
+    "explanation": "消費者ホットライン188は、身近な消費生活センターなどの相談窓口を案内する番号。困ったときは一人で抱え込まず相談する。119は消防・救急、117は時報であり、消費生活相談の番号ではない。",
+    "status": "prototype",
+    "learningContent": "消費生活相談の窓口",
+    "sourceRefs": [
+      "C"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-012",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "ネット購入の契約内容と店の説明が食い違っている。相談窓口に経緯を伝える準備として適切なのは？",
+    "choices": [
+      "広告の印象と店への感想をまとめ、注文時の画面やメールは省く",
+      "現在の販売画面を保存し、注文時の条件と同じか確かめずに伝える",
+      "注文画面やメール、支払い記録を残し、出来事を日時順に整理する"
+    ],
+    "answer": 2,
+    "explanation": "契約条件ややり取りの記録があれば、いつ何が起きたかを確かめやすい。現在の広告と注文時の条件が同じとは限らない。注文時の記録を残し、確認できる事実と自分の感想を分けて相談先に伝えよう。",
+    "status": "prototype",
+    "learningContent": "相談のための記録保存",
+    "sourceRefs": [
+      "C",
+      "F"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/consumer_education/lower_the_age_of_adulthood/introduction/",
+      "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen487.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-013",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "2026年11月時点の日本で、民法上の成年年齢と、原則として親の同意なしに契約を結べる年齢の組は？",
+    "choices": [
+      "18歳・18歳",
+      "20歳・20歳",
+      "18歳・20歳"
+    ],
+    "answer": 0,
+    "explanation": "2022年4月から民法の成年年齢は18歳。18歳になると原則として親の同意なしに契約できる。18歳になってから結んだ契約には未成年者取消権は使えない。飲酒・喫煙など別の法律の年齢と混同しない。",
+    "status": "prototype",
+    "learningContent": "民法の成年年齢",
+    "sourceRefs": [
+      "C"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/consumer_education/lower_the_age_of_adulthood/introduction/"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-014",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "17歳の生徒が、親など法定代理人の同意なく、私用の高額な機器を契約した直後である。自由に使うことを認められた小遣いの範囲ではなく、成人や同意があると偽ってもいない。未成年であることによる民法上の保護として適切なのは？",
+    "choices": [
+      "この契約は親の同意を得ていないので、取消しの手続をせず初めから無効になる",
+      "この契約は未成年者取消権により、原則として後から取り消すことができる",
+      "この契約は本人が合意したので、未成年者取消権を使って取り消すことはできない"
+    ],
+    "answer": 1,
+    "explanation": "未成年者が法定代理人の同意なく結んだ契約は、原則として取り消せる。ただし、自由に使える小遣いの範囲や、成人であると積極的に偽るなどの例外がある。未成年の契約が最初から全て無効という意味ではない。",
+    "status": "prototype",
+    "learningContent": "未成年者取消権の原則",
+    "sourceRefs": [
+      "D"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-015",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "16歳の生徒が、親から自由に使うことを認められた小遣いの範囲内で、500円の文具を買った。未成年者取消権だけを理由にした説明として適切なのは？",
+    "choices": [
+      "未成年なので、親から使うことを認められた小遣いの買物も取り消せる",
+      "親が個別に同意していないので、この文具の契約は法律上成立しない",
+      "認められた小遣いの範囲なので、未成年を理由としては取り消せない"
+    ],
+    "answer": 2,
+    "explanation": "自由に使うことを認められた財産の範囲の買物は、未成年者取消しの例外となる。未成年なら全ての買物を後から取り消せる、と考えないようにしよう。",
+    "status": "prototype",
+    "learningContent": "小遣いの範囲と未成年者取消し",
+    "sourceRefs": [
+      "D"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-016",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "18歳の人が契約した。取り消したい理由はまだ調べていない。「18歳になったので、どんなトラブルでも契約を取り消す手段がない」という説明は適切か？",
+    "choices": [
+      "適切ではない。他の制度による取消しや解除が認められる場合がある",
+      "適切である。成年者の契約には不当な勧誘による取消しも認められない",
+      "適切ではない。20歳までは未成年者取消権による取消しが認められる"
+    ],
+    "answer": 0,
+    "explanation": "成年になってから結んだ契約には、未成年者取消権は使えない。ただし、不当な勧誘への取消しや、条件を満たすクーリング・オフなどは別の制度。使える制度は取引や事情により異なるので、記録を持って相談しよう。",
+    "status": "prototype",
+    "learningContent": "成年者の契約と他の救済制度",
+    "sourceRefs": [
+      "B",
+      "C",
+      "G"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/",
+      "https://www.caa.go.jp/policies/policy/consumer_education/consumer_education/lower_the_age_of_adulthood/introduction/",
+      "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-017",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "クーリング・オフについての基本的な説明として適切なのは？",
+    "choices": [
+      "訪問販売などの対象取引で、売り手が返金に同意した場合に契約を解消できる制度",
+      "訪問販売などの対象取引で、一定期間内に理由を問わず契約を解消できる制度",
+      "訪問販売などの対象取引で、商品の欠陥を証明した場合に契約を解消できる制度"
+    ],
+    "answer": 1,
+    "explanation": "クーリング・オフは、訪問販売など対象となる取引で使える制度。対象、期間、通知の方法などの条件がある。全ての買物をいつでも取り消せる制度ではない。",
+    "status": "prototype",
+    "learningContent": "クーリング・オフの性質",
+    "sourceRefs": [
+      "G"
+    ],
+    "sourceUrls": [
+      "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-018",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "クーリング・オフの対象となる訪問販売で契約し、必要事項が正しく書かれた法定書面を初めて2026年11月10日に受け取った。適用除外や期間が延びる事情はない。受け取った日を1日目として8日間と数えると、8日目はいつ？",
+    "choices": [
+      "11月18日",
+      "11月16日",
+      "11月17日"
+    ],
+    "answer": 2,
+    "explanation": "10日を1日目と数えるので、17日が8日目。翌11日から数え始めない。現実の手続では取引の種類や書面の内容、通知した記録なども確認する。",
+    "status": "prototype",
+    "learningContent": "法定書面の受領日と8日間",
+    "sourceRefs": [
+      "G"
+    ],
+    "sourceUrls": [
+      "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-019",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "自分から入った普通の店舗で、表示どおりの新品のノートを買った。商品に問題はなく、返品の特約もない。帰宅後に気が変わった場合の説明として適切なのは？",
+    "choices": [
+      "法定クーリング・オフの対象ではないので、返品に応じてもらえるか店に相談する",
+      "法定クーリング・オフの対象なので、店に通知すれば理由を示さず返品できる",
+      "法定クーリング・オフの対象ではないが、気が変われば店の同意がなくても返品できる"
+    ],
+    "answer": 0,
+    "explanation": "自ら店舗に出向いて買う通常の取引には、訪問販売などのクーリング・オフが当然適用されるわけではない。返品の条件や合意を確認し、一方的な都合だけで自由に契約をなくせるとは考えない。",
+    "status": "prototype",
+    "learningContent": "店舗での買物と一方的な解約",
+    "sourceRefs": [
+      "A",
+      "G"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_education/public_awareness/teaching_material/material_010/assets/consumer_education_cms203_240927_02-2.pdf",
+      "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-020",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "事業者から電話などで勧誘されず、自分で通販サイトを見て注文した。このような通信販売の法定クーリング・オフについて正しい説明は？",
+    "choices": [
+      "商品の受領から20日間の法定クーリング・オフがある",
+      "通信販売には法定クーリング・オフの制度はない",
+      "商品の受領から8日間の法定クーリング・オフがある"
+    ],
+    "answer": 1,
+    "explanation": "通信販売には法律上のクーリング・オフ制度はない。ただし、返品特約や、返品特約の表示がない場合の返品制度などは別に確認する。「クーリング・オフがない」と「一切返品できない」は同じではない。",
+    "status": "prototype",
+    "learningContent": "通信販売とクーリング・オフ",
+    "sourceRefs": [
+      "H"
+    ],
+    "sourceUrls": [
+      "https://www.no-trouble.caa.go.jp/qa/advertising.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-021",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "通販の注文画面に「購入者の都合による返品は、到着後7日以内・未開封の場合に限る。返送料は購入者が負担」とある。商品に欠陥はない。この表示に合う説明は？",
+    "choices": [
+      "到着後7日以内・開封済みでも返品でき、返送料は購入者が負担する",
+      "到着後7日以内・未開封なら返品でき、返送料は店が負担する",
+      "到着後7日以内・未開封なら返品でき、返送料は購入者が負担する"
+    ],
+    "answer": 2,
+    "explanation": "ここでは表示された返品特約の内容を読む。クーリング・オフの有無とは分け、期間、商品の状態、送料負担を一つずつ確認する。商品の欠陥がある場合などの問題は、この設問の条件に含めていない。",
+    "status": "prototype",
+    "learningContent": "返品特約の資料を読む",
+    "sourceRefs": [
+      "H"
+    ],
+    "sourceUrls": [
+      "https://www.no-trouble.caa.go.jp/qa/advertising.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-022",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "定期購入をやめたい人が「届いた商品を送り返せば、次回以降の契約も自動で解約されるはず」と考えた。適切な確認は？",
+    "choices": [
+      "返品と解約は手続が別の場合があるため、規約の解約方法を確認する",
+      "商品を返した記録があれば解約も済んだことになるため、次の請求を待つ",
+      "次回分を受け取らずに送り返せば解約できるため、解約連絡はしない"
+    ],
+    "answer": 0,
+    "explanation": "商品を送り返す行為だけでは、定期購入の解約にならないことがある。最終確認画面や規約で連絡方法・期限などを確認し、困ったら消費生活センターへ相談する。",
+    "status": "prototype",
+    "learningContent": "返品と定期購入の解約の区別",
+    "sourceRefs": [
+      "I"
+    ],
+    "sourceUrls": [
+      "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen513.html"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-023",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "消費者と事業者の情報・交渉力の格差を踏まえ、不当な勧誘による契約の取消しなどを定める法律は？",
+    "choices": [
+      "著作権法",
+      "消費者契約法",
+      "労働基準法"
+    ],
+    "answer": 1,
+    "explanation": "消費者契約法は、消費者と事業者の格差を踏まえて消費者の利益を守る法律。労働基準法は労働条件、著作権法は著作物に関する権利などを扱う。法名と、何の問題を扱うかを結び付けよう。",
+    "status": "prototype",
+    "learningContent": "消費者契約法の役割",
+    "sourceRefs": [
+      "B"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-024",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "消費者基本法では、必要な情報や教育の機会を得られることなどを消費者の権利として尊重する。これに沿う取組は？",
+    "choices": [
+      "商品の特徴や条件は、購入を申し込んでから説明する",
+      "商品の特徴や条件は、専門用語だけで詳しく説明する",
+      "商品の特徴や条件は、購入前に分かりやすく説明する"
+    ],
+    "answer": 2,
+    "explanation": "情報や教育の機会は、自分で合理的に選ぶための基盤となる。消費者の権利を尊重し、必要な情報を分かりやすく提供することが大切。情報を得ること自体が購入の義務を生むわけではない。",
+    "status": "prototype",
+    "learningContent": "消費者の権利と情報提供",
+    "sourceRefs": [
+      "J"
+    ],
+    "sourceUrls": [
+      "https://laws.e-gov.go.jp/law/343AC1000000078",
+      "https://www.caa.go.jp/policies/policy/consumer_policy/basic_plan/assets/consumer_policy_cms102_210625_06.pdf"
+    ]
+  },
+  {
+    "id": "EX-SOC3C-025",
+    "unitId": "expand-social-g3-consumers",
+    "grade": 3,
+    "subject": "social",
+    "type": "choice",
+    "prompt": "「消費者は自分で判断すべきだから、被害の相談や保護制度は必要ない」という意見を考える。適切な説明は？",
+    "choices": [
+      "自分で情報を確かめる行動と、相談や保護制度を利用する行動を組み合わせる",
+      "自分で情報を確かめた場合には、被害が生じても相談や保護制度の利用を控える",
+      "相談や保護制度を利用する場合には、自分で契約条件を確認する行動を省く"
+    ],
+    "answer": 0,
+    "explanation": "消費者の自立は、全てを一人で解決することではない。情報を確かめ、納得して選び、困ったときに相談する。国や事業者の取組と消費者自身の行動を組み合わせて考えよう。",
+    "status": "prototype",
+    "learningContent": "消費者の自立と支援の両立",
+    "sourceRefs": [
+      "B",
+      "C",
+      "J"
+    ],
+    "sourceUrls": [
+      "https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/",
+      "https://www.caa.go.jp/policies/policy/consumer_education/consumer_education/lower_the_age_of_adulthood/introduction/",
+      "https://laws.e-gov.go.jp/law/343AC1000000078",
+      "https://www.caa.go.jp/policies/policy/consumer_policy/basic_plan/assets/consumer_policy_cms102_210625_06.pdf"
+    ]
+  }
+]

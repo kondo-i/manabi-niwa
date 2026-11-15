@@ -51,6 +51,23 @@ def main(runtime):
             target = '今回25問追加（本小単元のID不足0）。全内容の充足率ではない'
             next_file = 'data/coverage_repair/' + improved[1]
             origin = 'reports/publication_20261114/' + improved[2]
+        expansions = {
+            (1,'国語','詩歌の表現・比喩・反復・倒置・体言止めを読む'): ('expand-japanese-g1-poetry','japanese_poetry.json','poetry_review.md'),
+            (3,'英語','過去分詞による名詞の修飾'): ('expand-english-g3-participles','english_participles.json','english_review.md'),
+            (2,'理科','化学変化に伴う熱の出入り'): ('expand-science-g2-heat','science_heat.json','heat_review.md'),
+            (3,'社会','消費者の権利・契約'): ('expand-social-g3-consumers','social_consumers.json','consumers_review.md'),
+            (2,'数学','樹形図・二段階試行の確率'): ('expand-math-g2-probability','math_probability.json','probability_review.md'),
+        }
+        expanded = expansions.get((int(grade),subject,content))
+        if expanded and expanded[0] in sections:
+            ids = units = expanded[0]
+            body_count = 25
+            evidence = ';'.join(sections[ids]['ids'])
+            limitation = '新作25問の全文・全選択肢・正答・解説を独立精査し、修正後再読'
+            gap = '前回の不足を部分補強。個別の収録内容と未収録細目は今回の教科別レビューに記録'
+            target = '専用小単元25問追加。指導要領や教科書の完全収録を示すものではない'
+            next_file = 'data/coverage_repair/' + expanded[1]
+            origin = 'reports/expansion_20261115/' + expanded[2]
         allowed = {new_id} | {x[0] for x in improvements.values()}
         if 'repair-' in ids and ids not in allowed: return  # Previous additions are listed once below.
         known = [x for x in re.split(r'[;,\s]+', ids) if x in sections]
@@ -89,6 +106,19 @@ def main(runtime):
                          不足または限界='自由記述・実験操作の技能評価、学校固有のページ対応は未確認',
                          不足問数または追加目標='今回25問追加（本単元のID不足0）', 次に触るファイル='data/coverage_repair/'+filename,
                          元監査表='追加25問の独立監査メモ'))
+    sid = 'expand-english-g1-reading'
+    if sid in sections:
+        s = sections[sid]
+        source_row = next(r for r in rows if r['対応小単元ID']=='exam-section-082')
+        rows.append(dict(比較元SHA=BASE, 学年='1', 教科='英語', 学習内容=s['title'],
+                         根拠資料URL=source_row['根拠資料URL'], 参照箇所=source_row['参照箇所'],
+                         対応小単元ID=sid, 通常単元ID=sid, 比較元ID数=0, 比較元正規化問題文数=0,
+                         最終版ID数=len(s['ids']), 最終版正規化問題文数=len({key(bank[x]['prompt']) for x in s['ids']}),
+                         本文確認数=25, 確認問題ID=';'.join(s['ids']), 確認の範囲='新作25問の全文・全選択肢・正答・解説を独立精査',
+                         不足または限界='採択教材本文対応、自由記述や発信技能の評価は未完了',
+                         不足問数または追加目標='専用小単元25問追加（既存の読解単元と別に計上）',
+                         次に触るファイル='data/coverage_repair/english_reading_g1.json',
+                         元監査表='reports/expansion_20261115/english_review.md'))
     covered = {x for r in rows for x in re.split(r'[;,\s]+', r['対応小単元ID']) if x in sections}
     assert covered == set(sections), 'Missing section mapping: '+str(set(sections)-covered)
     assert {(int(r['学年']),r['教科']) for r in rows} == {(g,s) for g in (1,2,3) for s in SUBJECTS.values()}

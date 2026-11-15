@@ -1,0 +1,19 @@
+{
+  "zip_sha256": "6fb55e9ef5524d614af45e6872dda589024156e055d53950f1d11395e0544cbf",
+  "zip_bytes": 5711275,
+  "files_verified_after_extraction": 965,
+  "extracted_pack_paths_verified": true,
+  "standalone_sha256": {
+    "manabi_25.html": "4cee414e5a46a93aa41bad8607afd0e53d58c1ef4290b5fd9df76a30a5d99dc0",
+    "teacher_answers.csv": "6506952020b2bf4fa054332b1d5169ad6a57d631d92167df5aa458e754b5df93",
+    "unit_counts.csv": "a05c4d033f54e5275bbc99828cb28e9212890084ebfe23cc82e6e43150c8b5f4",
+    "unit_quality.csv": "d574f5a5ab88f4797e9990cfa546bb2351afcb1f672b0991b982fd198d4f11ef",
+    "summary.json": "be08a1fa1eea98c06ddebfe18c04ca8b5209f6dd418d814faeaaf5d2de079bfb",
+    "verification.json": "c9e597d0d17694473fefa1ad225f39667aa7874c5a017d62be243987221a20ab",
+    "quality.json": "277803c005f13aaee193d7b5d918e9cb8b45b32c85721668af0dec02ad362c5d",
+    "delta.json": "917aa520aacde17f9dbeaea834467b430bd9ce367622cdd119da7524a2a7b6ec",
+    "coverage_matrix.csv": "9d9681ddb6b2a700cb3cda38e2ed0e1c31fbfe91cab062ccdc278372c596b9dd",
+    "coverage_summary.json": "4fb53a2a59cde3483dc2385a0e6499fd85e8ae85deabe1cf8dd886029aee049c"
+  },
+  "note": "展開した全ファイルのハッシュ、入口HTML、catalogからの全pack参照を確認。"
+}

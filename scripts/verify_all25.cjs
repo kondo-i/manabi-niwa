@@ -8,7 +8,10 @@ const vm = require('node:vm');
 const [runtimeArg, previousArg, ...flags] = process.argv.slice(2);
 const [runtime, previous] = [runtimeArg, previousArg].map(p => path.resolve(p));
 const allowClarification = flags.includes('--allow-clarification');
+const allowChoiceReview = flags.includes('--allow-choice-review');
+const choicePatches = new Map(allowChoiceReview ? JSON.parse(fs.readFileSync(path.join(__dirname,'../data/coverage_repair/choice_review_corrections.json'),'utf8')).map(q=>[q.id,q]) : []);
 let clarified = 0;
+let choicesReviewed = 0;
 const dist = path.join(runtime, 'dist');
 const read = file => fs.readFileSync(path.join(dist, file), 'utf8');
 const json = file => JSON.parse(read(file));
@@ -75,6 +78,16 @@ async function main() {
         const current = JSON.parse(read(p.file));
         const originals = JSON.parse(old);
         const comparable = current.map(q => {
+            if (choicePatches.has(q.id)) {
+                const before = originals.find(x => x.id === q.id);
+                const patch = choicePatches.get(q.id);
+                assert(before, q.id);
+                for (const field of Object.keys(patch)) assert.deepEqual(q[field], patch[field], q.id + ':' + field);
+                assert.equal(q.answer, before.answer, q.id);
+                assert.equal(q.choices[q.answer], before.choices[before.answer], q.id);
+                choicesReviewed++;
+                return {...q, prompt:before.prompt, choices:before.choices, answer:before.answer, explanation:before.explanation};
+            }
             if (!allowClarification || q.id !== 'japanese-g2-auxiliary-context-balance-001:q4') return q;
             const before = originals.find(x => x.id === q.id);
             assert(before, q.id);
@@ -198,21 +211,36 @@ async function main() {
     assert.match(harness.app.innerHTML,/3小単元を選択中/);
 
     const publicationRuns = [];
+    const solveRegisteredQuestions = count => {
+        for (let i=0;i<count;i++) {
+            harness.run("answer(state.session.questions[state.session.index].type==='text' ? state.session.questions[state.session.index].answers[0] : state.session.questions[state.session.index].type==='choice' ? state.session.questions[state.session.index].answer : String(state.session.questions[state.session.index].answer))");
+            assert(harness.app.innerHTML.includes(harness.run('esc(state.session.questions[state.session.index].explanation)')));
+            assert.match(harness.app.innerHTML,/class="explain"/);
+            harness.run('next()');
+        }
+    };
     for (const [uid, grade, subject, companion] of [
         ['repair-science-g3-buoyancy', 3, 'science', 'all25-forces'],
         ['repair-math-g2-boxplots', 2, 'math', 'exam-section-051'],
+        ['expand-japanese-g1-poetry', 1, 'japanese', 'exam-logic-g1'],
+        ['expand-english-g1-reading', 1, 'english', 'exam-section-082'],
+        ['expand-english-g3-participles', 3, 'english', 'exam-section-104'],
+        ['expand-science-g2-heat', 2, 'science', 'exam-section-135'],
+        ['expand-social-g3-consumers', 3, 'social', 'exam-section-181'],
+        ['expand-math-g2-probability', 2, 'math', 'exam-section-050'],
     ]) {
         if (!ready.some(u => u.id === uid)) continue;
         harness.click({action:'finish'});
         await harness.run(`start('practice',${JSON.stringify(uid)},25)`);
         verifySession(25);
-        for (let i=0; i<25; i++) harness.run("answer(state.session.questions[state.session.index].type==='choice' ? state.session.questions[state.session.index].answer : String(state.session.questions[state.session.index].answer)); next()");
+        solveRegisteredQuestions(25);
         assert.equal(harness.run('state.session.score'),25);
         assert(harness.run('state.session.finished'));
         harness.click({action:'finish'});
+        assert(sections.some(s=>s.id===companion && s.grade===grade && s.subject===subject), companion);
         await harness.run(`examGrade=${grade}; examSubject=${JSON.stringify(subject)}; examSelection=new Set(${JSON.stringify([uid,companion])}); startExam(25)`);
         verifySession(25);
-        for (let i=0; i<25; i++) harness.run("answer(state.session.questions[state.session.index].type==='choice' ? state.session.questions[state.session.index].answer : String(state.session.questions[state.session.index].answer)); next()");
+        solveRegisteredQuestions(25);
         assert.equal(harness.run('state.session.score'),25);
         assert.match(harness.app.innerHTML,/小単元別の結果/);
         assert.deepEqual(JSON.parse(harness.run('JSON.stringify(Object.values(state.session.examResults).map(x=>x.total).sort((a,b)=>a-b))')),[12,13]);
@@ -220,8 +248,10 @@ async function main() {
     }
 
     if (allowClarification) assert.equal(clarified, 1);
-    const report = { uniqueQuestions:bank.size, priorQuestionsPreserved:priorIds.size - clarified,
+    if (allowChoiceReview) assert.equal(choicesReviewed, choicePatches.size);
+    const report = { uniqueQuestions:bank.size, priorQuestionsPreserved:priorIds.size - clarified - choicesReviewed,
         questionsClarified:clarified,
+        questionsWithReviewedChoices:choicesReviewed,
         newUniquePromptQuestions:addedPrompts.size, audioFiles:audio, practiceStarts, examStarts, regular25, exam25,
         gradeSubject, completedG3ScienceRuns:[{mode:'practice',score:25},{mode:'exam',score:25,distribution:[8,8,9]}],
         completedPublicationRuns:publicationRuns };

@@ -1,0 +1,72 @@
+{
+  "questions": 25,
+  "normalized_prompts": 25,
+  "answer_positions": {
+    "1": 9,
+    "0": 8,
+    "2": 8
+  },
+  "svg_points_A": [
+    [
+      50,
+      140
+    ],
+    [
+      115,
+      104
+    ],
+    [
+      180,
+      68
+    ],
+    [
+      245,
+      86
+    ],
+    [
+      310,
+      113
+    ]
+  ],
+  "svg_points_B": [
+    [
+      50,
+      140
+    ],
+    [
+      115,
+      176
+    ],
+    [
+      180,
+      212
+    ],
+    [
+      245,
+      185
+    ],
+    [
+      310,
+      158
+    ]
+  ],
+  "json_sha256": "8df78faa35b775da46e1deba463799bdc7b212e9428655997b15f7bc1c2ad7b0",
+  "svg_sha256": "86420b693c8475912deafb477ed1f645033250a03df5baed456924a5b426ab6b",
+  "all_choices_read": true,
+  "all_explanations_read": true,
+  "browser_rendering_verified": false,
+  "correct_only_longest_before_additional_review": 16,
+  "correct_only_longest_after_additional_review": 8,
+  "correct_only_longest_ids": [
+    "EX-SCI2H-004",
+    "EX-SCI2H-006",
+    "EX-SCI2H-009",
+    "EX-SCI2H-013",
+    "EX-SCI2H-018",
+    "EX-SCI2H-020",
+    "EX-SCI2H-021",
+    "EX-SCI2H-024"
+  ],
+  "all_choices_reread_after_refinement": true,
+  "questions_changed_since_author_draft": 18
+}

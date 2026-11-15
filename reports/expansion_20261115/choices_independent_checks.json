@@ -1,0 +1,504 @@
+{
+  "reviewed_file": "data/coverage_repair/choice_review_corrections.json",
+  "sha256": "3ac26a60bd9147d10acae57848dbf491ae378a498cef8b86ce6f33aad970e41a",
+  "baseline": "/tmp/manabi-publish-20261114/dist/data/catalog.json and packs",
+  "count": 31,
+  "checks": [
+    {
+      "id": "all25-cells-p1:q03",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        29,
+        26,
+        23
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-cells-p1:q06",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        27,
+        28,
+        28
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-cells-p1:q09",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        27,
+        27,
+        30
+      ],
+      "correct_only_longest": true
+    },
+    {
+      "id": "all25-cells-p1:q12",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        27,
+        28,
+        29
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-cells-p1:q15",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        26,
+        27,
+        38
+      ],
+      "correct_only_longest": true
+    },
+    {
+      "id": "all25-cells-p1:q18",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        32,
+        33,
+        33
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-cells-p1:q21",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        33,
+        33,
+        32
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-cells-p1:q24",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        31,
+        30,
+        26
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-electrolysis-p1:q06",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        37,
+        30,
+        33
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-electrolysis-p1:q09",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        37,
+        36,
+        29
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-electrolysis-p1:q12",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        33,
+        34,
+        33
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-electrolysis-p1:q15",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        31,
+        33,
+        31
+      ],
+      "correct_only_longest": true
+    },
+    {
+      "id": "all25-electrolysis-p1:q18",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        35,
+        35,
+        33
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-electrolysis-p1:q21",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        23,
+        31,
+        24
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-electrolysis-p1:q24",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        24,
+        23,
+        31
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q03",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        28,
+        36,
+        29
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q06",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        37,
+        28,
+        35
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q09",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        31,
+        33,
+        32
+      ],
+      "correct_only_longest": true
+    },
+    {
+      "id": "all25-evolution-p1:q12",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        39,
+        34,
+        37
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q15",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        28,
+        33,
+        32
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q18",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        35,
+        35,
+        32
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q21",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        25,
+        31,
+        28
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-evolution-p1:q24",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        30,
+        36,
+        27
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-static-p1:q03",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        25,
+        27,
+        24
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-static-p1:q06",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        26,
+        32,
+        31
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-static-p1:q09",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        23,
+        22,
+        27
+      ],
+      "correct_only_longest": true
+    },
+    {
+      "id": "all25-static-p1:q12",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        31,
+        34,
+        29
+      ],
+      "correct_only_longest": true
+    },
+    {
+      "id": "all25-static-p1:q15",
+      "answer_index": 2,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        36,
+        32,
+        35
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-static-p1:q18",
+      "answer_index": 1,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": true,
+      "explanation_changed": true,
+      "choice_lengths": [
+        32,
+        28,
+        30
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-static-p1:q21",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        26,
+        31,
+        28
+      ],
+      "correct_only_longest": false
+    },
+    {
+      "id": "all25-static-p1:q24",
+      "answer_index": 0,
+      "index_unchanged": true,
+      "correct_text_unchanged": true,
+      "all_choices_same_target": true,
+      "unique_choices": true,
+      "prompt_changed": false,
+      "explanation_changed": true,
+      "choice_lengths": [
+        24,
+        27,
+        31
+      ],
+      "correct_only_longest": false
+    }
+  ]
+}

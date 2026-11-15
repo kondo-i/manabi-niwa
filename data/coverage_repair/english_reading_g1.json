@@ -1,0 +1,427 @@
+[
+  {
+    "id": "EX-ENG1R-001",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【クラブの案内】\nArt Club\nWe meet on Tuesdays and Fridays.\nTime: 3:30–4:30 p.m.\nPlace: Room 2\nPlease bring a pencil and some paper.\n\n金曜日に参加する人が行く場所は？",
+    "choices": [
+      "Room 2",
+      "Room 3",
+      "体育館"
+    ],
+    "answer": 0,
+    "explanation": "Placeの行にはRoom 2とある。曜日と時刻の行とは分けて、場所の情報を探そう。",
+    "status": "prototype",
+    "learningContent": "掲示から場所を抽出"
+  },
+  {
+    "id": "EX-ENG1R-002",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【クラブの案内】\nArt Club\nWe meet on Tuesdays and Fridays.\nTime: 3:30–4:30 p.m.\nPlace: Room 2\nPlease bring a pencil and some paper.\n\n案内にある活動日の組み合わせは？",
+    "choices": [
+      "火曜日と木曜日",
+      "水曜日と金曜日",
+      "火曜日と金曜日"
+    ],
+    "answer": 2,
+    "explanation": "Tuesdays and Fridaysが活動日。曜日名を二つとも確かめ、片方だけ合う組を選ばないようにしよう。",
+    "status": "prototype",
+    "learningContent": "曜日の複数条件"
+  },
+  {
+    "id": "EX-ENG1R-003",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【クラブの案内】\nArt Club\nWe meet on Tuesdays and Fridays.\nTime: 3:30–4:30 p.m.\nPlace: Room 2\nPlease bring a pencil and some paper.\n\nこの活動に持っていく物として、案内に合う組は？",
+    "choices": [
+      "鉛筆と紙",
+      "鉛筆とボール",
+      "紙と昼食"
+    ],
+    "answer": 0,
+    "explanation": "bring a pencil and some paperが持ち物の指示。時刻や場所ではなく、bringの後に並ぶ二つの物を読む。",
+    "status": "prototype",
+    "learningContent": "指示から持ち物を抽出"
+  },
+  {
+    "id": "EX-ENG1R-004",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【エミの自己紹介】\nI am Emi. I like music and animals. I can play the guitar, but I cannot play the piano. I have two cats. I play with them after school.\n\nエミができることは？",
+    "choices": [
+      "ピアノを弾くこと",
+      "ギターを弾くこと",
+      "ギターとピアノの両方を弾くこと"
+    ],
+    "answer": 1,
+    "explanation": "can play the guitarとcannot play the pianoを対比して読む。好きなmusicという語だけで、どの楽器も演奏できると判断しない。",
+    "status": "prototype",
+    "learningContent": "canとcannotの対照"
+  },
+  {
+    "id": "EX-ENG1R-005",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【エミの自己紹介】\nI am Emi. I like music and animals. I can play the guitar, but I cannot play the piano. I have two cats. I play with them after school.\n\n最後の文のthemが指すものは？",
+    "choices": [
+      "ギターとピアノ",
+      "2匹の猫",
+      "音楽と動物"
+    ],
+    "answer": 1,
+    "explanation": "themの直前にはtwo catsが出ている。I play with themは、その猫たちと遊ぶという意味。代名詞とその前の具体的な名詞を結び付けよう。",
+    "status": "prototype",
+    "learningContent": "代名詞の指示対象"
+  },
+  {
+    "id": "EX-ENG1R-006",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【エミの自己紹介】\nI am Emi. I like music and animals. I can play the guitar, but I cannot play the piano. I have two cats. I play with them after school.\n\n「ギターを弾けて、動物が好きな人」を探している。この文から、エミは条件に合う？",
+    "choices": [
+      "ギターの条件だけに合う",
+      "動物の条件だけに合う",
+      "二つの条件に合う"
+    ],
+    "answer": 2,
+    "explanation": "I can play the guitarとI like ... animalsの両方が明記されている。離れた文の情報を合わせて判断しよう。",
+    "status": "prototype",
+    "learningContent": "離れた情報の統合"
+  },
+  {
+    "id": "EX-ENG1R-007",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【校内の案内】\nYou are at the school gate. Go straight to the hall. The library is on your left. The music room is on your right. The science room is next to the music room.\n語注：gate＝門、hall＝玄関ホール、go straight＝まっすぐ進む\n\n門からまっすぐホールへ進んだとき、左側にある部屋は？",
+    "choices": [
+      "図書室",
+      "音楽室",
+      "理科室"
+    ],
+    "answer": 0,
+    "explanation": "on your leftの直前の主語はThe library。左と右を表す語を区別し、基準となる進む向きも確認しよう。",
+    "status": "prototype",
+    "learningContent": "位置関係の基準"
+  },
+  {
+    "id": "EX-ENG1R-008",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【校内の案内】\nYou are at the school gate. Go straight to the hall. The library is on your left. The music room is on your right. The science room is next to the music room.\n語注：gate＝門、hall＝玄関ホール、go straight＝まっすぐ進む\n\n理科室の場所をたずねられた。案内の内容に合う説明は？",
+    "choices": [
+      "図書室の中にある",
+      "学校の門の外にある",
+      "音楽室の隣にある"
+    ],
+    "answer": 2,
+    "explanation": "The science room is next to the music roomと明記されている。next toは隣であり、inやoutsideの意味ではない。",
+    "status": "prototype",
+    "learningContent": "位置表現の言い換え"
+  },
+  {
+    "id": "EX-ENG1R-009",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【アイコの土曜日】\n10:00–11:00 Play tennis with May\n12:00 Have lunch at home\n14:00–15:00 Study at the library\n16:00 Meet my brother at the station\n\nアイコが12時にいる予定の場所は？",
+    "choices": [
+      "図書館",
+      "駅",
+      "家"
+    ],
+    "answer": 2,
+    "explanation": "12:00の行にはat homeとある。図書館は14時から、駅は16時なので、時刻と場所を同じ行で対応させよう。",
+    "status": "prototype",
+    "learningContent": "予定表の時刻と場所"
+  },
+  {
+    "id": "EX-ENG1R-010",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【アイコの土曜日】\n10:00–11:00 Play tennis with May\n12:00 Have lunch at home\n14:00–15:00 Study at the library\n16:00 Meet my brother at the station\n\n予定の順番に合うものは？",
+    "choices": [
+      "昼食→テニス→図書館",
+      "テニス→昼食→図書館",
+      "テニス→図書館→昼食"
+    ],
+    "answer": 1,
+    "explanation": "10時からテニス、12時に昼食、14時から図書館。時刻の小さい順に並べ、予定表の流れを整理しよう。",
+    "status": "prototype",
+    "learningContent": "時系列の整理"
+  },
+  {
+    "id": "EX-ENG1R-011",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【アイコの土曜日】\n10:00–11:00 Play tennis with May\n12:00 Have lunch at home\n14:00–15:00 Study at the library\n16:00 Meet my brother at the station\n\nアイコは16時に、誰とどこで会う予定？",
+    "choices": [
+      "メイと駅で会う",
+      "兄または弟と図書館で会う",
+      "兄または弟と駅で会う"
+    ],
+    "answer": 2,
+    "explanation": "16:00の行はMeet my brother at the station。brotherだけでは兄か弟かを決められないので、そこは限定せず、人と場所を合わせて答える。",
+    "status": "prototype",
+    "learningContent": "人物と場所・推論の限界"
+  },
+  {
+    "id": "EX-ENG1R-012",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【図書館の案内】\nOpen: Monday–Friday, 9:00 a.m.–4:00 p.m.\nClosed: Saturday and Sunday\nYou can borrow two books at a time. Please bring your library card.\n語注：borrow＝借りる、at a time＝一度に\n\n月曜日から金曜日に、この図書館を利用できる時刻はどれ？",
+    "choices": [
+      "午後3時30分",
+      "午前8時30分",
+      "午後4時30分"
+    ],
+    "answer": 0,
+    "explanation": "開館は午前9時から午後4時。午後3時30分はその間に入る。午前8時30分は開館前、午後4時30分は閉館後。",
+    "status": "prototype",
+    "learningContent": "時間の範囲を照合"
+  },
+  {
+    "id": "EX-ENG1R-013",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【図書館の案内】\nOpen: Monday–Friday, 9:00 a.m.–4:00 p.m.\nClosed: Saturday and Sunday\nYou can borrow two books at a time. Please bring your library card.\n語注：borrow＝借りる、at a time＝一度に\n\n土曜日の利用について、案内に合うものは？",
+    "choices": [
+      "土曜日は午前だけ開く",
+      "土曜日は休館日である",
+      "土曜日は午後だけ開く"
+    ],
+    "answer": 1,
+    "explanation": "Closed: Saturday and Sundayとあり、土曜日と日曜日は休館。平日の開館時刻を土曜日にも当てはめないようにしよう。",
+    "status": "prototype",
+    "learningContent": "例外・休館情報の読み取り"
+  },
+  {
+    "id": "EX-ENG1R-014",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【図書館の案内】\nOpen: Monday–Friday, 9:00 a.m.–4:00 p.m.\nClosed: Saturday and Sunday\nYou can borrow two books at a time. Please bring your library card.\n語注：borrow＝借りる、at a time＝一度に\n\n本を借りる人が持っていく必要がある物は？",
+    "choices": [
+      "学生服",
+      "図書館カード",
+      "英語のノート"
+    ],
+    "answer": 1,
+    "explanation": "Please bring your library cardが持参の指示。borrow two booksは借りられる冊数であり、持参する物ではない。",
+    "status": "prototype",
+    "learningContent": "行動のための必要情報"
+  },
+  {
+    "id": "EX-ENG1R-015",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【ケンの日曜日】\nLast Sunday, Ken went to the park in the morning. He played soccer there. In the afternoon, he visited his grandmother. He did not watch TV that day.\n語注：visited＝訪ねた\n\n出来事が起きた順番に合うものは？",
+    "choices": [
+      "祖母を訪ねる→公園へ行く→サッカーをする",
+      "公園へ行く→祖母を訪ねる→サッカーをする",
+      "公園へ行く→サッカーをする→祖母を訪ねる"
+    ],
+    "answer": 2,
+    "explanation": "in the morningの公園とサッカーが先、in the afternoonの祖母への訪問が後。時間表現と各文のつながりを一緒に読む。",
+    "status": "prototype",
+    "learningContent": "過去の出来事の順序"
+  },
+  {
+    "id": "EX-ENG1R-016",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【ケンの日曜日】\nLast Sunday, Ken went to the park in the morning. He played soccer there. In the afternoon, he visited his grandmother. He did not watch TV that day.\n語注：visited＝訪ねた\n\nケンがその日にしなかったこととして、本文に書かれているのは？",
+    "choices": [
+      "テレビを見ること",
+      "サッカーをすること",
+      "祖母を訪ねること"
+    ],
+    "answer": 0,
+    "explanation": "did not watch TVが否定されている行動。前の二つの文は実際にしたことなので、did notの後の動作を正確に取り出そう。",
+    "status": "prototype",
+    "learningContent": "過去の否定と事実"
+  },
+  {
+    "id": "EX-ENG1R-017",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【ケンの日曜日】\nLast Sunday, Ken went to the park in the morning. He played soccer there. In the afternoon, he visited his grandmother. He did not watch TV that day.\n語注：visited＝訪ねた\n\nHe played soccer there.のthereが指す場所は？",
+    "choices": [
+      "祖母の家",
+      "学校",
+      "公園"
+    ],
+    "answer": 2,
+    "explanation": "thereは直前の文のthe parkを指す。後に出てくる祖母の家や、本文にない学校を補って読まないようにしよう。",
+    "status": "prototype",
+    "learningContent": "場所を指す語の照応"
+  },
+  {
+    "id": "EX-ENG1R-018",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【昼食メニュー】\nA: rice, fish, tea\nB: bread, egg, water\nC: rice, chicken, water\n語注：rice＝ご飯、fish＝魚、chicken＝鶏肉\n\n「ご飯と水があり、魚は含まれないメニュー」を選びたい。合うものは？",
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Cにはriceとwaterがあり、fishはない。Aにはfishがあり、Bにはriceがない。三つの条件を一つずつ照合しよう。",
+    "status": "prototype",
+    "learningContent": "複数条件に合う選択"
+  },
+  {
+    "id": "EX-ENG1R-019",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【昼食メニュー】\nA: rice, fish, tea\nB: bread, egg, water\nC: rice, chicken, water\n語注：rice＝ご飯、fish＝魚、chicken＝鶏肉\n\nAとBのメニューを比べた説明として、表に合うものは？",
+    "choices": [
+      "Aの飲み物はお茶、Bの飲み物は水",
+      "AもBも飲み物はお茶",
+      "AもBも飲み物は水"
+    ],
+    "answer": 0,
+    "explanation": "Aの最後の項目はtea、Bはwater。比較するときは、同じ種類の情報同士を取り出して比べよう。",
+    "status": "prototype",
+    "learningContent": "二つの資料の比較"
+  },
+  {
+    "id": "EX-ENG1R-020",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【教室での会話】\nTom: Can I use your red pen?\nYui: Sorry, I am using it now. You can use my blue pen.\nTom: Thank you.\n語注：Can I use ...?＝…を使ってもいいですか\n\nユイがトムに使ってよいと言った物は？",
+    "choices": [
+      "赤いペン",
+      "青いペン",
+      "赤と青の両方のペン"
+    ],
+    "answer": 1,
+    "explanation": "トムが最初に頼んだのは赤だが、ユイが貸せると言ったのはmy blue pen。依頼とその返答を区別して読む。",
+    "status": "prototype",
+    "learningContent": "依頼と返答の食い違い"
+  },
+  {
+    "id": "EX-ENG1R-021",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【教室での会話】\nTom: Can I use your red pen?\nYui: Sorry, I am using it now. You can use my blue pen.\nTom: Thank you.\n語注：Can I use ...?＝…を使ってもいいですか\n\nユイが赤いペンを貸せない理由は？",
+    "choices": [
+      "赤いペンを持っていないから",
+      "今、自分が使っているから",
+      "赤いペンが壊れているから"
+    ],
+    "answer": 1,
+    "explanation": "I am using it nowと理由が述べられている。itは依頼された赤いペン。本文にない故障などを理由にしない。",
+    "status": "prototype",
+    "learningContent": "理由を表す発言の読み取り"
+  },
+  {
+    "id": "EX-ENG1R-022",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【クラスへのメッセージ】\nLet’s clean Green Park on Saturday. We meet at the park gate at 9:00 a.m. Please bring gloves. Send me a message by Friday.\nFrom: Rina\n語注：gloves＝手袋、by Friday＝金曜日までに\n\nこのメッセージの主な目的は？",
+    "choices": [
+      "土曜日の公園清掃への参加を呼びかけること",
+      "金曜日の図書館の休館を伝えること",
+      "毎朝の登校時刻を変更すること"
+    ],
+    "answer": 0,
+    "explanation": "最初のLet’s clean Green Park on Saturdayが中心の呼びかけ。その後の集合場所・持ち物・返信期限は、その活動に参加するための情報。",
+    "status": "prototype",
+    "learningContent": "文章全体の目的"
+  },
+  {
+    "id": "EX-ENG1R-023",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【クラスへのメッセージ】\nLet’s clean Green Park on Saturday. We meet at the park gate at 9:00 a.m. Please bring gloves. Send me a message by Friday.\nFrom: Rina\n語注：gloves＝手袋、by Friday＝金曜日までに\n\n返信の期限と、公園で集まる日の正しい組は？",
+    "choices": [
+      "返信は金曜日まで、集合は土曜日",
+      "返信は土曜日まで、集合は金曜日",
+      "返信も集合も土曜日"
+    ],
+    "answer": 0,
+    "explanation": "by Fridayは返信期限、on Saturdayは清掃の日。9:00は土曜日の集合時刻であり、返信の曜日とは別の情報。",
+    "status": "prototype",
+    "learningContent": "期限と実施日の区別"
+  },
+  {
+    "id": "EX-ENG1R-024",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【落とし物の一覧とミナのメモ】\nBag 1: blue, a star picture, two books inside\nBag 2: blue, a cat picture, one book inside\nBag 3: red, a star picture, one book inside\nMina: My bag is blue. It has a cat picture.\n語注：inside＝中に\n\nミナのメモに合うかばんは？",
+    "choices": [
+      "Bag 2",
+      "Bag 1",
+      "Bag 3"
+    ],
+    "answer": 0,
+    "explanation": "blueとa cat pictureの両方に合うのはBag 2。青色だけならBag 1も当てはまるので、絵の条件まで確認しよう。",
+    "status": "prototype",
+    "learningContent": "一覧とメモを照合"
+  },
+  {
+    "id": "EX-ENG1R-025",
+    "unitId": "expand-english-g1-reading",
+    "grade": 1,
+    "subject": "english",
+    "type": "choice",
+    "prompt": "【落とし物の一覧とミナのメモ】\nBag 1: blue, a star picture, two books inside\nBag 2: blue, a cat picture, one book inside\nBag 3: red, a star picture, one book inside\nMina: My bag is blue. It has a cat picture.\n語注：inside＝中に\n\nBag 1とBag 2を区別するため、色以外に使える情報はどれ？",
+    "choices": [
+      "どちらも青色だという情報",
+      "かばんに付いた絵の種類",
+      "どちらもかばんだという情報"
+    ],
+    "answer": 1,
+    "explanation": "Bag 1は星、Bag 2は猫の絵。両方に共通する青色やbagという分類だけでは区別できない。違いになる情報を選ぼう。",
+    "status": "prototype",
+    "learningContent": "識別に必要な情報の選択"
+  }
+]

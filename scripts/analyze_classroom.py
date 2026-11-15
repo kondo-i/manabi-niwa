@@ -196,6 +196,32 @@ def expect_publication(delta, bank, previous):
         require((q['grade'], q['subject'], q['unitId']) == assignment, f'Unexpected added assignment: {qid}')
 
 
+def expect_expansion(delta, bank, previous):
+    assignments = {
+        'EX-JPN1P': (1, 'japanese', 'expand-japanese-g1-poetry'),
+        'EX-ENG1R': (1, 'english', 'expand-english-g1-reading'),
+        'EX-ENG3P': (3, 'english', 'expand-english-g3-participles'),
+        'EX-SCI2H': (2, 'science', 'expand-science-g2-heat'),
+        'EX-SOC3C': (3, 'social', 'expand-social-g3-consumers'),
+        'EX-MATH2P': (2, 'math', 'expand-math-g2-probability'),
+    }
+    expected = {f'{prefix}-{i:03}' for prefix in assignments for i in range(1,26)}
+    require(len(previous) == 8848, 'Expansion baseline must have 8,848 questions')
+    require(set(delta['added_ids']) == expected and not delta['deleted_ids'], 'Unexpected expansion additions or deletions')
+    patches = {q['id']:q for q in read_json(Path(__file__).resolve().parents[1] / 'data/coverage_repair/choice_review_corrections.json')}
+    require(len(patches) == 31, 'Exactly 31 reviewed combination questions are expected')
+    require({q['id'] for q in delta['changed_questions']} == set(patches), 'Unexpected existing content changes')
+    for qid, patch in patches.items():
+        before, after = previous[qid], bank[qid]
+        require(after['answer'] == before['answer'] and answer_text(after) == answer_text(before), f'Correct answer changed: {qid}')
+        require(all(after[k] == v for k,v in patch.items()), f'Patch differs: {qid}')
+        allowed = {'prompt','choices','answer','explanation'}
+        require(all(before.get(k) == after.get(k) for k in set(before)|set(after) if k not in allowed), f'Metadata changed: {qid}')
+    for qid in expected:
+        q = bank[qid]
+        require((q['grade'],q['subject'],q['unitId']) == assignments[qid.rsplit('-',1)[0]], f'Unexpected expansion assignment: {qid}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('runtime_dir', type=Path)
@@ -204,6 +230,7 @@ def main():
     acceptance.add_argument('--expect-repair', action='store_true', help='Require exactly the reviewed 75 additions and five translation fixes')
     acceptance.add_argument('--expect-conjugation', action='store_true', help='Require 25 conjugation additions and preserve all previous 8,773 questions')
     acceptance.add_argument('--expect-publication', action='store_true', help='Require 50 publication additions and one clarification')
+    acceptance.add_argument('--expect-expansion', action='store_true', help='Require 150 additions and 31 reviewed choice corrections')
     args = parser.parse_args()
     runtime, baseline = args.runtime_dir.resolve(), args.baseline_dir.resolve()
     catalog, bank, unit_ids, packs = load_runtime(runtime)
@@ -216,6 +243,8 @@ def main():
         expect_conjugation(delta, bank, previous)
     if args.expect_publication:
         expect_publication(delta, bank, previous)
+    if args.expect_expansion:
+        expect_expansion(delta, bank, previous)
     by_combination = []
     for grade in (1, 2, 3):
         for subject in SUBJECTS:
@@ -235,7 +264,25 @@ def main():
         'repair_delta_acceptance': 'passed' if args.expect_repair else 'not requested',
         'conjugation_delta_acceptance': 'passed' if args.expect_conjugation else 'not requested',
         'publication_delta_acceptance': 'passed' if args.expect_publication else 'not requested',
+        'expansion_delta_acceptance': 'passed' if args.expect_expansion else 'not requested',
     }
+    if args.expect_expansion:
+        audited_ids = set(delta['added_ids']) | {x['id'] for x in delta['changed_questions']}
+        cue_rows = []
+        for qid in sorted(audited_ids):
+            q = bank[qid]
+            if q['type'] != 'choice': continue
+            lengths = [len(x) for x in q['choices']]
+            other_max = max(n for i,n in enumerate(lengths) if i != q['answer'])
+            cue_rows.append([qid,q['unitId'],q['answer'],lengths[q['answer']],other_max,
+                             int(lengths[q['answer']] > other_max)])
+        with (runtime/'choice_cues.csv').open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.writer(f,lineterminator='\n')
+            writer.writerow(['ID','単元ID','正答index','正答文字数','最長誤答文字数','正答のみ最長_要本文判断'])
+            writer.writerows(cue_rows)
+        report['choice_cue_screening'] = {'questions':len(cue_rows),
+            'correct_strictly_longest':sum(row[-1] for row in cue_rows),
+            'caution':'長さは点検候補の抽出値で、正答推測の可否や問題の良否の機械判定ではない。内容の並行性と一意性は別途全問精査。'}
     with (runtime / 'unit_quality.csv').open('w', encoding='utf-8-sig', newline='') as file:
         writer = csv.writer(file, lineterminator='\n')
         writer.writerow(['画面', '学年', '教科', '章', '単元', 'ID', '実ID数', '正規化問題文数',
@@ -256,7 +303,8 @@ def main():
                       'added': delta['added_count'], 'changed': delta['changed_count'],
                       'deleted': delta['deleted_count'], 'repair_delta_acceptance': report['repair_delta_acceptance'],
                       'conjugation_delta_acceptance': report['conjugation_delta_acceptance'],
-                      'publication_delta_acceptance': report['publication_delta_acceptance']},
+                      'publication_delta_acceptance': report['publication_delta_acceptance'],
+                      'expansion_delta_acceptance': report['expansion_delta_acceptance']},
                      ensure_ascii=False))
 
 
