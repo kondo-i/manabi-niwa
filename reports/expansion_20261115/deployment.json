@@ -1,0 +1,15 @@
+{
+  "project_id": "appgprj_6adf49333e2081918804182bd0af840b",
+  "version_number": 26,
+  "version_id": "appgprj_6adf49333e2081918804182bd0af840b~appgver_eb6f3dac7f90819188d40b304c7cb34d",
+  "deployment_id": "appgdep_6af9c1d3b3048191aea76a5ab1771b08",
+  "status": "succeeded",
+  "url": "https://kondo-study-lab.vast-stone-7426.chatgpt.site",
+  "site_source_sha": "4204b05376a82e5864b210b2e78eb244a0ee4271",
+  "curriculum_source_sha": "5898be516e5488563b9c8804ad44bbb229c14f8e",
+  "published_at": "2026-11-15T14:29:52.040394+00:00",
+  "access_mode": "public",
+  "access_mode_changed": false,
+  "browser_qa_this_release": false,
+  "iphone_qa": false
+}

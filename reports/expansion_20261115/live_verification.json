@@ -1,0 +1,99 @@
+{
+  "url": "https://kondo-study-lab.vast-stone-7426.chatgpt.site",
+  "status": "verified by native publication and HTTP reads",
+  "version_number": 26,
+  "site_source_sha": "4204b05376a82e5864b210b2e78eb244a0ee4271",
+  "curriculum_source_sha": "5898be516e5488563b9c8804ad44bbb229c14f8e",
+  "regular_units": 353,
+  "exam_sections": 282,
+  "question_ids": 8998,
+  "files_verified": [
+    {
+      "file": "app.js",
+      "sha256": "c1381af6cbddbd6a8e88c0e639023f57d5a15829221e899f840691b8f1cd3c77",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "content.js",
+      "sha256": "df522024f0fd09735a713a0abddf5c06ced10a06b96e69ec9473705418dfa620",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/catalog.json",
+      "sha256": "0525497e57093b349b44e477651a78fab1c1fa9a5ec5a4901535e87134af6b58",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/figures/heat-temperature.svg",
+      "sha256": "86420b693c8475912deafb477ed1f645033250a03df5baed456924a5b426ab6b",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/figures/probability-two-coins.svg",
+      "sha256": "2eade005fee43b9d80ff54c3565e819a4428cd11ccb17f907fc1fc320ed59e40",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/all25-cells-p1.json",
+      "sha256": "c277e3565c8d909fc15ffe7668e80c746ce3f5d31058012b0d85905b78d63363",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/all25-electrolysis-p1.json",
+      "sha256": "f3f0157ff2b9af3ce77f72af55f3bc8ad36e175187f6b3c615a837992892dc59",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/all25-evolution-p1.json",
+      "sha256": "9c2d3bedcc13ae1ca9ac0827f1d0859f10070d2909dd620cb0f50ba1889f1076",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/all25-static-p1.json",
+      "sha256": "3190e53413177facedc3c7ddb46fc59fbd2311f0c1966f3009496a27d5a97925",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/expand-english-g1-reading-p1.json",
+      "sha256": "99b7a49a2ff222f7a8b58ba61869c08533f7b3fbca26cb4bfc88559149132f51",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/expand-english-g3-participles-p1.json",
+      "sha256": "000a206991636dc6fe20ef78b950cb100faf4c8e6fc498317f00791124b991df",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/expand-japanese-g1-poetry-p1.json",
+      "sha256": "55c8ff318ca523c00c2b182a68d972ebb2166bb7b2dcef242b791bb1f8fd0223",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/expand-math-g2-probability-p1.json",
+      "sha256": "91affe27bb9460365e762b480c3d16282dd0841ea01e17958a2752a1481f16fb",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/expand-science-g2-heat-p1.json",
+      "sha256": "8df78faa35b775da46e1deba463799bdc7b212e9428655997b15f7bc1c2ad7b0",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "data/packs/expand-social-g3-consumers-p1.json",
+      "sha256": "c50f381bc3b0b8c05c46451abf0862d92138387c056ca525d388bd319dd23685",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "index.html",
+      "sha256": "c204b3450a058141cf9e36cc15732d0e75bbb539a98a7fccc7963d67ab15bce1",
+      "matches_promoted_source": true
+    },
+    {
+      "file": "release.json",
+      "sha256": "1c8e79da8bfac26495960311918c67c764a48786bb045dee1069152e87cf1126",
+      "matches_promoted_source": true
+    }
+  ],
+  "browser_qa": false,
+  "iphone_qa": false
+}
