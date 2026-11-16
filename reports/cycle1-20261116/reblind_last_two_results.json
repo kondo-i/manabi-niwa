@@ -1,0 +1,18 @@
+[
+  {
+    "id": "C1-SOC-G2-F02-Q01",
+    "chosen_answer": "収穫量が変わると年貢の量も同じ向きに変わる",
+    "rationale": "年貢の量は、収穫量に固定された正の割合を掛けた量である。割合が0％より大きいので、収穫量が増えれば年貢も増え、収穫量が減れば年貢も減る。免除や未納もないため、領主が受け取る米の量も同じ関係になる。実際の江戸時代の制度を一般化する問題ではなく、明示された仮定の下で一意に解ける。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "chosen_answer": "この三つのかばん全て。",
+    "rationale": "最上級the cheapestの比較範囲はof these three bagsによって、この三つのかばんに限定されている。店にあるかばん全体や話し手の所有するかばん全体という範囲は英文に示されていない。選択肢の日本語は英文の比較範囲と一致している。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  }
+]

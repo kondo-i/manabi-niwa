@@ -1,0 +1,194 @@
+[
+  {
+    "family_id": "C1-ENG-G1-F01",
+    "subject": "english",
+    "grade": 1,
+    "unit": "be動詞と一般動詞の疑問文",
+    "skill": "述語と主語から疑問文の形を選ぶ",
+    "template": "身分・所在・順番と日常の動作をたずねる場面",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "low",
+    "risk_reason": "基本文法の条件選択。機械検査は文法的な内容正当性を保証しない。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p2 Unit1–2、be動詞・一般動詞の形/意味/用法"
+  },
+  {
+    "family_id": "C1-ENG-G1-F02",
+    "subject": "english",
+    "grade": 1,
+    "unit": "canの意味と働き",
+    "skill": "文脈からcanの能力・許可・依頼の働きを読む",
+    "template": "能力紹介・許可・依頼・可能性を文脈で区別する",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p2 Unit2 can、PDF p4 Real Life English2 許可と依頼"
+  },
+  {
+    "family_id": "C1-ENG-G1-F03",
+    "subject": "english",
+    "grade": 1,
+    "unit": "一般動詞の過去形",
+    "skill": "過去の出来事に合う動詞の形を選ぶ",
+    "template": "肯定・否定・疑問・応答を異なる場面で扱う",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "low",
+    "risk_reason": "基本文法の条件選択。機械検査は文法的な内容正当性を保証しない。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p6 Unit9 一般動詞の過去形（疑問文・否定文を含む）"
+  },
+  {
+    "family_id": "C1-ENG-G1-F04",
+    "subject": "english",
+    "grade": 1,
+    "unit": "現在進行形",
+    "skill": "今進行中の動作をbe動詞とing形で表す",
+    "template": "実況・否定・疑問・応答・単複主語を使い分ける",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "low",
+    "risk_reason": "基本文法の条件選択。機械検査は文法的な内容正当性を保証しない。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p5 Unit7 現在進行形、Grammar for Communication6"
+  },
+  {
+    "family_id": "C1-ENG-G2-F01",
+    "subject": "english",
+    "grade": 2,
+    "unit": "義務・禁止・必要がないこと",
+    "skill": "must・must not・have to・do not have toの意味を区別する",
+    "template": "学校・施設・活動の規則を英文に対応づける",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p4 Unit4 have to/do not have to・must/must not"
+  },
+  {
+    "family_id": "C1-ENG-G2-F02",
+    "subject": "english",
+    "grade": 2,
+    "unit": "過去の必要がないこと",
+    "skill": "did not have toと実際の行為を分けて読む",
+    "template": "過去に必要がなかったことから実行の有無を推論しない",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p4 Unit4 have to/do not have toとPDF p2 Unit0過去形の組合せ（did not have to自体の掲載は未確認）"
+  },
+  {
+    "family_id": "C1-ENG-G2-F03",
+    "subject": "english",
+    "grade": 2,
+    "unit": "目的を表す不定詞",
+    "skill": "行為とその目的の関係をto不定詞で読む",
+    "template": "行動の理由を目的として表す・読み取る",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "low",
+    "risk_reason": "基本文法の条件選択。機械検査は文法的な内容正当性を保証しない。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p3 Unit3 不定詞、PDF p4 Grammar for Communication3 目的を伝える"
+  },
+  {
+    "family_id": "C1-ENG-G2-F04",
+    "subject": "english",
+    "grade": 2,
+    "unit": "最上級と比較の範囲",
+    "skill": "最上級の範囲を限定する語句を正確に読む",
+    "template": "クラス・列挙集団・期間・所有物の範囲を保つ",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p6 Unit6 比較表現 the ...est/the most .../best"
+  },
+  {
+    "family_id": "C1-ENG-G3-F01",
+    "subject": "english",
+    "grade": 3,
+    "unit": "現在完了と過去の時点",
+    "skill": "現在までのつながりと終わった過去の時点を区別する",
+    "template": "継続・経験・完了と特定過去の時点を区別する",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p3 Grammar for Communication1 現在完了形・現在完了進行形"
+  },
+  {
+    "family_id": "C1-ENG-G3-F02",
+    "subject": "english",
+    "grade": 3,
+    "unit": "過去分詞による名詞修飾",
+    "skill": "修飾される名詞と受け身の関係を読む",
+    "template": "作者・製造地・使用言語・撮影者・譲渡者を名詞に結びつける",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p5 Unit4 RT1/RT2 過去分詞・現在分詞"
+  },
+  {
+    "family_id": "C1-ENG-G3-F03",
+    "subject": "english",
+    "grade": 3,
+    "unit": "関係代名詞による修飾",
+    "skill": "修飾節内の主語と目的語の関係を読む",
+    "template": "人物・物を説明する節の欠けた成分や数の一致を選ぶ",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p6 Unit5 関係代名詞who・that/which（主格・目的格）"
+  },
+  {
+    "family_id": "C1-ENG-G3-F04",
+    "subject": "english",
+    "grade": 3,
+    "unit": "間接疑問の語順",
+    "skill": "疑問詞の後を主語と動詞の順で表す",
+    "template": "所在・開始時刻・理由・習慣・過去の行先を文に埋め込む",
+    "parameter_spec": {
+      "variants": "文脈と文構造を変えた5問。数値差分による量産ではない。"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "助動詞の別解・実行有無・比較範囲・修飾関係・語順の一意性を内容監査する。",
+    "question_count": 5,
+    "source_scope": "東京書籍NEW HORIZON令和7年度年間指導計画を学習事項の配置の参考として実読。英語の採択出版社は未指定のため、採択版との完全対応や各設問の英文の出典とはしない。 PDF p5 Unit4 Part1 間接疑問文"
+  }
+]

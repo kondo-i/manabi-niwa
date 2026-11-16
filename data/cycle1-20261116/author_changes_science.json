@@ -1,0 +1,4346 @@
+[
+  {
+    "id": "C1-SCI-G1-F01-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 44頁（本文37頁）物質のすがた・密度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 44頁（本文37頁）物質のすがた・密度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 44頁（本文37頁）物質のすがた・密度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 44頁（本文37頁）物質のすがた・密度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 10頁「密度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 44頁（本文37頁）物質のすがた・密度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "field": "choices",
+    "before": [
+      "20 %",
+      "25 %",
+      "0.2 %"
+    ],
+    "after": [
+      "20 %",
+      "25 %",
+      "80 %"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "field": "explanation",
+    "before": "質量パーセント濃度は、溶質の質量を溶質と水の質量の和で割り、百分率にして求める。水の質量で割った値は水に対する溶質の割合で、溶液全体に対する割合ではない。溶質の質量を溶液の質量で割ったままの値は、百分率への換算が抜けている。次は、分母に溶質の質量も含めたかを確かめよう。",
+    "after": "質量パーセント濃度は、溶質の質量を溶質と水の質量の和で割り、百分率にして求める。水の質量で割った値は水に対する溶質の割合で、溶液全体に対する割合ではない。水の質量を溶液の質量で割った百分率は、溶媒の割合であって溶質の濃度ではない。次は、分母に溶質の質量も含めたかを確かめよう。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "solvent_denominator",
+        "reason": "濃度の分母は水だけの質量ではなく、できた水溶液全体の質量。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "percent_factor_omitted",
+        "reason": "割合を百分率にするための換算が抜けている。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "solvent_denominator",
+        "reason": "濃度の分母は水だけの質量ではなく、できた水溶液全体の質量。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "solvent_fraction",
+        "reason": "溶媒である水の質量割合を求めており、溶質の質量割合ではない。"
+      }
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "field": "parameters",
+    "before": {
+      "solute_g": 4,
+      "solvent_g": 16
+    },
+    "after": {
+      "solute_g": 4,
+      "solvent_g": 16,
+      "distractor_mode": "solvent_fraction"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・質量パーセント濃度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "20 %",
+        "method": "全体20 gに対する溶質4 gの割合を分数で求め、百分率から溶質質量へ逆算した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "4 gが溶液全体16 gに含まれる問題なら最初の誤答になる。",
+          "result": "16 gは水の質量と明示され、溶液全体は20 gなので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "割合の小数表示を求める問題なら次の誤答を使える。",
+          "result": "問いも選択肢も%であり、百分率への換算が必要。"
+        }
+      ],
+      "c": "全選択肢は濃度%の表記。小数の割合と%を同一視すると別解を作るため、単位を保持して判定した。",
+      "d": "水を分母にする計算と換算を省く計算を、溶液全体を基準とする定義にそれぞれ当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はsolvent_denominator、第3文はpercent_factor_omittedを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "20 %",
+        "method": "全体20 gに対する溶質4 gの割合を分数で求め、百分率から溶質質量へ逆算した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "4 gが溶液全体16 gに含まれる問題なら最初の誤答になる。",
+          "result": "16 gは水の質量と明示され、溶液全体は20 gなので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "水溶液全体に占める水の質量割合を問うなら、この選択肢の値になる。",
+          "result": "問いは固体Xの質量パーセント濃度なので、分子に水の質量を置くことはできない。"
+        }
+      ],
+      "c": "全選択肢は濃度%の表記。溶質の割合と溶媒の割合は同じ対象の言い換えではなく、分子が異なる。",
+      "d": "水だけを分母にする方法と水を分子にする方法を、溶質/溶液全体という定義にそれぞれ当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はsolvent_denominator、第3文はsolvent_fractionを退け、第4文で分母を再確認するよう指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・質量パーセント濃度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "field": "choices",
+    "before": [
+      "37.5 %",
+      "60 %",
+      "0.375 %"
+    ],
+    "after": [
+      "37.5 %",
+      "60 %",
+      "62.5 %"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "field": "explanation",
+    "before": "質量パーセント濃度は、溶質の質量を溶質と水の質量の和で割り、百分率にして求める。水の質量で割った値は水に対する溶質の割合で、溶液全体に対する割合ではない。溶質の質量を溶液の質量で割ったままの値は、百分率への換算が抜けている。次は、分母に溶質の質量も含めたかを確かめよう。",
+    "after": "質量パーセント濃度は、溶質の質量を溶質と水の質量の和で割り、百分率にして求める。水の質量で割った値は水に対する溶質の割合で、溶液全体に対する割合ではない。水の質量を溶液の質量で割った百分率は、溶媒の割合であって溶質の濃度ではない。次は、分母に溶質の質量も含めたかを確かめよう。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "solvent_denominator",
+        "reason": "濃度の分母は水だけの質量ではなく、できた水溶液全体の質量。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "percent_factor_omitted",
+        "reason": "割合を百分率にするための換算が抜けている。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "solvent_denominator",
+        "reason": "濃度の分母は水だけの質量ではなく、できた水溶液全体の質量。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "solvent_fraction",
+        "reason": "溶媒である水の質量割合を求めており、溶質の質量割合ではない。"
+      }
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "field": "parameters",
+    "before": {
+      "solute_g": 15,
+      "solvent_g": 25
+    },
+    "after": {
+      "solute_g": 15,
+      "solvent_g": 25,
+      "distractor_mode": "solvent_fraction"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・質量パーセント濃度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "37.5 %",
+        "method": "全体40 gに対する溶質15 gの割合を分数で求め、百分率から溶質質量へ逆算した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "15 gが溶液全体25 gに含まれる問題なら最初の誤答になる。",
+          "result": "25 gは水の質量と明示され、溶液全体は40 gなので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "割合の小数表示を求める問題なら次の誤答を使える。",
+          "result": "問いも選択肢も%であり、百分率への換算が必要。"
+        }
+      ],
+      "c": "全選択肢は濃度%の表記。小数の割合と%を同一視すると別解を作るため、単位を保持して判定した。",
+      "d": "水を分母にする計算と換算を省く計算を、溶液全体を基準とする定義にそれぞれ当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はsolvent_denominator、第3文はpercent_factor_omittedを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "37.5 %",
+        "method": "全体40 gに対する溶質15 gの割合を分数で求め、百分率から溶質質量へ逆算した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "15 gが溶液全体25 gに含まれる問題なら最初の誤答になる。",
+          "result": "25 gは水の質量と明示され、溶液全体は40 gなので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "水溶液全体に占める水の質量割合を問うなら、この選択肢の値になる。",
+          "result": "問いは固体Xの質量パーセント濃度なので、分子に水の質量を置くことはできない。"
+        }
+      ],
+      "c": "全選択肢は濃度%の表記。溶質の割合と溶媒の割合は同じ対象の言い換えではなく、分子が異なる。",
+      "d": "水だけを分母にする方法と水を分子にする方法を、溶質/溶液全体という定義にそれぞれ当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はsolvent_denominator、第3文はsolvent_fractionを退け、第4文で分母を再確認するよう指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・質量パーセント濃度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 17頁「水溶液の濃度」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・質量パーセント濃度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "prompt",
+    "before": "次は固体Xの溶解度を表す学習用の仮定データで、実在の物質の測定値ではない。水100 gに溶けるXの限度は60℃で80 g、20℃で30 gである。水50 gを使って60℃の飽和水溶液を作り、20℃まで冷やして十分に待った。水の蒸発・出入りや化学変化はなく、析出するXの結晶は水を含まない。析出するXの質量はいくらか。",
+    "after": "次は固体Xの溶解度を表す学習用の仮定データで、実在の物質の測定値ではない。水100 gに溶けるXの限度は60℃で80 g、20℃で30 gである。水150 gを使って60℃の飽和水溶液を作り、20℃まで冷やして十分に待った。水の蒸発・出入りや化学変化はなく、析出するXの結晶は水を含まない。析出するXの質量はいくらか。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "choices",
+    "before": [
+      "25 g",
+      "50 g",
+      "15 g"
+    ],
+    "after": [
+      "75 g",
+      "50 g",
+      "45 g"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "correct_answer",
+    "before": "25 g",
+    "after": "75 g",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "parameters",
+    "before": {
+      "hot_solubility": 80,
+      "cool_solubility": 30,
+      "water_g": 50,
+      "hot_temperature_C": 60,
+      "cool_temperature_C": 20
+    },
+    "after": {
+      "hot_solubility": 80,
+      "cool_solubility": 30,
+      "water_g": 150,
+      "hot_temperature_C": 60,
+      "cool_temperature_C": 20
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_recrystallization",
+      "inputs": {
+        "hot_solubility": 80,
+        "cool_solubility": 30,
+        "water_g": 50
+      },
+      "expected": "25"
+    },
+    "after": {
+      "kind": "sci_recrystallization",
+      "inputs": {
+        "hot_solubility": 80,
+        "cool_solubility": 30,
+        "water_g": 150
+      },
+      "expected": "75"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・溶解度と再結晶",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "25 g",
+        "method": "高温の溶質40 gから低温で残る15 gを引き、差×100/水量が溶解度差50に戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "水を100 g使った場合なら溶解度差をそのまま使える。",
+          "result": "水量は50 gと指定され、100 gではないため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "冷却後に水溶液中に残る溶質を問うなら次の誤答になる。",
+          "result": "問いは析出する結晶の質量であり、飽和水溶液中に残る量ではない。"
+        }
+      ],
+      "c": "結晶と溶存分を対象として区別し、数値としても結晶量と残量が一致しない組を選んだ。",
+      "d": "水100 g当たりの差を実際の水量に置き換える方法と、冷却後の残量を答える方法を各々照合した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はwater_scale_omitted、第3文はdissolved_remainder_as_crystalsを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "75 g",
+        "method": "高温の溶質120 gから低温で残る45 gを引き、差×100/水量が溶解度差50に戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "水を100 g使った場合なら溶解度差をそのまま使える。",
+          "result": "水量は150 gと指定され、100 gではないため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "冷却後に水溶液中に残る溶質を問うなら次の誤答になる。",
+          "result": "問いは析出する結晶の質量であり、飽和水溶液中に残る量ではない。"
+        }
+      ],
+      "c": "結晶と溶存分を対象として区別し、数値としても結晶量と残量が一致しない組を選んだ。",
+      "d": "水100 g当たりの差を実際の水量に置き換える方法と、冷却後の残量を答える方法を各々照合した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はwater_scale_omitted、第3文はdissolved_remainder_as_crystalsを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・溶解度と再結晶",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "prompt",
+    "before": "次は固体Xの溶解度を表す学習用の仮定データで、実在の物質の測定値ではない。水100 gに溶けるXの限度は60℃で90 g、20℃で40 gである。水25 gを使って60℃の飽和水溶液を作り、20℃まで冷やして十分に待った。水の蒸発・出入りや化学変化はなく、析出するXの結晶は水を含まない。析出するXの質量はいくらか。",
+    "after": "次は固体Xの溶解度を表す学習用の仮定データで、実在の物質の測定値ではない。水100 gに溶けるXの限度は60℃で90 g、20℃で40 gである。水200 gを使って60℃の飽和水溶液を作り、20℃まで冷やして十分に待った。水の蒸発・出入りや化学変化はなく、析出するXの結晶は水を含まない。析出するXの質量はいくらか。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "choices",
+    "before": [
+      "12.5 g",
+      "50 g",
+      "10 g"
+    ],
+    "after": [
+      "100 g",
+      "50 g",
+      "80 g"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "correct_answer",
+    "before": "12.5 g",
+    "after": "100 g",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "parameters",
+    "before": {
+      "hot_solubility": 90,
+      "cool_solubility": 40,
+      "water_g": 25,
+      "hot_temperature_C": 60,
+      "cool_temperature_C": 20
+    },
+    "after": {
+      "hot_solubility": 90,
+      "cool_solubility": 40,
+      "water_g": 200,
+      "hot_temperature_C": 60,
+      "cool_temperature_C": 20
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_recrystallization",
+      "inputs": {
+        "hot_solubility": 90,
+        "cool_solubility": 40,
+        "water_g": 25
+      },
+      "expected": "12.5"
+    },
+    "after": {
+      "kind": "sci_recrystallization",
+      "inputs": {
+        "hot_solubility": 90,
+        "cool_solubility": 40,
+        "water_g": 200
+      },
+      "expected": "100"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・溶解度と再結晶",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "12.5 g",
+        "method": "高温の溶質22.5 gから低温で残る10 gを引き、差×100/水量が溶解度差50に戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "水を100 g使った場合なら溶解度差をそのまま使える。",
+          "result": "水量は25 gと指定され、100 gではないため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "冷却後に水溶液中に残る溶質を問うなら次の誤答になる。",
+          "result": "問いは析出する結晶の質量であり、飽和水溶液中に残る量ではない。"
+        }
+      ],
+      "c": "結晶と溶存分を対象として区別し、数値としても結晶量と残量が一致しない組を選んだ。",
+      "d": "水100 g当たりの差を実際の水量に置き換える方法と、冷却後の残量を答える方法を各々照合した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はwater_scale_omitted、第3文はdissolved_remainder_as_crystalsを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "100 g",
+        "method": "高温の溶質180 gから低温で残る80 gを引き、差×100/水量が溶解度差50に戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "水を100 g使った場合なら溶解度差をそのまま使える。",
+          "result": "水量は200 gと指定され、100 gではないため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "冷却後に水溶液中に残る溶質を問うなら次の誤答になる。",
+          "result": "問いは析出する結晶の質量であり、飽和水溶液中に残る量ではない。"
+        }
+      ],
+      "c": "結晶と溶存分を対象として区別し、数値としても結晶量と残量が一致しない組を選んだ。",
+      "d": "水100 g当たりの差を実際の水量に置き換える方法と、冷却後の残量を答える方法を各々照合した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はwater_scale_omitted、第3文はdissolved_remainder_as_crystalsを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "prompt",
+    "before": "次は固体Xの溶解度を表す学習用の仮定データで、実在の物質の測定値ではない。水100 gに溶けるXの限度は60℃で60 g、20℃で15 gである。水80 gを使って60℃の飽和水溶液を作り、20℃まで冷やして十分に待った。水の蒸発・出入りや化学変化はなく、析出するXの結晶は水を含まない。析出するXの質量はいくらか。",
+    "after": "次は固体Xの溶解度を表す学習用の仮定データで、実在の物質の測定値ではない。水100 gに溶けるXの限度は60℃で60 g、20℃で40 gである。水25 gを使って60℃の飽和水溶液を作り、20℃まで冷やして十分に待った。水の蒸発・出入りや化学変化はなく、析出するXの結晶は水を含まない。析出するXの質量はいくらか。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "choices",
+    "before": [
+      "36 g",
+      "45 g",
+      "12 g"
+    ],
+    "after": [
+      "5 g",
+      "20 g",
+      "10 g"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "correct_answer",
+    "before": "36 g",
+    "after": "5 g",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "parameters",
+    "before": {
+      "hot_solubility": 60,
+      "cool_solubility": 15,
+      "water_g": 80,
+      "hot_temperature_C": 60,
+      "cool_temperature_C": 20
+    },
+    "after": {
+      "hot_solubility": 60,
+      "cool_solubility": 40,
+      "water_g": 25,
+      "hot_temperature_C": 60,
+      "cool_temperature_C": 20
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_recrystallization",
+      "inputs": {
+        "hot_solubility": 60,
+        "cool_solubility": 15,
+        "water_g": 80
+      },
+      "expected": "36"
+    },
+    "after": {
+      "kind": "sci_recrystallization",
+      "inputs": {
+        "hot_solubility": 60,
+        "cool_solubility": 40,
+        "water_g": 25
+      },
+      "expected": "5"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・溶解度と再結晶",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "36 g",
+        "method": "高温の溶質48 gから低温で残る12 gを引き、差×100/水量が溶解度差45に戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "水を100 g使った場合なら溶解度差をそのまま使える。",
+          "result": "水量は80 gと指定され、100 gではないため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "冷却後に水溶液中に残る溶質を問うなら次の誤答になる。",
+          "result": "問いは析出する結晶の質量であり、飽和水溶液中に残る量ではない。"
+        }
+      ],
+      "c": "結晶と溶存分を対象として区別し、数値としても結晶量と残量が一致しない組を選んだ。",
+      "d": "水100 g当たりの差を実際の水量に置き換える方法と、冷却後の残量を答える方法を各々照合した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はwater_scale_omitted、第3文はdissolved_remainder_as_crystalsを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "5 g",
+        "method": "高温の溶質15 gから低温で残る10 gを引き、差×100/水量が溶解度差20に戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "水を100 g使った場合なら溶解度差をそのまま使える。",
+          "result": "水量は25 gと指定され、100 gではないため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "冷却後に水溶液中に残る溶質を問うなら次の誤答になる。",
+          "result": "問いは析出する結晶の質量であり、飽和水溶液中に残る量ではない。"
+        }
+      ],
+      "c": "結晶と溶存分を対象として区別し、数値としても結晶量と残量が一致しない組を選んだ。",
+      "d": "水100 g当たりの差を実際の水量に置き換える方法と、冷却後の残量を答える方法を各々照合した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はwater_scale_omitted、第3文はdissolved_remainder_as_crystalsを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 16頁「溶解度と再結晶」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 45頁（本文38頁）水溶液・溶解度と再結晶",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 40頁（本文33頁）力の働き・ばねの比例関係",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q01",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "4 cm",
+        "method": "もとの伸び/力と求めた伸び/2 Nの比が一致し、原長10 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力を増やしたにもかかわらず伸びが減るため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "4 cm",
+        "method": "もとの伸び/力と求めた伸び/2 Nの比が一致し、原長10 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力の増減と伸びの増減が逆向きになるため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "通読で文の自然さ、力の増減方向に対する説明の適用範囲を修正。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 40頁（本文33頁）力の働き・ばねの比例関係",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q02",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "7.5 cm",
+        "method": "もとの伸び/力と求めた伸び/5 Nの比が一致し、原長8 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力を増やしたにもかかわらず伸びが減るため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "7.5 cm",
+        "method": "もとの伸び/力と求めた伸び/5 Nの比が一致し、原長8 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力の増減と伸びの増減が逆向きになるため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "通読で文の自然さ、力の増減方向に対する説明の適用範囲を修正。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "prompt",
+    "before": "力を加えないときの長さが12 cmのばねを引く。0.5 Nの力で引くと、力を加えないときに比べて1.5 cm伸びた。同じばねを2 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+    "after": "力を加えないときの長さが12 cmのばねを引く。0.5 Nの力で引くと、力を加えないときに比べて1.5 cm伸びた。同じばねを0.25 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "choices",
+    "before": [
+      "6 cm",
+      "18 cm",
+      "0.375 cm"
+    ],
+    "after": [
+      "0.75 cm",
+      "12.75 cm",
+      "3 cm"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "correct_answer",
+    "before": "6 cm",
+    "after": "0.75 cm",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "parameters",
+    "before": {
+      "reference_force_N": 0.5,
+      "reference_extension_cm": 1.5,
+      "target_force_N": 2,
+      "natural_length_cm": 12
+    },
+    "after": {
+      "reference_force_N": 0.5,
+      "reference_extension_cm": 1.5,
+      "target_force_N": 0.25,
+      "natural_length_cm": 12
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_spring_extension",
+      "inputs": {
+        "reference_force_N": 0.5,
+        "reference_extension_cm": 1.5,
+        "target_force_N": 2
+      },
+      "expected": "6"
+    },
+    "after": {
+      "kind": "sci_spring_extension",
+      "inputs": {
+        "reference_force_N": 0.5,
+        "reference_extension_cm": 1.5,
+        "target_force_N": 0.25
+      },
+      "expected": "0.75"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 40頁（本文33頁）力の働き・ばねの比例関係",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "6 cm",
+        "method": "もとの伸び/力と求めた伸び/2 Nの比が一致し、原長12 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力を増やしたにもかかわらず伸びが減るため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "0.75 cm",
+        "method": "もとの伸び/力と求めた伸び/0.25 Nの比が一致し、原長12 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力の増減と伸びの増減が逆向きになるため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 40頁（本文33頁）力の働き・ばねの比例関係",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q04",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "12.5 cm",
+        "method": "もとの伸び/力と求めた伸び/5 Nの比が一致し、原長6 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力を増やしたにもかかわらず伸びが減るため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "12.5 cm",
+        "method": "もとの伸び/力と求めた伸び/5 Nの比が一致し、原長6 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力の増減と伸びの増減が逆向きになるため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "通読で文の自然さ、力の増減方向に対する説明の適用範囲を修正。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "prompt",
+    "before": "力を加えないときの長さが15 cmのばねを引く。2 Nの力で引くと、力を加えないときに比べて4 cm伸びた。同じばねを2.5 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+    "after": "力を加えないときの長さが15 cmのばねを引く。2 Nの力で引くと、力を加えないときに比べて4 cm伸びた。同じばねを1 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "choices",
+    "before": [
+      "5 cm",
+      "20 cm",
+      "3.2 cm"
+    ],
+    "after": [
+      "2 cm",
+      "17 cm",
+      "8 cm"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "correct_answer",
+    "before": "5 cm",
+    "after": "2 cm",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "parameters",
+    "before": {
+      "reference_force_N": 2,
+      "reference_extension_cm": 4,
+      "target_force_N": 2.5,
+      "natural_length_cm": 15
+    },
+    "after": {
+      "reference_force_N": 2,
+      "reference_extension_cm": 4,
+      "target_force_N": 1,
+      "natural_length_cm": 15
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_spring_extension",
+      "inputs": {
+        "reference_force_N": 2,
+        "reference_extension_cm": 4,
+        "target_force_N": 2.5
+      },
+      "expected": "5"
+    },
+    "after": {
+      "kind": "sci_spring_extension",
+      "inputs": {
+        "reference_force_N": 2,
+        "reference_extension_cm": 4,
+        "target_force_N": 1
+      },
+      "expected": "2"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 1頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 25頁「力の大きさとばねの伸び」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 40頁（本文33頁）力の働き・ばねの比例関係",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "5 cm",
+        "method": "もとの伸び/力と求めた伸び/2.5 Nの比が一致し、原長15 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力を増やしたにもかかわらず伸びが減るため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "2 cm",
+        "method": "もとの伸び/力と求めた伸び/1 Nの比が一致し、原長15 cmを足す前の量であることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "引いた後のばね全体の長さを問うなら原長を足した値でよい。",
+          "result": "問いは原長に比べた伸びと明示し、全長を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "伸びが力に反比例する別装置なら次の誤答になりうる。",
+          "result": "このばねは使用範囲で伸びが力に比例すると明示されている。"
+        }
+      ],
+      "c": "全長は伸びの言い換えではなく原長を含む別量で、両数値は原長が正なので一致しない。",
+      "d": "反比例の式を当てると、力の増減と伸びの増減が逆向きになるため条件に反する。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はtotal_length_as_extension、第3文はinverse_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 49頁（本文42頁）電流・電圧と電気抵抗",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 49頁（本文42頁）電流・電圧と電気抵抗",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 49頁（本文42頁）電流・電圧と電気抵抗",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 49頁（本文42頁）電流・電圧と電気抵抗",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 20頁「回路の抵抗」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 49頁（本文42頁）電流・電圧と電気抵抗",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 50頁（本文43頁）電流の熱量と電力量",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 50頁（本文43頁）電流の熱量と電力量",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 50頁（本文43頁）電流の熱量と電力量",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 50頁（本文43頁）電流の熱量と電力量",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 21頁「電流とそのエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 50頁（本文43頁）電流の熱量と電力量",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 58頁（本文51頁）質量変化の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 58頁（本文51頁）質量変化の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 58頁（本文51頁）質量変化の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 58頁（本文51頁）質量変化の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「反応する物質の質量の割合」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 58頁（本文51頁）質量変化の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 2頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 30頁「身近な場所の気象」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q01",
+    "field": "explanation",
+    "before": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、長さの異なる時間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "after": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、かかった時間の異なる二つの区間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "reason": "通読で文の自然さ、力の増減方向に対する説明の適用範囲を修正。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 61–62頁（本文54–55頁）運動の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q02",
+    "field": "explanation",
+    "before": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、長さの異なる時間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "after": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、かかった時間の異なる二つの区間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "reason": "通読で文の自然さ、力の増減方向に対する説明の適用範囲を修正。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 61–62頁（本文54–55頁）運動の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "prompt",
+    "before": "物体が一直線上を同じ向きに進んだ。最初の区間では3 sで6 m、続く区間では2 sで18 m進み、間に停止時間はなかった。最初の区間の開始から次の区間の終了まで、二つの区間を合わせた平均の速さはいくらか。",
+    "after": "物体が一直線上を同じ向きに進んだ。最初の区間では3 sで24 m、続く区間では2 sで6 m進み、間に停止時間はなかった。最初の区間の開始から次の区間の終了まで、二つの区間を合わせた平均の速さはいくらか。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "choices",
+    "before": [
+      "4.8 m/s",
+      "5.5 m/s",
+      "8 m/s"
+    ],
+    "after": [
+      "6 m/s",
+      "5.5 m/s",
+      "10 m/s"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "correct_answer",
+    "before": "4.8 m/s",
+    "after": "6 m/s",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "explanation",
+    "before": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、長さの異なる時間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "after": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、かかった時間の異なる二つの区間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "parameters",
+    "before": {
+      "first_distance_m": 6,
+      "first_time_s": 3,
+      "second_distance_m": 18,
+      "second_time_s": 2
+    },
+    "after": {
+      "first_distance_m": 24,
+      "first_time_s": 3,
+      "second_distance_m": 6,
+      "second_time_s": 2
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_two_interval_speed",
+      "inputs": {
+        "first_distance_m": 6,
+        "first_time_s": 3,
+        "second_distance_m": 18,
+        "second_time_s": 2
+      },
+      "expected": "4.8"
+    },
+    "after": {
+      "kind": "sci_two_interval_speed",
+      "inputs": {
+        "first_distance_m": 24,
+        "first_time_s": 3,
+        "second_distance_m": 6,
+        "second_time_s": 2
+      },
+      "expected": "6"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 61–62頁（本文54–55頁）運動の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "4.8 m/s",
+        "method": "総道のり24 mと総時間5 sを別々に合計し、平均の速さ×総時間が総道のりに戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "各区間の所要時間が等しいなら、区間の速さの単純平均を使える。",
+          "result": "区間時間は3 sと2 sで等しくなく、区間の速さも異なるため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの区間全体を最初の区間と同じ時間で進んだなら次の誤答になる。",
+          "result": "全体の所要時間は5 sと読み取れ、3 sではない。"
+        }
+      ],
+      "c": "速さは道のり/時間として問い、変位の大きさとの競合を同方向の一直線運動で排除した。",
+      "d": "各区間の速さと時間の積に戻して合計し、速さを単純平均する方法では同じ道のりを再現しないことを確認した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はunweighted_mean_of_speeds、第3文はsecond_interval_time_omittedを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "6 m/s",
+        "method": "総道のり30 mと総時間5 sを別々に合計し、平均の速さ×総時間が総道のりに戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "各区間の所要時間が等しいなら、区間の速さの単純平均を使える。",
+          "result": "区間時間は3 sと2 sで等しくなく、区間の速さも異なるため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの区間全体を最初の区間と同じ時間で進んだなら次の誤答になる。",
+          "result": "全体の所要時間は5 sと読み取れ、3 sではない。"
+        }
+      ],
+      "c": "速さは道のり/時間として問い、変位の大きさとの競合を同方向の一直線運動で排除した。",
+      "d": "各区間の速さと時間の積に戻して合計し、速さを単純平均する方法では同じ道のりを再現しないことを確認した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はunweighted_mean_of_speeds、第3文はsecond_interval_time_omittedを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q04",
+    "field": "explanation",
+    "before": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、長さの異なる時間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "after": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、かかった時間の異なる二つの区間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "reason": "通読で文の自然さ、力の増減方向に対する説明の適用範囲を修正。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 61–62頁（本文54–55頁）運動の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "prompt",
+    "before": "物体が一直線上を同じ向きに進んだ。最初の区間では4 sで20 m、続く区間では1 sで25 m進み、間に停止時間はなかった。最初の区間の開始から次の区間の終了まで、二つの区間を合わせた平均の速さはいくらか。",
+    "after": "物体が一直線上を同じ向きに進んだ。最初の区間では4 sで20 m、続く区間では1 sで1 m進み、間に停止時間はなかった。最初の区間の開始から次の区間の終了まで、二つの区間を合わせた平均の速さはいくらか。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "choices",
+    "before": [
+      "9 m/s",
+      "15 m/s",
+      "11.25 m/s"
+    ],
+    "after": [
+      "4.2 m/s",
+      "3 m/s",
+      "5.25 m/s"
+    ],
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "correct_answer",
+    "before": "9 m/s",
+    "after": "4.2 m/s",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "explanation",
+    "before": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、長さの異なる時間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "after": "区間全体の平均の速さは、進んだ道のりの合計をかかった時間の合計で割って求める。各区間の速さをそのまま平均すると、かかった時間の異なる二つの区間を同じ重みで扱ってしまう。道のりの合計を最初の区間の時間で割ると、次の区間にかかった時間が抜けてしまう。次は、分子と分母が同じ範囲を表しているか確かめよう。",
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "parameters",
+    "before": {
+      "first_distance_m": 20,
+      "first_time_s": 4,
+      "second_distance_m": 25,
+      "second_time_s": 1
+    },
+    "after": {
+      "first_distance_m": 20,
+      "first_time_s": 4,
+      "second_distance_m": 1,
+      "second_time_s": 1
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "oracle",
+    "before": {
+      "kind": "sci_two_interval_speed",
+      "inputs": {
+        "first_distance_m": 20,
+        "first_time_s": 4,
+        "second_distance_m": 25,
+        "second_time_s": 1
+      },
+      "expected": "9"
+    },
+    "after": {
+      "kind": "sci_two_interval_speed",
+      "inputs": {
+        "first_distance_m": 20,
+        "first_time_s": 4,
+        "second_distance_m": 1,
+        "second_time_s": 1
+      },
+      "expected": "4.2"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 5頁「運動の表し方」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 61–62頁（本文54–55頁）運動の規則性",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "9 m/s",
+        "method": "総道のり45 mと総時間5 sを別々に合計し、平均の速さ×総時間が総道のりに戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "各区間の所要時間が等しいなら、区間の速さの単純平均を使える。",
+          "result": "区間時間は4 sと1 sで等しくなく、区間の速さも異なるため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの区間全体を最初の区間と同じ時間で進んだなら次の誤答になる。",
+          "result": "全体の所要時間は5 sと読み取れ、4 sではない。"
+        }
+      ],
+      "c": "速さは道のり/時間として問い、変位の大きさとの競合を同方向の一直線運動で排除した。",
+      "d": "各区間の速さと時間の積に戻して合計し、速さを単純平均する方法では同じ道のりを再現しないことを確認した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はunweighted_mean_of_speeds、第3文はsecond_interval_time_omittedを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "4.2 m/s",
+        "method": "総道のり21 mと総時間5 sを別々に合計し、平均の速さ×総時間が総道のりに戻ることを確かめた。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "各区間の所要時間が等しいなら、区間の速さの単純平均を使える。",
+          "result": "区間時間は4 sと1 sで等しくなく、区間の速さも異なるため除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの区間全体を最初の区間と同じ時間で進んだなら次の誤答になる。",
+          "result": "全体の所要時間は5 sと読み取れ、4 sではない。"
+        }
+      ],
+      "c": "速さは道のり/時間として問い、変位の大きさとの競合を同方向の一直線運動で排除した。",
+      "d": "各区間の速さと時間の積に戻して合計し、速さを単純平均する方法では同じ道のりを再現しないことを確認した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はunweighted_mean_of_speeds、第3文はsecond_interval_time_omittedを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "同じファミリーで正答の数値順位が5問すべて固定だった手掛かりを修正し、問い・選択肢・検算・自己点検を連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）仕事とエネルギー・仕事率",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）仕事とエネルギー・仕事率",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）仕事とエネルギー・仕事率",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）仕事とエネルギー・仕事率",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8頁「仕事」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）仕事とエネルギー・仕事率",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）力学的エネルギーの保存",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）力学的エネルギーの保存",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）力学的エネルギーの保存",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）力学的エネルギーの保存",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 8–9頁「仕事とエネルギー」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 64頁（本文57頁）力学的エネルギーの保存",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q01",
+    "field": "prompt",
+    "before": "ある塩酸10 mLを、水酸化ナトリウム水溶液12 mLでちょうど中和できた。次に、この実験で使った塩酸と同じ濃度の塩酸25 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸をちょうど中和するのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "after": "ある塩酸10 mLと水酸化ナトリウム水溶液12 mLを混ぜると中和し、酸もアルカリも余らない状態になった。次に、この実験で使った塩酸と同じ濃度の塩酸25 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸を中和し、酸もアルカリも余らない状態にするのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q01",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 67–68頁（本文60–61頁）中和と塩",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q01",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "30 mL",
+        "method": "登録アルカリ体積を塩酸25 mLで割った比が、基準の12/10と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "30 mL",
+        "method": "登録アルカリ体積を塩酸25 mLで割った比が、基準の12/10と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。 加えて、中和反応が起きたという意味だけなら、酸またはアルカリが残っていても成立し、体積の一意な基準にならない。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。 初回と求める状態の両方に「酸もアルカリも余らない」を追記して、反応の終点を明確にした。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q02",
+    "field": "prompt",
+    "before": "ある塩酸20 mLを、水酸化ナトリウム水溶液15 mLでちょうど中和できた。次に、この実験で使った塩酸と同じ濃度の塩酸8 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸をちょうど中和するのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "after": "ある塩酸20 mLと水酸化ナトリウム水溶液15 mLを混ぜると中和し、酸もアルカリも余らない状態になった。次に、この実験で使った塩酸と同じ濃度の塩酸8 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸を中和し、酸もアルカリも余らない状態にするのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q02",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 67–68頁（本文60–61頁）中和と塩",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q02",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "6 mL",
+        "method": "登録アルカリ体積を塩酸8 mLで割った比が、基準の15/20と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "6 mL",
+        "method": "登録アルカリ体積を塩酸8 mLで割った比が、基準の15/20と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。 加えて、中和反応が起きたという意味だけなら、酸またはアルカリが残っていても成立し、体積の一意な基準にならない。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。 初回と求める状態の両方に「酸もアルカリも余らない」を追記して、反応の終点を明確にした。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q03",
+    "field": "prompt",
+    "before": "ある塩酸15 mLを、水酸化ナトリウム水溶液18 mLでちょうど中和できた。次に、この実験で使った塩酸と同じ濃度の塩酸30 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸をちょうど中和するのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "after": "ある塩酸15 mLと水酸化ナトリウム水溶液18 mLを混ぜると中和し、酸もアルカリも余らない状態になった。次に、この実験で使った塩酸と同じ濃度の塩酸30 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸を中和し、酸もアルカリも余らない状態にするのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q03",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 67–68頁（本文60–61頁）中和と塩",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "36 mL",
+        "method": "登録アルカリ体積を塩酸30 mLで割った比が、基準の18/15と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "36 mL",
+        "method": "登録アルカリ体積を塩酸30 mLで割った比が、基準の18/15と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。 加えて、中和反応が起きたという意味だけなら、酸またはアルカリが残っていても成立し、体積の一意な基準にならない。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。 初回と求める状態の両方に「酸もアルカリも余らない」を追記して、反応の終点を明確にした。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q04",
+    "field": "prompt",
+    "before": "ある塩酸8 mLを、水酸化ナトリウム水溶液10 mLでちょうど中和できた。次に、この実験で使った塩酸と同じ濃度の塩酸20 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸をちょうど中和するのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "after": "ある塩酸8 mLと水酸化ナトリウム水溶液10 mLを混ぜると中和し、酸もアルカリも余らない状態になった。次に、この実験で使った塩酸と同じ濃度の塩酸20 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸を中和し、酸もアルカリも余らない状態にするのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q04",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 67–68頁（本文60–61頁）中和と塩",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q04",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "25 mL",
+        "method": "登録アルカリ体積を塩酸20 mLで割った比が、基準の10/8と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "25 mL",
+        "method": "登録アルカリ体積を塩酸20 mLで割った比が、基準の10/8と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。 加えて、中和反応が起きたという意味だけなら、酸またはアルカリが残っていても成立し、体積の一意な基準にならない。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。 初回と求める状態の両方に「酸もアルカリも余らない」を追記して、反応の終点を明確にした。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q05",
+    "field": "prompt",
+    "before": "ある塩酸25 mLを、水酸化ナトリウム水溶液20 mLでちょうど中和できた。次に、この実験で使った塩酸と同じ濃度の塩酸10 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸をちょうど中和するのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "after": "ある塩酸25 mLと水酸化ナトリウム水溶液20 mLを混ぜると中和し、酸もアルカリも余らない状態になった。次に、この実験で使った塩酸と同じ濃度の塩酸10 mLを使う。水酸化ナトリウム水溶液も、先の実験と同じ濃度のものを使い、薄めたり濃くしたりしない。この塩酸を中和し、酸もアルカリも余らない状態にするのに必要な水酸化ナトリウム水溶液の体積はいくらか。",
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q05",
+    "field": "sources",
+    "before": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      }
+    ],
+    "after": [
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 3頁",
+        "scope": "当該領域・実験の学年上の位置を確認。個々の数値・選択肢の正答照合資料ではない。"
+      },
+      {
+        "url": "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 28頁「中和と塩」",
+        "scope": "学習内容と評価観点を確認。問題の数値は作成した演習用データ。本文に個々の正答が掲載されているとは主張しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "retrieval": "body_obtained",
+        "locator": "PDF 67–68頁（本文60–61頁）中和と塩",
+        "scope": "学習内容と条件の位置付けを該当段落で確認。独自に作成した数値・誤答・正答の個別照合を公式本文にしたものではない。"
+      }
+    ],
+    "reason": "取得した文部科学省解説の該当段落を実読し、根拠の取得状態を追加。"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q05",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "8 mL",
+        "method": "登録アルカリ体積を塩酸10 mLで割った比が、基準の20/25と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "8 mL",
+        "method": "登録アルカリ体積を塩酸10 mLで割った比が、基準の20/25と等しいことを確認した。 作問者は登録値を既に見ているため、答えを隠した独立解答ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "塩酸の濃度が体積の変化を打ち消すよう変わった場合なら、基準のアルカリ体積のままでよい。 加えて、中和反応が起きたという意味だけなら、酸またはアルカリが残っていても成立し、体積の一意な基準にならない。",
+          "result": "塩酸は基準と同じ濃度と明記し、体積だけが変わっているので除外。 初回と求める状態の両方に「酸もアルカリも余らない」を追記して、反応の終点を明確にした。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "アルカリの濃度も同時に変えれば、逆倍率の体積で中和する条件を作れる。",
+          "result": "アルカリも基準と同じ濃度と明記し、薄めたり濃くしたりしないので除外。"
+        }
+      ],
+      "c": "塩酸とアルカリの濃度が互いに等しいとは記述していない。それぞれが各自の基準濃度を保つという条件を確認した。",
+      "d": "基準体積を固定する方法と逆比例する方法を、塩酸とアルカリの比の一定性に当て直した。",
+      "e": "問題文に最終解答の数値・正答位置は書いていない。選択肢がなくても与えられた数値と関係式から計算できることは、この数値演習のねらいであり答え漏れとは区別した。",
+      "f": "解説の第2文はreference_volume_unchanged、第3文はinverse_volume_proportionを退け、第4文で次の確認を指示している。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    },
+    "reason": "中和反応だけでは反応物が残る場合もあるため、酸とアルカリがともに余らない終点を明記。"
+  },
+  {
+    "id": "C1-SCI-G1-F01",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 10頁「密度」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 10頁「密度」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 44頁（本文37頁）物質のすがた・密度本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02",
+    "field": "parameter_spec",
+    "before": {
+      "solute_g": [
+        4,
+        9,
+        15,
+        30,
+        6
+      ],
+      "solvent_g": [
+        16,
+        16,
+        25,
+        20,
+        4
+      ],
+      "variants": 5
+    },
+    "after": {
+      "solute_g": [
+        4,
+        9,
+        15,
+        30,
+        6
+      ],
+      "solvent_g": [
+        16,
+        16,
+        25,
+        20,
+        4
+      ],
+      "variants": 5,
+      "distractor_mode": [
+        "percent_factor_omitted",
+        "solvent_fraction"
+      ]
+    },
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F02",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 17頁「水溶液の濃度」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 17頁「水溶液の濃度」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 45頁（本文38頁）水溶液・質量パーセント濃度本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03",
+    "field": "parameter_spec",
+    "before": {
+      "hot_solubility": [
+        80,
+        70,
+        90,
+        60,
+        75
+      ],
+      "cool_solubility": [
+        30,
+        20,
+        40,
+        15,
+        25
+      ],
+      "water_g": [
+        50,
+        40,
+        25,
+        80,
+        60
+      ],
+      "data": "実在の物質の測定値ではなく学習用の仮定値",
+      "variants": 5
+    },
+    "after": {
+      "hot_solubility": [
+        80,
+        70,
+        90,
+        60,
+        75
+      ],
+      "cool_solubility": [
+        30,
+        20,
+        40,
+        40,
+        25
+      ],
+      "water_g": [
+        150,
+        40,
+        200,
+        25,
+        60
+      ],
+      "data": "実在の物質の測定値ではなく学習用の仮定値",
+      "variants": 5
+    },
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F03",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 16頁「溶解度と再結晶」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 16頁「溶解度と再結晶」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 45頁（本文38頁）水溶液・溶解度と再結晶本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04",
+    "field": "parameter_spec",
+    "before": {
+      "reference_force_N": [
+        1,
+        2,
+        0.5,
+        1,
+        2
+      ],
+      "reference_extension_cm": [
+        2,
+        3,
+        1.5,
+        2.5,
+        4
+      ],
+      "target_force_N": [
+        2,
+        5,
+        2,
+        5,
+        2.5
+      ],
+      "natural_length_cm": [
+        10,
+        8,
+        12,
+        6,
+        15
+      ],
+      "variants": 5
+    },
+    "after": {
+      "reference_force_N": [
+        1,
+        2,
+        0.5,
+        1,
+        2
+      ],
+      "reference_extension_cm": [
+        2,
+        3,
+        1.5,
+        2.5,
+        4
+      ],
+      "target_force_N": [
+        2,
+        5,
+        0.25,
+        5,
+        1
+      ],
+      "natural_length_cm": [
+        10,
+        8,
+        12,
+        6,
+        15
+      ],
+      "variants": 5
+    },
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G1-F04",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 25頁「力の大きさとばねの伸び」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 25頁「力の大きさとばねの伸び」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 40頁（本文33頁）力の働き・ばねの比例関係本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G2-F01",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 20頁「回路の抵抗」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 20頁「回路の抵抗」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 49頁（本文42頁）電流・電圧と電気抵抗本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G2-F02",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 21頁「電流とそのエネルギー」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 21頁「電流とそのエネルギー」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 50頁（本文43頁）電流の熱量と電力量本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G2-F03",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 8–9頁「反応する物質の質量の割合」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 8–9頁「反応する物質の質量の割合」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 58頁（本文51頁）質量変化の規則性本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G2-F04",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 30頁「身近な場所の気象」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 30頁「身近な場所の気象」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01",
+    "field": "parameter_spec",
+    "before": {
+      "intervals_m_s": [
+        [
+          8,
+          2,
+          18,
+          6
+        ],
+        [
+          15,
+          3,
+          21,
+          7
+        ],
+        [
+          6,
+          3,
+          18,
+          2
+        ],
+        [
+          10,
+          2,
+          24,
+          6
+        ],
+        [
+          20,
+          4,
+          25,
+          1
+        ]
+      ],
+      "variants": 5
+    },
+    "after": {
+      "intervals_m_s": [
+        [
+          8,
+          2,
+          18,
+          6
+        ],
+        [
+          15,
+          3,
+          21,
+          7
+        ],
+        [
+          24,
+          3,
+          6,
+          2
+        ],
+        [
+          10,
+          2,
+          24,
+          6
+        ],
+        [
+          20,
+          4,
+          1,
+          1
+        ]
+      ],
+      "variants": 5
+    },
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F01",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 5頁「運動の表し方」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 5頁「運動の表し方」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 61–62頁（本文54–55頁）運動の規則性本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F02",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 8頁「仕事」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 8頁「仕事」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 64頁（本文57頁）仕事とエネルギー・仕事率本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F03",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 8–9頁「仕事とエネルギー」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 8–9頁「仕事とエネルギー」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 64頁（本文57頁）力学的エネルギーの保存本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  },
+  {
+    "id": "C1-SCI-G3-F04",
+    "field": "source_scope",
+    "before": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 28頁「中和と塩」。採択教科書の特定・全範囲対応の保証ではない。",
+    "after": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 28頁「中和と塩」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 67–68頁（本文60–61頁）中和と塩本文取得・該当段落確認。",
+    "reason": "実際の問題パラメータと公式根拠の追記をファミリー設計表に連動。"
+  }
+]

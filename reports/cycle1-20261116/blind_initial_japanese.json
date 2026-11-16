@@ -1,0 +1,494 @@
+[
+  {
+    "id": "C1-JPN-G1-F01-Q01",
+    "chosen_answer": "対象の様子を注意して詳しく見ること",
+    "rationale": "観察は対象を注意深く詳しく見ること。手掛かりから想像するのは推測、作り変えるのは改変であり、語義として競合しない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F01-Q02",
+    "chosen_answer": "分かっている事柄を基に未知の事柄を考えること",
+    "rationale": "推測は既知の情報を基に未知の事柄を考えること。書き写すことや読み上げることは、情報から未知を考える行為ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F01-Q03",
+    "chosen_answer": "話や文章の大事な点を短くまとめること",
+    "rationale": "要約は話や文章の要点を短くまとめること。順序の逆転や他言語への翻訳とは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F01-Q04",
+    "chosen_answer": "共通する特徴を基準に幾つかの群に分けること",
+    "rationale": "分類は共通する特徴などの基準に従って群に分けること。処分や無作為な整列そのものは分類の意味にならない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [
+      "誤答「ばらばらの順番をくじで一つの列に決めること」は、「順番」を「列」に決めるという結び付きが不自然。例えば整列を指すなら「物をくじで決めた順番に一列に並べること」などが自然で、現状は語義を知らなくても不自然さから除外しやすい。"
+    ]
+  },
+  {
+    "id": "C1-JPN-G1-F01-Q05",
+    "chosen_answer": "物事を照らし合わせて共通点や相違点を調べること",
+    "rationale": "比較は複数の物事を照らし合わせ、共通点や相違点を調べること。選び取ることや名称を読み上げることとは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [
+      "誤答「気に入ったものを理由なく選び取ること」は、「気に入った」こと自体が選ぶ理由になり得る。例えば色が気に入って選ぶ場面では「理由なく」と両立しにくく、誤答だけがやや不自然な定義になっている。"
+    ]
+  },
+  {
+    "id": "C1-JPN-G1-F02-Q01",
+    "chosen_answer": "安堵",
+    "rationale": "なくしたと思った鍵が見つかり、息をゆっくり吐く描写は心配が解けた安堵に合う。他者をうらやむ羨望や嫌う嫌悪を示す情報はない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F02-Q02",
+    "chosen_answer": "動揺",
+    "rationale": "突然の大きな音で言葉が詰まり、紙を持ち直す様子は平静が乱れた動揺に合う。退屈や陶酔を示す場面ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F02-Q03",
+    "chosen_answer": "躊躇",
+    "rationale": "答えへの不安から挙手をしかけてやめ、再び上げかけるのは、行動するか迷う躊躇である。熱中や満喫とは合わない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F02-Q04",
+    "chosen_answer": "困惑",
+    "rationale": "二つの案内を見比べて立ち止まる描写から、どうすればよいか分からない困惑が三択では最も合う。感謝や共感を示す描写はない。",
+    "other_correct_options": [],
+    "missing_conditions": [
+      "二つの案内が同じ目的地について述べているかが明示されていない。例えば受付で手続きを済ませ、係が右の説明会場へ案内した場合、「受付は左」の案内板とは矛盾しない。「受付に向かう途中、係から受付は右の部屋だと言われた」等なら、困惑の原因が明確になる。三択では描写から困惑が最も合う。"
+    ],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F02-Q05",
+    "chosen_answer": "落胆",
+    "rationale": "楽しみにしていた演奏会の中止に肩を落とす様子は、期待が外れて気落ちする落胆に合う。激怒を示す強い怒りや歓喜は読み取れない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F03-Q01",
+    "chosen_answer": "委員長の席を後輩に譲った",
+    "rationale": "代表の席と委員長の席はいずれも役職・地位を表す。窓際の席と腰を下ろす席は物理的な座る場所である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F03-Q02",
+    "chosen_answer": "作業の見通しが立つ",
+    "rationale": "計画が立つ、見通しが立つはいずれも抽象的な物事がまとまり、成立した状態になる用法で、三択では最も近い。人が立つ、席を立つは身体の姿勢・移動の用法である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [
+      "「計画が立つ」は計画がまとまること、「見通しが立つ」は今後の見込みが得られることという細分差がある。例えば「計画は立ったが、資金調達の見通しは立たない」は自然で、同じ意味を厳密に求めるなら「予算の計画が立つ」など、計画が成立する用法でそろえる余地がある。三択での選択は一意。"
+    ]
+  },
+  {
+    "id": "C1-JPN-G1-F03-Q03",
+    "chosen_answer": "通りかかった人に言葉をかける",
+    "rationale": "声をかけると言葉をかけるは、相手に話しかける用法を共有する。上着をかけるのは掛ける場所への懸垂、鍵をかけるのは施錠である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F03-Q04",
+    "chosen_answer": "友達の失敗に冷たい言葉を返す",
+    "rationale": "人に冷たいと言葉が冷たいは、思いやりや温かさに欠けるという比喩的な意味。水や風の冷たさは温度の意味である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F03-Q05",
+    "chosen_answer": "作品には作者の深い洞察が表れている",
+    "rationale": "理解が深いと洞察が深いは、物事の本質までよく捉えているという程度を表す。川や谷が深いは空間的な深さを表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F04-Q01",
+    "chosen_answer": "係の生徒は作業を要領よく進めた",
+    "rationale": "手際よくは、やり方が巧みで無駄なく進めるさまなので、要領よくが最も近い。気まぐれ、手探りは同じ意味ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F04-Q02",
+    "chosen_answer": "参加者の意見はだいたい一致した",
+    "rationale": "おおむねは大体・ほぼという程度を表す。偶然を表すたまたま、経過の末を表すようやくとは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F04-Q03",
+    "chosen_answer": "彼は放課後、たびたび図書室を訪れる",
+    "rationale": "しばしばは同じことが何度も起こる頻度を表し、たびたびと近い。ひそかには秘密にする様子、まもなくは近い未来を表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F04-Q04",
+    "chosen_answer": "係は事故の様子を詳しく記録した",
+    "rationale": "つぶさには細かく詳しいさまなので、詳しく記録したが近い。急いだか、遅れたかという時間・速度の意味ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G1-F04-Q05",
+    "chosen_answer": "係は前もって会場の入口を確かめた",
+    "rationale": "あらかじめは事が起こる前にしておくことなので、前もってと近い。改めてや直ちにとは時間関係が異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F01-Q01",
+    "chosen_answer": "原因と結果とのつながりを指すこと",
+    "rationale": "因果は原因と結果との関係を表す。単なる時間差や共通する特徴では、原因から結果につながる関係を表さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F01-Q02",
+    "chosen_answer": "考えや判断を支える事実や理由を指すこと",
+    "rationale": "根拠は考えや判断のよりどころとなる事実や理由。導かれた結論や新しい疑問そのものではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F01-Q03",
+    "chosen_answer": "事実を説明するために仮に立てた考えを指すこと",
+    "rationale": "仮説は事実・現象を説明するため、確定前に仮に立てる考え。記録用紙や調査手順は考えそのものではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F01-Q04",
+    "chosen_answer": "議論の出発点として置く条件や事柄を指すこと",
+    "rationale": "議論の前提は、議論の出発点として置かれる条件や事柄。議論後の評価や結論を指すのではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F01-Q05",
+    "chosen_answer": "取り組んで解決すべき問題や仕事を指すこと",
+    "rationale": "学習の課題は、取り組んで解決・遂行すべき問題や仕事。取り組みのきっかけや完了後の成果とは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F02-Q01",
+    "chosen_answer": "修正",
+    "rationale": "誤って書いた時刻を正しい時刻に書き換えており、誤りを直す修正である。同じものを作る複製や、捨てる廃棄ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F02-Q02",
+    "chosen_answer": "調整",
+    "rationale": "双方の希望を聞き、利用時間の重複をなくすよう予定を整えているので調整である。両班の利用自体は中止しておらず、放置もしていない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F02-Q03",
+    "chosen_answer": "保留",
+    "rationale": "採否の判断を今は下さず、情報がそろう次回まで延ばしているので保留である。採用する承認や不採用にする却下は行っていない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F02-Q04",
+    "chosen_answer": "検証",
+    "rationale": "測定値と考えを照らし合わせ、その考えの正しさを確かめる作業は検証である。人に広める宣伝やまねる模倣ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F02-Q05",
+    "chosen_answer": "合意",
+    "rationale": "異なる案を持つ参加者も同じ方法に賛成し、それで進めると確認しているので合意が成立した。強制や対立を表す場面ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F03-Q01",
+    "chosen_answer": "対照",
+    "rationale": "二枚の絵を並べ、色使いを照らし合わせるのは対照である。対称は対応する配置・形、対象は行為が向かう相手や物を表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F03-Q02",
+    "chosen_answer": "確信",
+    "rationale": "誤りがないと強く信じる気持ちが強まるので確信。核心は物事の中心、革新は新しく改めることであり、この文には合わない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F03-Q03",
+    "chosen_answer": "思考",
+    "rationale": "順序立てて考えた過程の筋道を記録するので思考。志向はある方向を目指すこと、嗜好は好みであり、考える過程を指さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F03-Q04",
+    "chosen_answer": "公正",
+    "rationale": "両チームに同じ基準を当てるのは、偏りなく公平に判断する公正を重んじたということ。攻勢や構成は判定の公平さを表さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F03-Q05",
+    "chosen_answer": "過程",
+    "rationale": "案を考えてから完成までの経過を指すので過程。課程は一定の教育・学習内容の段階や道筋、家庭は生活の場である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F04-Q01",
+    "chosen_answer": "これに対して",
+    "rationale": "兄の朝型に対して妹の夜型を対比しているので、これに対してが近い。結果や例示の接続ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F04-Q02",
+    "chosen_answer": "そのため",
+    "rationale": "休館という理由から借りられないという結論を導く接続なので、そのためが近い。別件の追加や逆接ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F04-Q03",
+    "chosen_answer": "一例を挙げると",
+    "rationale": "身近な省エネの具体例として照明を消すことを挙げているので、一例を挙げるとが近い。原因分析や反対の観点ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F04-Q04",
+    "chosen_answer": "条件を付けると",
+    "rationale": "自由利用に上履きという条件を加えているので、条件を付けるとが近い。順番変更や理由への質問ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G2-F04-Q05",
+    "chosen_answer": "どちらかといえば",
+    "rationale": "近道という捉え方より遠回りと捉えるのが適切だという意味で、どちらかといえばが三択では最も近い。予想どおりや時間の前後を表す語ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [
+      "三択では一意だが、「むしろ」は先の捉え方を退けて反対側を積極的に述べる働きがあり、「どちらかといえば」は選択を控えめに述べる響きがある。例えば「よくなるどころか、むしろ悪化した」を「どちらかといえば悪化した」とすると訂正・強調が弱まる。この文脈では「かえって」「それどころか」の方が近い場合もある。"
+    ]
+  },
+  {
+    "id": "C1-JPN-G3-F01-Q01",
+    "chosen_answer": "他との関係や比較によって定まるという性質をもつこと",
+    "rationale": "相対的は他との関係・比較によって決まるさま。判断を延ばすことや、他との関係を離れて成り立つ絶対的な性質とは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F01-Q02",
+    "chosen_answer": "個人の好みや立場にとらわれずに捉えるという性質をもつこと",
+    "rationale": "客観的な判断は個人の好みや立場にとらわれずに捉えるもの。個人の好み中心の主観的判断や、立場を素早く変えることとは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F01-Q03",
+    "chosen_answer": "広く多くの物事に共通して成り立つという性質をもつこと",
+    "rationale": "普遍的は広い範囲に共通して成り立つさまを表す。急な変化や一つの場面だけに特有の性質ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [
+      "「広く多くの物事に共通」は、普遍的より意味の弱い「一般的」にも当てはまり得る。例えば「多くの地域で多くの人が抱く好み」は、広く共有されても時代や文化を越えて共通とは限らない。「対象とする範囲のすべてに共通して成り立つ」などにすると、普遍性の射程が明確になる。"
+    ]
+  },
+  {
+    "id": "C1-JPN-G3-F01-Q04",
+    "chosen_answer": "正式に決まるまで仮に定めておくという性質をもつこと",
+    "rationale": "暫定的は正式決定まで仮に定めておくさま。決定済みの内容の周知や権限の移譲を表さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F01-Q05",
+    "chosen_answer": "物事を様々な面から捉えるという性質をもつこと",
+    "rationale": "多面的な捉え方は物事を様々な面から見ること。同じ面だけを繰り返すことや、物事を見ずに結論を決めることとは異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F02-Q01",
+    "chosen_answer": "自負",
+    "rationale": "練習に裏付けられた自分の腕前に自信と誇りを持つ発言なので自負。自分を責める自責や、自分を低く扱う卑下ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F02-Q02",
+    "chosen_answer": "憤慨",
+    "rationale": "割り込みを不公平だと認めず、怒りを表しているので憤慨。恐れ入る恐縮や過去を思い出す追憶ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F02-Q03",
+    "chosen_answer": "畏敬",
+    "rationale": "自然の大きな力に畏れを感じ、敬意を込めて一礼しているので畏敬。敵意や見下す軽侮は場面と反対の態度である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F02-Q04",
+    "chosen_answer": "懐疑",
+    "rationale": "調査条件や人数を問い、広告の確かさを疑って調べる態度は懐疑。無条件に信じる盲信や褒めたたえる礼賛ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F02-Q05",
+    "chosen_answer": "感銘",
+    "rationale": "話に心を動かされ、その言葉を後まで思い返して日記に残しており、深い印象を受ける感銘に合う。反感や倦怠は示されない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F03-Q01",
+    "chosen_answer": "その可能性を考える手掛かりを示すこと",
+    "rationale": "葉の類似が運搬の可能性を考える手掛かりとなるという意味である。可能性の否定や調査の中断を表さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F03-Q02",
+    "chosen_answer": "以前のやり方を受け継いで行ったこと",
+    "rationale": "昨年の受付方法を変えずに受け継いで実施したので踏襲。別の方法への変更や決定の先延ばしではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F03-Q03",
+    "chosen_answer": "よくない点を正しく改めたこと",
+    "rationale": "不公平な規則を見直し、機会を等しくなるよう直しているので、よくない点を正しく改めたという意味。記録するだけでも、よくない点を認めるだけでもない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F03-Q04",
+    "chosen_answer": "決められた話題の範囲から外れたこと",
+    "rationale": "図書室という議題から無関係な献立へ移ったので、決められた話題の範囲から外れたという意味。話題の限定や反復ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F03-Q05",
+    "chosen_answer": "感情が強く表に出ないよう抑えたこと",
+    "rationale": "抗議したい感情の強い表出を抑え、静かに確認しているので、感情が強く表に出ないよう抑えたという意味。理由の記録や感情の助長ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F04-Q01",
+    "chosen_answer": "弟は交換留学生が来る日を待ち望んでいる",
+    "rationale": "首を長くして待つは、実現を心待ちにするという慣用表現なので、待ち望んでいるが近い。忘れたり疑ったりする意味ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F04-Q02",
+    "chosen_answer": "係は展示品に人が触らないよう、注意して見張っていた",
+    "rationale": "目を光らせるは、油断せず注意して監視するという慣用表現。口頭説明や配置変更も接触防止策にはなるが、同じ意味の言い換えにはならない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F04-Q03",
+    "chosen_answer": "急な注文が、店の忙しさをさらに強めた",
+    "rationale": "拍車をかけるは物事の勢いをさらに強めることなので、忙しさをさらに強めたが近い。鎮めたり隠したりする意味ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F04-Q04",
+    "chosen_answer": "この職人の腕前は、確かなものと認められている",
+    "rationale": "折り紙付きは、その価値や腕前が確かなものと認められているという意味。以前より落ちたことや、疑われていることを表さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-JPN-G3-F04-Q05",
+    "chosen_answer": "新しい図書館は、従来の図書館と明確に区別される特徴をもつ",
+    "rationale": "一線を画するは、他との違い・境界を明確にすることなので、従来の図書館と区別される特徴を持つが近い。同じ特徴の継承や交流の中止ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  }
+]

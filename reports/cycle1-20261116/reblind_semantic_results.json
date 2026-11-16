@@ -1,0 +1,10 @@
+[
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "chosen_answer": "金曜日までの提出は必要だが、印刷する必要はない。",
+    "rationale": "have to hand in the form by Friday は金曜日までの提出義務を表す。do not have to print it は印刷が不要であることを表し、印刷の禁止ではない。したがって第1選択肢だけが二文の意味に一致する。第2選択肢は提出と印刷の必要性を逆にし、第3選択肢は不要を禁止に置き換えている。対象や追加条件がなくても一意に解ける。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  }
+]

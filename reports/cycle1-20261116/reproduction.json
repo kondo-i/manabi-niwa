@@ -1,0 +1,8 @@
+{
+  "first": "/tmp/manabi-cycle1-prepare-i6g8eox8",
+  "second": "/tmp/manabi-cycle1-prepare-yw80pqv8",
+  "generated_files_equal": 25,
+  "canonical_files_equal": 15,
+  "questions_sha256": "736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b",
+  "scope": "Final source plus actual recorded blind results; not content approval"
+}

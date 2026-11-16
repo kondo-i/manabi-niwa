@@ -1,0 +1,442 @@
+[
+  {
+    "family_id": "C1-SCI-G1-F01",
+    "subject": "science",
+    "grade": 1,
+    "unit": "物質のすがた・密度",
+    "skill": "水位差から体積を求め密度を計算する",
+    "template": "質量mの固体を沈めた前後の水量b→aからm/(a-b)を求める",
+    "parameter_spec": {
+      "mass_g": [
+        60,
+        72,
+        54,
+        90,
+        45
+      ],
+      "water_before_cm3": [
+        20,
+        30,
+        24,
+        40,
+        12
+      ],
+      "water_after_cm3": [
+        50,
+        48,
+        60,
+        60,
+        30
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_density",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 10頁「密度」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 44頁（本文37頁）物質のすがた・密度本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G1-F02",
+    "subject": "science",
+    "grade": 1,
+    "unit": "水溶液・質量パーセント濃度",
+    "skill": "溶液の質量を分母にして濃度を求める",
+    "template": "固体sを水wに全部溶かしs/(s+w)×100を求める",
+    "parameter_spec": {
+      "solute_g": [
+        4,
+        9,
+        15,
+        30,
+        6
+      ],
+      "solvent_g": [
+        16,
+        16,
+        25,
+        20,
+        4
+      ],
+      "variants": 5,
+      "distractor_mode": [
+        "percent_factor_omitted",
+        "solvent_fraction"
+      ]
+    },
+    "oracle_kind": "sci_mass_percent",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 17頁「水溶液の濃度」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 45頁（本文38頁）水溶液・質量パーセント濃度本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G1-F03",
+    "subject": "science",
+    "grade": 1,
+    "unit": "水溶液・冷却による再結晶",
+    "skill": "水の量を保って溶解度差から析出量を求める",
+    "template": "高温h・低温cの水100g当たり溶解度と水量wから(h-c)w/100を求める",
+    "parameter_spec": {
+      "hot_solubility": [
+        80,
+        70,
+        90,
+        60,
+        75
+      ],
+      "cool_solubility": [
+        30,
+        20,
+        40,
+        40,
+        25
+      ],
+      "water_g": [
+        150,
+        40,
+        200,
+        25,
+        60
+      ],
+      "data": "実在の物質の測定値ではなく学習用の仮定値",
+      "variants": 5
+    },
+    "oracle_kind": "sci_recrystallization",
+    "risk": "medium",
+    "risk_reason": "水量と水溶液量の混同、冷却後に残る量との混同、結晶水の条件を内容監査で確認する。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 16頁「溶解度と再結晶」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 45頁（本文38頁）水溶液・溶解度と再結晶本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G1-F04",
+    "subject": "science",
+    "grade": 1,
+    "unit": "身近な物理現象・ばねの伸び",
+    "skill": "弾性範囲での比例から原長に対する伸びを求める",
+    "template": "原長L、力fで伸びeのばねに力tを加えe*t/fを求める",
+    "parameter_spec": {
+      "reference_force_N": [
+        1,
+        2,
+        0.5,
+        1,
+        2
+      ],
+      "reference_extension_cm": [
+        2,
+        3,
+        1.5,
+        2.5,
+        4
+      ],
+      "target_force_N": [
+        2,
+        5,
+        0.25,
+        5,
+        1
+      ],
+      "natural_length_cm": [
+        10,
+        8,
+        12,
+        6,
+        15
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_spring_extension",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 1頁、評価規準例 PDF 25頁「力の大きさとばねの伸び」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 40頁（本文33頁）力の働き・ばねの比例関係本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G2-F01",
+    "subject": "science",
+    "grade": 2,
+    "unit": "電流とその利用・オームの法則",
+    "skill": "温度一定の抵抗で電流を求める",
+    "template": "電圧V、抵抗RからV/Rを求める",
+    "parameter_spec": {
+      "voltage_V": [
+        6,
+        4,
+        12,
+        5,
+        10
+      ],
+      "resistance_ohm": [
+        12,
+        10,
+        15,
+        4,
+        4
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_ohm_current",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 20頁「回路の抵抗」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 49頁（本文42頁）電流・電圧と電気抵抗本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G2-F02",
+    "subject": "science",
+    "grade": 2,
+    "unit": "電流とその利用・電力量",
+    "skill": "一定の電圧・電流と使用時間から電力量を求める",
+    "template": "電圧V、電流I、時間t秒からVItを求める",
+    "parameter_spec": {
+      "voltage_V": [
+        6,
+        6,
+        6,
+        10,
+        12
+      ],
+      "current_A": [
+        0.5,
+        2,
+        0.4,
+        1.5,
+        0.8
+      ],
+      "time_s": [
+        20,
+        40,
+        50,
+        60,
+        30
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_electric_energy",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 21頁「電流とそのエネルギー」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 50頁（本文43頁）電流の熱量と電力量本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G2-F03",
+    "subject": "science",
+    "grade": 2,
+    "unit": "化学変化と物質の質量・反応する質量比",
+    "skill": "反応する酸素の質量を加えて生成物の質量を求める",
+    "template": "銅と酸素の質量比4:1、銅質量mから酸化銅の質量を求める",
+    "parameter_spec": {
+      "metal_mass_g": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "metal_ratio": 4,
+      "oxygen_ratio": 1,
+      "distractor_mode": [
+        "ratio_reversed_total",
+        "oxygen_subtracted"
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_reaction_product",
+    "risk": "medium",
+    "risk_reason": "酸素の不足、未反応銅、別の酸化物、回収損失を排除した学習モデル。実験一般への拡張は不可。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 8–9頁「反応する物質の質量の割合」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 58頁（本文51頁）質量変化の規則性本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G2-F04",
+    "subject": "science",
+    "grade": 2,
+    "unit": "気象のしくみ・湿度",
+    "skill": "同じ温度の水蒸気量と飽和水蒸気量から湿度を求める",
+    "template": "水蒸気量aと同じ温度の飽和水蒸気量sからa/s×100を求める",
+    "parameter_spec": {
+      "temperature_C": [
+        20,
+        10,
+        15,
+        25,
+        30
+      ],
+      "actual_g_per_m3": [
+        10.38,
+        3.76,
+        9.6,
+        5.775,
+        24.32
+      ],
+      "saturation_g_per_m3": [
+        17.3,
+        9.4,
+        12.8,
+        23.1,
+        30.4
+      ],
+      "data": "計算用の提示値。測定精度や外挿を問わない",
+      "variants": 5
+    },
+    "oracle_kind": "sci_relative_humidity",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 2頁、評価規準例 PDF 30頁「身近な場所の気象」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 102頁（本文95頁）霧や雲の発生・飽和水蒸気量と湿度本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G3-F01",
+    "subject": "science",
+    "grade": 3,
+    "unit": "物体の運動・区間全体の平均の速さ",
+    "skill": "二つの区間の道のりと時間を合算する",
+    "template": "連続する2区間d1,t1とd2,t2から(d1+d2)/(t1+t2)を求める",
+    "parameter_spec": {
+      "intervals_m_s": [
+        [
+          8,
+          2,
+          18,
+          6
+        ],
+        [
+          15,
+          3,
+          21,
+          7
+        ],
+        [
+          24,
+          3,
+          6,
+          2
+        ],
+        [
+          10,
+          2,
+          24,
+          6
+        ],
+        [
+          20,
+          4,
+          1,
+          1
+        ]
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_two_interval_speed",
+    "risk": "medium",
+    "risk_reason": "区間の時間が異なるため速さの単純平均と区別。瞬間の速さや測定外の運動は問わない。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 5頁「運動の表し方」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 61–62頁（本文54–55頁）運動の規則性本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G3-F02",
+    "subject": "science",
+    "grade": 3,
+    "unit": "仕事とエネルギー・仕事率",
+    "skill": "指定した一定の力による仕事を時間で割る",
+    "template": "移動方向と同方向の一定の力F、距離d、時間tからFd/tを求める",
+    "parameter_spec": {
+      "force_N": [
+        10,
+        12,
+        15,
+        8,
+        6
+      ],
+      "distance_m": [
+        4,
+        10,
+        6,
+        3,
+        8
+      ],
+      "time_s": [
+        8,
+        4,
+        3,
+        6,
+        5
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_work_power",
+    "risk": "low",
+    "risk_reason": "数値の別計算で正答・誤答を照合できるが、条件と日本語の独立内容監査は未実施。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 8頁「仕事」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 64頁（本文57頁）仕事とエネルギー・仕事率本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G3-F03",
+    "subject": "science",
+    "grade": 3,
+    "unit": "仕事とエネルギー・力学的エネルギーの保存",
+    "skill": "失われた位置エネルギーから運動エネルギーを求める",
+    "template": "基準面から高さhで静止した質量mの物体が抵抗なしに下り、基準面の運動エネルギーmghを求める",
+    "parameter_spec": {
+      "mass_kg": [
+        2,
+        1.5,
+        0.4,
+        0.8,
+        3
+      ],
+      "height_m": [
+        1.25,
+        0.5,
+        2.5,
+        0.4,
+        1.6
+      ],
+      "gravity_N_per_kg": 10,
+      "variants": 5
+    },
+    "oracle_kind": "sci_potential_to_kinetic",
+    "risk": "medium",
+    "risk_reason": "初速、基準面、回転エネルギー、摩擦・空気抵抗を条件で除外。量の定量扱いの難度を独立監査する。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 8–9頁「仕事とエネルギー」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 64頁（本文57頁）力学的エネルギーの保存本文取得・該当段落確認。"
+  },
+  {
+    "family_id": "C1-SCI-G3-F04",
+    "subject": "science",
+    "grade": 3,
+    "unit": "化学変化とイオン・中和の量的関係",
+    "skill": "各濃度が一定のとき完全中和に必要な体積を比例で求める",
+    "template": "同じ塩酸・同じ水酸化ナトリウム水溶液で基準a mLにb mL必要、塩酸t mLにはbt/aを求める",
+    "parameter_spec": {
+      "reference_acid_mL": [
+        10,
+        20,
+        15,
+        8,
+        25
+      ],
+      "reference_base_mL": [
+        12,
+        15,
+        18,
+        10,
+        20
+      ],
+      "target_acid_mL": [
+        25,
+        8,
+        30,
+        20,
+        10
+      ],
+      "variants": 5
+    },
+    "oracle_kind": "sci_neutralization_volume",
+    "risk": "medium",
+    "risk_reason": "酸とアルカリの濃度が同一だと誤読しないか、各水溶液の濃度一定と完全中和の意味を独立監査で確認する。",
+    "question_count": 5,
+    "source_scope": "大日本図書R7公開年間計画PDF 3頁、評価規準例 PDF 28頁「中和と塩」。採択教科書の特定・全範囲対応の保証ではない。 文部科学省・平成29年告示解説理科編 PDF 67–68頁（本文60–61頁）中和と塩本文取得・該当段落確認。"
+  }
+]

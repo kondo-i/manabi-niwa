@@ -1,0 +1,215 @@
+[
+  {
+    "explanation_id": "C1-ENG-G1-F03-Q01",
+    "matched_text": "made",
+    "other_answer_ids": [
+      "C1-ENG-G3-F02-Q02"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G1-F03-Q02",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G1-F03-Q03",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G1-F04-Q03",
+    "matched_text": "watch",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q03"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F01-Q03",
+    "matched_text": "mustnot",
+    "other_answer_ids": [
+      "C1-ENG-G2-F01-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F02-Q01",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F02-Q02",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F02-Q03",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F02-Q04",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F02-Q05",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F03-Q01",
+    "matched_text": "for",
+    "other_answer_ids": [
+      "C1-ENG-G3-F01-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F03-Q03",
+    "matched_text": "for",
+    "other_answer_ids": [
+      "C1-ENG-G3-F01-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G2-F03-Q05",
+    "matched_text": "for",
+    "other_answer_ids": [
+      "C1-ENG-G3-F01-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G3-F02-Q02",
+    "matched_text": "made",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G3-F02-Q03",
+    "matched_text": "written",
+    "other_answer_ids": [
+      "C1-ENG-G3-F02-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G3-F03-Q02",
+    "matched_text": "that",
+    "other_answer_ids": [
+      "C1-ENG-G3-F03-Q05"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G3-F03-Q03",
+    "matched_text": "that",
+    "other_answer_ids": [
+      "C1-ENG-G3-F03-Q05"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G3-F03-Q04",
+    "matched_text": "who",
+    "other_answer_ids": [
+      "C1-ENG-G3-F03-Q01"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-ENG-G3-F04-Q05",
+    "matched_text": "did",
+    "other_answer_ids": [
+      "C1-ENG-G1-F03-Q04"
+    ],
+    "match_type": "answer_text",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-SOC-G1-F01-Q01",
+    "matched_text": "2",
+    "other_answer_ids": [
+      "C1-MAT-G2-F01-Q01",
+      "C1-MAT-G2-F02-Q01",
+      "C1-MAT-G3-F01-Q01",
+      "C1-MAT-G3-F02-Q01",
+      "C1-SCI-G1-F01-Q01",
+      "C1-SCI-G1-F04-Q05"
+    ],
+    "match_type": "numeric_value_including_single_digits",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-SOC-G1-F02-Q02",
+    "matched_text": "2",
+    "other_answer_ids": [
+      "C1-MAT-G2-F01-Q01",
+      "C1-MAT-G2-F02-Q01",
+      "C1-MAT-G3-F01-Q01",
+      "C1-MAT-G3-F02-Q01",
+      "C1-SCI-G1-F01-Q01",
+      "C1-SCI-G1-F04-Q05"
+    ],
+    "match_type": "numeric_value_including_single_digits",
+    "status": "literal_candidate_requires_context_review"
+  },
+  {
+    "explanation_id": "C1-SOC-G3-F04-Q02",
+    "matched_text": "2",
+    "other_answer_ids": [
+      "C1-MAT-G2-F01-Q01",
+      "C1-MAT-G2-F02-Q01",
+      "C1-MAT-G3-F01-Q01",
+      "C1-MAT-G3-F02-Q01",
+      "C1-SCI-G1-F01-Q01",
+      "C1-SCI-G1-F04-Q05"
+    ],
+    "match_type": "numeric_value_including_single_digits",
+    "status": "literal_candidate_requires_context_review"
+  }
+]

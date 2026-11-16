@@ -1,0 +1,4942 @@
+{
+  "machine_gate": "PASS",
+  "failures": [],
+  "heuristic_warnings": [
+    {
+      "kind": "answer_leak_literal",
+      "candidate_count": 22,
+      "scope": "Needs recorded producer contextual review; not Claude verdict"
+    },
+    {
+      "kind": "old_definition",
+      "candidate_count": 6,
+      "scope": "Needs recorded producer contextual review; not Claude verdict"
+    }
+  ],
+  "scope": "Machine structure, exact arithmetic and recorded-check coverage only; no content approval or Claude verdict",
+  "question_sha256": "736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b",
+  "counts": {
+    "questions": 300,
+    "unique_ids": 300,
+    "subjects": {
+      "japanese": 60,
+      "math": 60,
+      "english": 60,
+      "science": 60,
+      "social": 60
+    },
+    "families": 60,
+    "grade_subject_cells": 15,
+    "questions_per_cell": [
+      20
+    ],
+    "unique_normalized_prompts": 300,
+    "choice_errors": 0,
+    "answer_errors": 0,
+    "misconception_errors": 0,
+    "selected_pending": 142,
+    "not_submitted": 158,
+    "unaudited": 300,
+    "claude_reviewed": 0
+  },
+  "csv": {
+    "questions": {
+      "rows": 300,
+      "columns": 24,
+      "json_cells": 7200,
+      "absent_field_cells": 0,
+      "json_null_cells": 180,
+      "empty_string_values": 0
+    },
+    "changes": {
+      "rows": 7200,
+      "columns": 5,
+      "json_cells": 36000,
+      "absent_field_cells": 0,
+      "json_null_cells": 180,
+      "empty_string_values": 0
+    },
+    "full_field_equal": true
+  },
+  "positions": {
+    "japanese": {
+      "counts": [
+        20,
+        20,
+        20
+      ],
+      "periods_1_to_5": [],
+      "packet_counts": [
+        8,
+        9,
+        13
+      ],
+      "packet_periods_1_to_5": []
+    },
+    "math": {
+      "counts": [
+        20,
+        20,
+        20
+      ],
+      "periods_1_to_5": [],
+      "packet_counts": [
+        12,
+        8,
+        8
+      ],
+      "packet_periods_1_to_5": []
+    },
+    "english": {
+      "counts": [
+        20,
+        20,
+        20
+      ],
+      "periods_1_to_5": [],
+      "packet_counts": [
+        8,
+        8,
+        12
+      ],
+      "packet_periods_1_to_5": []
+    },
+    "science": {
+      "counts": [
+        20,
+        20,
+        20
+      ],
+      "periods_1_to_5": [],
+      "packet_counts": [
+        6,
+        10,
+        12
+      ],
+      "packet_periods_1_to_5": []
+    },
+    "social": {
+      "counts": [
+        20,
+        20,
+        20
+      ],
+      "periods_1_to_5": [],
+      "packet_counts": [
+        9,
+        12,
+        7
+      ],
+      "packet_periods_1_to_5": []
+    }
+  },
+  "positions_full_corpus": {
+    "counts": [
+      100,
+      100,
+      100
+    ],
+    "periods_1_to_5": []
+  },
+  "period_definition": "A contiguous block of length 1..5 repeated at least three times; checked per subject and per pack",
+  "qualifiers": {
+    "全員": {
+      "correct": 1,
+      "wrong": 2,
+      "correct_ids": [
+        "C1-ENG-G2-F04-Q01"
+      ],
+      "wrong_ids": [
+        "C1-ENG-G2-F04-Q01",
+        "C1-ENG-G2-F04-Q01"
+      ]
+    },
+    "全て": {
+      "correct": 1,
+      "wrong": 2,
+      "correct_ids": [
+        "C1-ENG-G2-F04-Q02"
+      ],
+      "wrong_ids": [
+        "C1-ENG-G2-F04-Q02",
+        "C1-ENG-G2-F04-Q02"
+      ]
+    },
+    "all": {
+      "correct": 1,
+      "wrong": 2,
+      "correct_ids": [
+        "C1-ENG-G2-F04-Q05"
+      ],
+      "wrong_ids": [
+        "C1-ENG-G2-F04-Q05",
+        "C1-ENG-G2-F04-Q05"
+      ]
+    }
+  },
+  "lengths": {
+    "correct_tied_or_unique_longest": 149,
+    "correct_tied_or_unique_longest_rate": 0.49666666666666665,
+    "correct_unique_longest": 36,
+    "correct_unique_longest_rate": 0.12,
+    "band_outliers": [],
+    "correct_unique_longest_ids": [
+      "C1-JPN-G1-F01-Q03",
+      "C1-JPN-G1-F01-Q04",
+      "C1-JPN-G1-F03-Q03",
+      "C1-JPN-G1-F03-Q04",
+      "C1-JPN-G1-F03-Q05",
+      "C1-JPN-G1-F04-Q05",
+      "C1-JPN-G2-F04-Q05",
+      "C1-JPN-G3-F01-Q02",
+      "C1-MAT-G2-F04-Q05",
+      "C1-ENG-G1-F01-Q02",
+      "C1-ENG-G1-F01-Q05",
+      "C1-ENG-G1-F02-Q03",
+      "C1-ENG-G1-F04-Q01",
+      "C1-ENG-G1-F04-Q05",
+      "C1-ENG-G2-F01-Q04",
+      "C1-ENG-G2-F02-Q04",
+      "C1-ENG-G2-F02-Q05",
+      "C1-ENG-G3-F01-Q04",
+      "C1-ENG-G3-F01-Q05",
+      "C1-SCI-G1-F03-Q03",
+      "C1-SCI-G2-F01-Q01",
+      "C1-SCI-G2-F01-Q04",
+      "C1-SCI-G2-F03-Q04",
+      "C1-SCI-G2-F03-Q05",
+      "C1-SCI-G3-F01-Q01",
+      "C1-SCI-G3-F01-Q02",
+      "C1-SCI-G3-F01-Q04",
+      "C1-SOC-G1-F02-Q01",
+      "C1-SOC-G1-F02-Q05",
+      "C1-SOC-G1-F03-Q04",
+      "C1-SOC-G2-F01-Q02",
+      "C1-SOC-G2-F01-Q04",
+      "C1-SOC-G2-F01-Q05",
+      "C1-SOC-G2-F02-Q04",
+      "C1-SOC-G2-F03-Q04",
+      "C1-SOC-G3-F02-Q03"
+    ]
+  },
+  "form": {
+    "consistent_heuristic": 300,
+    "mismatch_candidates": [],
+    "limitation": "Coarse surface-form check; syntax and meaning require reading"
+  },
+  "leak_scan": {
+    "literal_candidates": 22,
+    "numeric_value_candidates": 3,
+    "old_definition_candidates": 6,
+    "limitation": "Common values/words cause false positives; no inference of leakage-free content"
+  },
+  "change_table": {
+    "rows": 7200,
+    "expected_rows": 7200,
+    "missing_rows": 0,
+    "extra_rows": 0,
+    "before_mismatches": 0,
+    "after_mismatches": 0,
+    "author_intermediate_edits": 592,
+    "comparison": "All C1 question fields are additions against the empty C1 namespace at base"
+  },
+  "duplicates": {
+    "normalized_exact_groups": 0,
+    "near_pairs_3gram_072": 166,
+    "near_pairs_cross_family": 0,
+    "near_pairs_declared_numeric_drill": 153,
+    "number_masked_structure_groups": 24,
+    "number_masked_question_count": 119,
+    "baseline_question_rows": 8998,
+    "baseline_exact_matches": [],
+    "baseline_scope": "Only normalized exact prompts checked against prior teacher CSV; no full historical semantic audit"
+  },
+  "oracle": {
+    "checked": 120,
+    "passed": 120,
+    "failed": 0,
+    "results": [
+      {
+        "id": "C1-MAT-G1-F01-Q01",
+        "kind": "signed_sum",
+        "passed": true,
+        "errors": [],
+        "value": -5,
+        "method": "Count positive/negative unit counters, cancel opposite pairs.",
+        "registered_expected": -5,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -5,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "add_absolute_values",
+              "passed": true,
+              "computed_value": 11,
+              "display_value": 11
+            },
+            {
+              "choice_index": 1,
+              "tag": "sign_of_smaller_magnitude",
+              "passed": true,
+              "computed_value": 5,
+              "display_value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F01-Q02",
+        "kind": "signed_sum",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Count positive/negative unit counters, cancel opposite pairs.",
+        "registered_expected": 5,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_absolute_values",
+              "passed": true,
+              "computed_value": 19,
+              "display_value": 19
+            },
+            {
+              "choice_index": 1,
+              "tag": "sign_of_smaller_magnitude",
+              "passed": true,
+              "computed_value": -5,
+              "display_value": -5
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F01-Q03",
+        "kind": "signed_sum",
+        "passed": true,
+        "errors": [],
+        "value": -9,
+        "method": "Count positive/negative unit counters, cancel opposite pairs.",
+        "registered_expected": -9,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -9,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_absolute_values",
+              "passed": true,
+              "computed_value": 19,
+              "display_value": 19
+            },
+            {
+              "choice_index": 0,
+              "tag": "sign_of_smaller_magnitude",
+              "passed": true,
+              "computed_value": 9,
+              "display_value": 9
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F01-Q04",
+        "kind": "signed_sum",
+        "passed": true,
+        "errors": [],
+        "value": -6,
+        "method": "Count positive/negative unit counters, cancel opposite pairs.",
+        "registered_expected": -6,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -6,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_absolute_values",
+              "passed": true,
+              "computed_value": 24,
+              "display_value": 24
+            },
+            {
+              "choice_index": 1,
+              "tag": "sign_of_smaller_magnitude",
+              "passed": true,
+              "computed_value": 6,
+              "display_value": 6
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F01-Q05",
+        "kind": "signed_sum",
+        "passed": true,
+        "errors": [],
+        "value": 11,
+        "method": "Count positive/negative unit counters, cancel opposite pairs.",
+        "registered_expected": 11,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 11,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_absolute_values",
+              "passed": true,
+              "computed_value": 23,
+              "display_value": 23
+            },
+            {
+              "choice_index": 1,
+              "tag": "sign_of_smaller_magnitude",
+              "passed": true,
+              "computed_value": -11,
+              "display_value": -11
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F02-Q01",
+        "kind": "linear_equation",
+        "passed": true,
+        "errors": [],
+        "value": 7,
+        "method": "Exact row elimination on the one-variable equation, then substitution.",
+        "registered_expected": 7,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 7,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "same_sign_transposition",
+              "passed": true,
+              "computed_value": 11,
+              "display_value": 11
+            },
+            {
+              "choice_index": 0,
+              "tag": "omit_dividing_coefficient",
+              "passed": true,
+              "computed_value": 21,
+              "display_value": 21
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F02-Q02",
+        "kind": "linear_equation",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Exact row elimination on the one-variable equation, then substitution.",
+        "registered_expected": 5,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "same_sign_transposition",
+              "passed": true,
+              "computed_value": 1,
+              "display_value": 1
+            },
+            {
+              "choice_index": 1,
+              "tag": "omit_dividing_coefficient",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F02-Q03",
+        "kind": "linear_equation",
+        "passed": true,
+        "errors": [],
+        "value": -3,
+        "method": "Exact row elimination on the one-variable equation, then substitution.",
+        "registered_expected": -3,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -3,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "same_sign_transposition",
+              "passed": true,
+              "computed_value": 1,
+              "display_value": 1
+            },
+            {
+              "choice_index": 0,
+              "tag": "omit_dividing_coefficient",
+              "passed": true,
+              "computed_value": -15,
+              "display_value": -15
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F02-Q04",
+        "kind": "linear_equation",
+        "passed": true,
+        "errors": [],
+        "value": 4,
+        "method": "Exact row elimination on the one-variable equation, then substitution.",
+        "registered_expected": 4,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 4,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "same_sign_transposition",
+              "passed": true,
+              "computed_value": -2,
+              "display_value": -2
+            },
+            {
+              "choice_index": 0,
+              "tag": "omit_dividing_coefficient",
+              "passed": true,
+              "computed_value": 8,
+              "display_value": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F02-Q05",
+        "kind": "linear_equation",
+        "passed": true,
+        "errors": [],
+        "value": -5,
+        "method": "Exact row elimination on the one-variable equation, then substitution.",
+        "registered_expected": -5,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -5,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "same_sign_transposition",
+              "passed": true,
+              "computed_value": -1,
+              "display_value": -1
+            },
+            {
+              "choice_index": 0,
+              "tag": "omit_dividing_coefficient",
+              "passed": true,
+              "computed_value": -30,
+              "display_value": -30
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F03-Q01",
+        "kind": "inverse_proportion",
+        "passed": true,
+        "errors": [],
+        "value": 6,
+        "method": "Solve for common xy product and missing y as a two-variable linear system.",
+        "registered_expected": 6,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 6,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "use_direct_proportion",
+              "passed": true,
+              "computed_value": 54,
+              "display_value": 54
+            },
+            {
+              "choice_index": 1,
+              "tag": "assume_constant_sum",
+              "passed": true,
+              "computed_value": 14,
+              "display_value": 14
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F03-Q02",
+        "kind": "inverse_proportion",
+        "passed": true,
+        "errors": [],
+        "value": 8,
+        "method": "Solve for common xy product and missing y as a two-variable linear system.",
+        "registered_expected": 8,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 8,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_direct_proportion",
+              "passed": true,
+              "computed_value": 32,
+              "display_value": 32
+            },
+            {
+              "choice_index": 2,
+              "tag": "assume_constant_sum",
+              "passed": true,
+              "computed_value": 13,
+              "display_value": 13
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F03-Q03",
+        "kind": "inverse_proportion",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Solve for common xy product and missing y as a two-variable linear system.",
+        "registered_expected": 5,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "use_direct_proportion",
+              "passed": true,
+              "computed_value": 45,
+              "display_value": 45
+            },
+            {
+              "choice_index": 2,
+              "tag": "assume_constant_sum",
+              "passed": true,
+              "computed_value": 7,
+              "display_value": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F03-Q04",
+        "kind": "inverse_proportion",
+        "passed": true,
+        "errors": [],
+        "value": 12,
+        "method": "Solve for common xy product and missing y as a two-variable linear system.",
+        "registered_expected": 12,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 12,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "use_direct_proportion",
+              "passed": true,
+              "computed_value": 48,
+              "display_value": 48
+            },
+            {
+              "choice_index": 1,
+              "tag": "assume_constant_sum",
+              "passed": true,
+              "computed_value": 19,
+              "display_value": 19
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F03-Q05",
+        "kind": "inverse_proportion",
+        "passed": true,
+        "errors": [],
+        "value": 8,
+        "method": "Solve for common xy product and missing y as a two-variable linear system.",
+        "registered_expected": 8,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 8,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_direct_proportion",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            },
+            {
+              "choice_index": 2,
+              "tag": "assume_constant_sum",
+              "passed": true,
+              "computed_value": 11,
+              "display_value": 11
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q01",
+        "kind": "triangular_prism_volume",
+        "passed": true,
+        "errors": [],
+        "value": 84,
+        "method": "Shoelace area of triangle coordinates, then extrude through prism length.",
+        "registered_expected": 84,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 84,
+          "expected_unit": "cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "omit_triangle_half",
+              "passed": true,
+              "computed_value": 168,
+              "display_value": 168
+            },
+            {
+              "choice_index": 1,
+              "tag": "stop_at_base_area",
+              "passed": true,
+              "computed_value": 12,
+              "display_value": 12
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q02",
+        "kind": "triangular_prism_volume",
+        "passed": true,
+        "errors": [],
+        "value": 120,
+        "method": "Shoelace area of triangle coordinates, then extrude through prism length.",
+        "registered_expected": 120,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 120,
+          "expected_unit": "cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "omit_triangle_half",
+              "passed": true,
+              "computed_value": 240,
+              "display_value": 240
+            },
+            {
+              "choice_index": 1,
+              "tag": "stop_at_base_area",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q03",
+        "kind": "triangular_prism_volume",
+        "passed": true,
+        "errors": [],
+        "value": 189,
+        "method": "Shoelace area of triangle coordinates, then extrude through prism length.",
+        "registered_expected": 189,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 189,
+          "expected_unit": "cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "omit_triangle_half",
+              "passed": true,
+              "computed_value": 378,
+              "display_value": 378
+            },
+            {
+              "choice_index": 0,
+              "tag": "stop_at_base_area",
+              "passed": true,
+              "computed_value": 21,
+              "display_value": 21
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q04",
+        "kind": "triangular_prism_volume",
+        "passed": true,
+        "errors": [],
+        "value": 144,
+        "method": "Shoelace area of triangle coordinates, then extrude through prism length.",
+        "registered_expected": 144,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 144,
+          "expected_unit": "cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "omit_triangle_half",
+              "passed": true,
+              "computed_value": 288,
+              "display_value": 288
+            },
+            {
+              "choice_index": 1,
+              "tag": "stop_at_base_area",
+              "passed": true,
+              "computed_value": 18,
+              "display_value": 18
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q05",
+        "kind": "triangular_prism_volume",
+        "passed": true,
+        "errors": [],
+        "value": 175,
+        "method": "Shoelace area of triangle coordinates, then extrude through prism length.",
+        "registered_expected": 175,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 175,
+          "expected_unit": "cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "omit_triangle_half",
+              "passed": true,
+              "computed_value": 350,
+              "display_value": 350
+            },
+            {
+              "choice_index": 2,
+              "tag": "stop_at_base_area",
+              "passed": true,
+              "computed_value": 35,
+              "display_value": 35
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F01-Q01",
+        "kind": "simultaneous_x",
+        "passed": true,
+        "errors": [],
+        "value": 2,
+        "method": "Fraction Gaussian row reduction and substitution into both equations.",
+        "registered_expected": 2,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 2,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "swap_x_and_y",
+              "passed": true,
+              "computed_value": 5,
+              "display_value": 5
+            },
+            {
+              "choice_index": 0,
+              "tag": "ignore_y_term",
+              "passed": true,
+              "computed_value": 7,
+              "display_value": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F01-Q02",
+        "kind": "simultaneous_x",
+        "passed": true,
+        "errors": [],
+        "value": 4,
+        "method": "Fraction Gaussian row reduction and substitution into both equations.",
+        "registered_expected": 4,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 4,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "swap_x_and_y",
+              "passed": true,
+              "computed_value": 1,
+              "display_value": 1
+            },
+            {
+              "choice_index": 2,
+              "tag": "ignore_y_term",
+              "passed": true,
+              "computed_value": 5,
+              "display_value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F01-Q03",
+        "kind": "simultaneous_x",
+        "passed": true,
+        "errors": [],
+        "value": -3,
+        "method": "Fraction Gaussian row reduction and substitution into both equations.",
+        "registered_expected": -3,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -3,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "swap_x_and_y",
+              "passed": true,
+              "computed_value": 2,
+              "display_value": 2
+            },
+            {
+              "choice_index": 0,
+              "tag": "ignore_y_term",
+              "passed": true,
+              "computed_value": -1,
+              "display_value": -1
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F01-Q04",
+        "kind": "simultaneous_x",
+        "passed": true,
+        "errors": [],
+        "value": 6,
+        "method": "Fraction Gaussian row reduction and substitution into both equations.",
+        "registered_expected": 6,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 6,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "swap_x_and_y",
+              "passed": true,
+              "computed_value": -2,
+              "display_value": -2
+            },
+            {
+              "choice_index": 1,
+              "tag": "ignore_y_term",
+              "passed": true,
+              "computed_value": 4,
+              "display_value": 4
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F01-Q05",
+        "kind": "simultaneous_x",
+        "passed": true,
+        "errors": [],
+        "value": -2,
+        "method": "Fraction Gaussian row reduction and substitution into both equations.",
+        "registered_expected": -2,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -2,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "swap_x_and_y",
+              "passed": true,
+              "computed_value": -5,
+              "display_value": -5
+            },
+            {
+              "choice_index": 1,
+              "tag": "ignore_y_term",
+              "passed": true,
+              "computed_value": -7,
+              "display_value": -7
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q01",
+        "kind": "affine_rate",
+        "passed": true,
+        "errors": [],
+        "value": 2,
+        "method": "Fit slope and intercept to both points by Fraction row reduction.",
+        "registered_expected": 2,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 2,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_delta_y_only",
+              "passed": true,
+              "computed_value": 6,
+              "display_value": 6
+            },
+            {
+              "choice_index": 2,
+              "tag": "invert_rate",
+              "passed": true,
+              "computed_value": "1/2",
+              "display_value": "1/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q02",
+        "kind": "affine_rate",
+        "passed": true,
+        "errors": [],
+        "value": "-3/2",
+        "method": "Fit slope and intercept to both points by Fraction row reduction.",
+        "registered_expected": "-3/2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "-3/2",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_delta_y_only",
+              "passed": true,
+              "computed_value": -6,
+              "display_value": -6
+            },
+            {
+              "choice_index": 2,
+              "tag": "invert_rate",
+              "passed": true,
+              "computed_value": "-2/3",
+              "display_value": "-2/3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q03",
+        "kind": "affine_rate",
+        "passed": true,
+        "errors": [],
+        "value": 3,
+        "method": "Fit slope and intercept to both points by Fraction row reduction.",
+        "registered_expected": 3,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 3,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "use_delta_y_only",
+              "passed": true,
+              "computed_value": 15,
+              "display_value": 15
+            },
+            {
+              "choice_index": 1,
+              "tag": "invert_rate",
+              "passed": true,
+              "computed_value": "1/3",
+              "display_value": "1/3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q04",
+        "kind": "affine_rate",
+        "passed": true,
+        "errors": [],
+        "value": "2/3",
+        "method": "Fit slope and intercept to both points by Fraction row reduction.",
+        "registered_expected": "2/3",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "2/3",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_delta_y_only",
+              "passed": true,
+              "computed_value": 4,
+              "display_value": 4
+            },
+            {
+              "choice_index": 1,
+              "tag": "invert_rate",
+              "passed": true,
+              "computed_value": "3/2",
+              "display_value": "3/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q05",
+        "kind": "affine_rate",
+        "passed": true,
+        "errors": [],
+        "value": -2,
+        "method": "Fit slope and intercept to both points by Fraction row reduction.",
+        "registered_expected": -2,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -2,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "use_delta_y_only",
+              "passed": true,
+              "computed_value": -8,
+              "display_value": -8
+            },
+            {
+              "choice_index": 2,
+              "tag": "invert_rate",
+              "passed": true,
+              "computed_value": "-1/2",
+              "display_value": "-1/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q01",
+        "kind": "two_dice_sum",
+        "passed": true,
+        "errors": [],
+        "value": "1/12",
+        "method": "Enumerate all 36 ordered equally likely dice outcomes.",
+        "registered_expected": "1/12",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "1/12",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "merge_dice_order",
+              "passed": true,
+              "computed_value": "1/18",
+              "display_value": "1/18"
+            },
+            {
+              "choice_index": 0,
+              "tag": "equiprobable_sums",
+              "passed": true,
+              "computed_value": "1/11",
+              "display_value": "1/11"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q02",
+        "kind": "two_dice_sum",
+        "passed": true,
+        "errors": [],
+        "value": "1/9",
+        "method": "Enumerate all 36 ordered equally likely dice outcomes.",
+        "registered_expected": "1/9",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "1/9",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "merge_dice_order",
+              "passed": true,
+              "computed_value": "1/18",
+              "display_value": "1/18"
+            },
+            {
+              "choice_index": 0,
+              "tag": "equiprobable_sums",
+              "passed": true,
+              "computed_value": "1/11",
+              "display_value": "1/11"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q03",
+        "kind": "two_dice_sum",
+        "passed": true,
+        "errors": [],
+        "value": "5/36",
+        "method": "Enumerate all 36 ordered equally likely dice outcomes.",
+        "registered_expected": "5/36",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "5/36",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "merge_dice_order",
+              "passed": true,
+              "computed_value": "1/12",
+              "display_value": "1/12"
+            },
+            {
+              "choice_index": 1,
+              "tag": "equiprobable_sums",
+              "passed": true,
+              "computed_value": "1/11",
+              "display_value": "1/11"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q04",
+        "kind": "two_dice_sum",
+        "passed": true,
+        "errors": [],
+        "value": "1/6",
+        "method": "Enumerate all 36 ordered equally likely dice outcomes.",
+        "registered_expected": "1/6",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "1/6",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "merge_dice_order",
+              "passed": true,
+              "computed_value": "1/12",
+              "display_value": "1/12"
+            },
+            {
+              "choice_index": 2,
+              "tag": "equiprobable_sums",
+              "passed": true,
+              "computed_value": "1/11",
+              "display_value": "1/11"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q05",
+        "kind": "two_dice_sum",
+        "passed": true,
+        "errors": [],
+        "value": "5/36",
+        "method": "Enumerate all 36 ordered equally likely dice outcomes.",
+        "registered_expected": "5/36",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "5/36",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "merge_dice_order",
+              "passed": true,
+              "computed_value": "1/12",
+              "display_value": "1/12"
+            },
+            {
+              "choice_index": 2,
+              "tag": "equiprobable_sums",
+              "passed": true,
+              "computed_value": "1/11",
+              "display_value": "1/11"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F04-Q01",
+        "kind": "interquartile_range",
+        "passed": true,
+        "errors": [],
+        "value": 12,
+        "method": "Sort observations anew and find medians of the lower and upper four.",
+        "registered_expected": 12,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 12,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "use_full_range",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            },
+            {
+              "choice_index": 0,
+              "tag": "use_median",
+              "passed": true,
+              "computed_value": "17/2",
+              "display_value": "17/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F04-Q02",
+        "kind": "interquartile_range",
+        "passed": true,
+        "errors": [],
+        "value": 11,
+        "method": "Sort observations anew and find medians of the lower and upper four.",
+        "registered_expected": 11,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 11,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "use_full_range",
+              "passed": true,
+              "computed_value": 22,
+              "display_value": 22
+            },
+            {
+              "choice_index": 1,
+              "tag": "use_median",
+              "passed": true,
+              "computed_value": 10,
+              "display_value": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F04-Q03",
+        "kind": "interquartile_range",
+        "passed": true,
+        "errors": [],
+        "value": "31/2",
+        "method": "Sort observations anew and find medians of the lower and upper four.",
+        "registered_expected": "31/2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "31/2",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_full_range",
+              "passed": true,
+              "computed_value": 25,
+              "display_value": 25
+            },
+            {
+              "choice_index": 2,
+              "tag": "use_median",
+              "passed": true,
+              "computed_value": "21/2",
+              "display_value": "21/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F04-Q04",
+        "kind": "interquartile_range",
+        "passed": true,
+        "errors": [],
+        "value": 13,
+        "method": "Sort observations anew and find medians of the lower and upper four.",
+        "registered_expected": 13,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 13,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "use_full_range",
+              "passed": true,
+              "computed_value": 25,
+              "display_value": 25
+            },
+            {
+              "choice_index": 0,
+              "tag": "use_median",
+              "passed": true,
+              "computed_value": 14,
+              "display_value": 14
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G2-F04-Q05",
+        "kind": "interquartile_range",
+        "passed": true,
+        "errors": [],
+        "value": "27/2",
+        "method": "Sort observations anew and find medians of the lower and upper four.",
+        "registered_expected": "27/2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "27/2",
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_full_range",
+              "passed": true,
+              "computed_value": 27,
+              "display_value": 27
+            },
+            {
+              "choice_index": 2,
+              "tag": "use_median",
+              "passed": true,
+              "computed_value": 13,
+              "display_value": 13
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F01-Q01",
+        "kind": "radical_coefficient",
+        "passed": true,
+        "errors": [],
+        "value": 2,
+        "method": "Prime-factorize n, pair equal prime factors and reconstruct n=k²m.",
+        "registered_expected": 2,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 2,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "extract_square_without_root",
+              "passed": true,
+              "computed_value": 4,
+              "display_value": 4
+            },
+            {
+              "choice_index": 1,
+              "tag": "swap_coefficient_and_radicand",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F01-Q02",
+        "kind": "radical_coefficient",
+        "passed": true,
+        "errors": [],
+        "value": 3,
+        "method": "Prime-factorize n, pair equal prime factors and reconstruct n=k²m.",
+        "registered_expected": 3,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 3,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "extract_square_without_root",
+              "passed": true,
+              "computed_value": 9,
+              "display_value": 9
+            },
+            {
+              "choice_index": 0,
+              "tag": "swap_coefficient_and_radicand",
+              "passed": true,
+              "computed_value": 5,
+              "display_value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F01-Q03",
+        "kind": "radical_coefficient",
+        "passed": true,
+        "errors": [],
+        "value": 4,
+        "method": "Prime-factorize n, pair equal prime factors and reconstruct n=k²m.",
+        "registered_expected": 4,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 4,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "extract_square_without_root",
+              "passed": true,
+              "computed_value": 16,
+              "display_value": 16
+            },
+            {
+              "choice_index": 2,
+              "tag": "swap_coefficient_and_radicand",
+              "passed": true,
+              "computed_value": 7,
+              "display_value": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F01-Q04",
+        "kind": "radical_coefficient",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Prime-factorize n, pair equal prime factors and reconstruct n=k²m.",
+        "registered_expected": 5,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "extract_square_without_root",
+              "passed": true,
+              "computed_value": 25,
+              "display_value": 25
+            },
+            {
+              "choice_index": 0,
+              "tag": "swap_coefficient_and_radicand",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F01-Q05",
+        "kind": "radical_coefficient",
+        "passed": true,
+        "errors": [],
+        "value": 6,
+        "method": "Prime-factorize n, pair equal prime factors and reconstruct n=k²m.",
+        "registered_expected": 6,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 6,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "extract_square_without_root",
+              "passed": true,
+              "computed_value": 36,
+              "display_value": 36
+            },
+            {
+              "choice_index": 1,
+              "tag": "swap_coefficient_and_radicand",
+              "passed": true,
+              "computed_value": 7,
+              "display_value": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F02-Q01",
+        "kind": "quadratic_larger_root",
+        "passed": true,
+        "errors": [],
+        "value": 2,
+        "method": "Enumerate signed integer divisors, substitute each into the polynomial, select larger root.",
+        "registered_expected": 2,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 2,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "choose_smaller_root",
+              "passed": true,
+              "computed_value": -5,
+              "display_value": -5
+            },
+            {
+              "choice_index": 1,
+              "tag": "use_sum_as_root",
+              "passed": true,
+              "computed_value": -3,
+              "display_value": -3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F02-Q02",
+        "kind": "quadratic_larger_root",
+        "passed": true,
+        "errors": [],
+        "value": 7,
+        "method": "Enumerate signed integer divisors, substitute each into the polynomial, select larger root.",
+        "registered_expected": 7,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 7,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "choose_smaller_root",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            },
+            {
+              "choice_index": 0,
+              "tag": "use_sum_as_root",
+              "passed": true,
+              "computed_value": 10,
+              "display_value": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F02-Q03",
+        "kind": "quadratic_larger_root",
+        "passed": true,
+        "errors": [],
+        "value": -1,
+        "method": "Enumerate signed integer divisors, substitute each into the polynomial, select larger root.",
+        "registered_expected": -1,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -1,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "choose_smaller_root",
+              "passed": true,
+              "computed_value": -8,
+              "display_value": -8
+            },
+            {
+              "choice_index": 2,
+              "tag": "use_sum_as_root",
+              "passed": true,
+              "computed_value": -9,
+              "display_value": -9
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F02-Q04",
+        "kind": "quadratic_larger_root",
+        "passed": true,
+        "errors": [],
+        "value": 9,
+        "method": "Enumerate signed integer divisors, substitute each into the polynomial, select larger root.",
+        "registered_expected": 9,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 9,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "choose_smaller_root",
+              "passed": true,
+              "computed_value": 4,
+              "display_value": 4
+            },
+            {
+              "choice_index": 0,
+              "tag": "use_sum_as_root",
+              "passed": true,
+              "computed_value": 13,
+              "display_value": 13
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F02-Q05",
+        "kind": "quadratic_larger_root",
+        "passed": true,
+        "errors": [],
+        "value": 6,
+        "method": "Enumerate signed integer divisors, substitute each into the polynomial, select larger root.",
+        "registered_expected": 6,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 6,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "choose_smaller_root",
+              "passed": true,
+              "computed_value": -4,
+              "display_value": -4
+            },
+            {
+              "choice_index": 1,
+              "tag": "use_sum_as_root",
+              "passed": true,
+              "computed_value": 2,
+              "display_value": 2
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F03-Q01",
+        "kind": "quadratic_average_rate",
+        "passed": true,
+        "errors": [],
+        "value": 10,
+        "method": "Calculate two endpoint heights and fit their secant line by row reduction.",
+        "registered_expected": 10,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 10,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_a_times_delta_x",
+              "passed": true,
+              "computed_value": 6,
+              "display_value": 6
+            },
+            {
+              "choice_index": 2,
+              "tag": "omit_dividing_delta_x",
+              "passed": true,
+              "computed_value": 30,
+              "display_value": 30
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F03-Q02",
+        "kind": "quadratic_average_rate",
+        "passed": true,
+        "errors": [],
+        "value": -15,
+        "method": "Calculate two endpoint heights and fit their secant line by row reduction.",
+        "registered_expected": -15,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -15,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "use_a_times_delta_x",
+              "passed": true,
+              "computed_value": 9,
+              "display_value": 9
+            },
+            {
+              "choice_index": 2,
+              "tag": "omit_dividing_delta_x",
+              "passed": true,
+              "computed_value": -45,
+              "display_value": -45
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F03-Q03",
+        "kind": "quadratic_average_rate",
+        "passed": true,
+        "errors": [],
+        "value": 3,
+        "method": "Calculate two endpoint heights and fit their secant line by row reduction.",
+        "registered_expected": 3,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 3,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "use_a_times_delta_x",
+              "passed": true,
+              "computed_value": 7,
+              "display_value": 7
+            },
+            {
+              "choice_index": 0,
+              "tag": "omit_dividing_delta_x",
+              "passed": true,
+              "computed_value": 21,
+              "display_value": 21
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F03-Q04",
+        "kind": "quadratic_average_rate",
+        "passed": true,
+        "errors": [],
+        "value": -12,
+        "method": "Calculate two endpoint heights and fit their secant line by row reduction.",
+        "registered_expected": -12,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -12,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "use_a_times_delta_x",
+              "passed": true,
+              "computed_value": -8,
+              "display_value": -8
+            },
+            {
+              "choice_index": 0,
+              "tag": "omit_dividing_delta_x",
+              "passed": true,
+              "computed_value": -48,
+              "display_value": -48
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F03-Q05",
+        "kind": "quadratic_average_rate",
+        "passed": true,
+        "errors": [],
+        "value": -4,
+        "method": "Calculate two endpoint heights and fit their secant line by row reduction.",
+        "registered_expected": -4,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": -4,
+          "expected_unit": ""
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "use_a_times_delta_x",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            },
+            {
+              "choice_index": 2,
+              "tag": "omit_dividing_delta_x",
+              "passed": true,
+              "computed_value": -20,
+              "display_value": -20
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q01",
+        "kind": "pythagorean_leg_square",
+        "passed": true,
+        "errors": [],
+        "value": 144,
+        "method": "Use factored difference of squares (c−a)(c+a), independently of author square subtraction.",
+        "registered_expected": 144,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 144,
+          "expected_unit": "cm2"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_squared_lengths_for_leg",
+              "passed": true,
+              "computed_value": 194,
+              "display_value": 194
+            },
+            {
+              "choice_index": 1,
+              "tag": "square_difference_of_lengths",
+              "passed": true,
+              "computed_value": 64,
+              "display_value": 64
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q02",
+        "kind": "pythagorean_leg_square",
+        "passed": true,
+        "errors": [],
+        "value": 225,
+        "method": "Use factored difference of squares (c−a)(c+a), independently of author square subtraction.",
+        "registered_expected": 225,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 225,
+          "expected_unit": "cm2"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "add_squared_lengths_for_leg",
+              "passed": true,
+              "computed_value": 353,
+              "display_value": 353
+            },
+            {
+              "choice_index": 0,
+              "tag": "square_difference_of_lengths",
+              "passed": true,
+              "computed_value": 81,
+              "display_value": 81
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q03",
+        "kind": "pythagorean_leg_square",
+        "passed": true,
+        "errors": [],
+        "value": 576,
+        "method": "Use factored difference of squares (c−a)(c+a), independently of author square subtraction.",
+        "registered_expected": 576,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 576,
+          "expected_unit": "cm2"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_squared_lengths_for_leg",
+              "passed": true,
+              "computed_value": 674,
+              "display_value": 674
+            },
+            {
+              "choice_index": 0,
+              "tag": "square_difference_of_lengths",
+              "passed": true,
+              "computed_value": 324,
+              "display_value": 324
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q04",
+        "kind": "pythagorean_leg_square",
+        "passed": true,
+        "errors": [],
+        "value": 441,
+        "method": "Use factored difference of squares (c−a)(c+a), independently of author square subtraction.",
+        "registered_expected": 441,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 441,
+          "expected_unit": "cm2"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "add_squared_lengths_for_leg",
+              "passed": true,
+              "computed_value": 1241,
+              "display_value": 1241
+            },
+            {
+              "choice_index": 1,
+              "tag": "square_difference_of_lengths",
+              "passed": true,
+              "computed_value": 81,
+              "display_value": 81
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q05",
+        "kind": "pythagorean_leg_square",
+        "passed": true,
+        "errors": [],
+        "value": 1225,
+        "method": "Use factored difference of squares (c−a)(c+a), independently of author square subtraction.",
+        "registered_expected": 1225,
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 1225,
+          "expected_unit": "cm2"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "add_squared_lengths_for_leg",
+              "passed": true,
+              "computed_value": 1513,
+              "display_value": 1513
+            },
+            {
+              "choice_index": 0,
+              "tag": "square_difference_of_lengths",
+              "passed": true,
+              "computed_value": 625,
+              "display_value": 625
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F01-Q01",
+        "kind": "sci_density",
+        "passed": true,
+        "errors": [],
+        "value": 2,
+        "method": "Solve density × volume = total mass with exact row elimination.",
+        "registered_expected": "2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 2,
+          "expected_unit": "g/cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "final_reading_as_volume",
+              "passed": true,
+              "computed_value": "6/5",
+              "display_value": "6/5"
+            },
+            {
+              "choice_index": 0,
+              "tag": "initial_reading_as_volume",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F01-Q02",
+        "kind": "sci_density",
+        "passed": true,
+        "errors": [],
+        "value": 4,
+        "method": "Solve density × volume = total mass with exact row elimination.",
+        "registered_expected": "4",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 4,
+          "expected_unit": "g/cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "final_reading_as_volume",
+              "passed": true,
+              "computed_value": "3/2",
+              "display_value": "3/2"
+            },
+            {
+              "choice_index": 0,
+              "tag": "initial_reading_as_volume",
+              "passed": true,
+              "computed_value": "12/5",
+              "display_value": "12/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F01-Q03",
+        "kind": "sci_density",
+        "passed": true,
+        "errors": [],
+        "value": "3/2",
+        "method": "Solve density × volume = total mass with exact row elimination.",
+        "registered_expected": "1.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "3/2",
+          "expected_unit": "g/cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "final_reading_as_volume",
+              "passed": true,
+              "computed_value": "9/10",
+              "display_value": "9/10"
+            },
+            {
+              "choice_index": 1,
+              "tag": "initial_reading_as_volume",
+              "passed": true,
+              "computed_value": "9/4",
+              "display_value": "9/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F01-Q04",
+        "kind": "sci_density",
+        "passed": true,
+        "errors": [],
+        "value": "9/2",
+        "method": "Solve density × volume = total mass with exact row elimination.",
+        "registered_expected": "4.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "9/2",
+          "expected_unit": "g/cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "final_reading_as_volume",
+              "passed": true,
+              "computed_value": "3/2",
+              "display_value": "3/2"
+            },
+            {
+              "choice_index": 1,
+              "tag": "initial_reading_as_volume",
+              "passed": true,
+              "computed_value": "9/4",
+              "display_value": "9/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F01-Q05",
+        "kind": "sci_density",
+        "passed": true,
+        "errors": [],
+        "value": "5/2",
+        "method": "Solve density × volume = total mass with exact row elimination.",
+        "registered_expected": "2.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "5/2",
+          "expected_unit": "g/cm3"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "final_reading_as_volume",
+              "passed": true,
+              "computed_value": "3/2",
+              "display_value": "3/2"
+            },
+            {
+              "choice_index": 2,
+              "tag": "initial_reading_as_volume",
+              "passed": true,
+              "computed_value": "15/4",
+              "display_value": "15/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q01",
+        "kind": "sci_mass_percent",
+        "passed": true,
+        "errors": [],
+        "value": 20,
+        "method": "Solve a 100 g-equivalent mixture balance including both solvent and solute.",
+        "registered_expected": "20",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 20,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "solvent_denominator",
+              "passed": true,
+              "computed_value": 25,
+              "display_value": 25
+            },
+            {
+              "choice_index": 0,
+              "tag": "solvent_fraction",
+              "passed": true,
+              "computed_value": 80,
+              "display_value": 80
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q02",
+        "kind": "sci_mass_percent",
+        "passed": true,
+        "errors": [],
+        "value": 36,
+        "method": "Solve a 100 g-equivalent mixture balance including both solvent and solute.",
+        "registered_expected": "36",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 36,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "solvent_denominator",
+              "passed": true,
+              "computed_value": "225/4",
+              "display_value": "225/4"
+            },
+            {
+              "choice_index": 0,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "9/25",
+              "display_value": "9/25"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q03",
+        "kind": "sci_mass_percent",
+        "passed": true,
+        "errors": [],
+        "value": "75/2",
+        "method": "Solve a 100 g-equivalent mixture balance including both solvent and solute.",
+        "registered_expected": "37.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "75/2",
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "solvent_denominator",
+              "passed": true,
+              "computed_value": 60,
+              "display_value": 60
+            },
+            {
+              "choice_index": 2,
+              "tag": "solvent_fraction",
+              "passed": true,
+              "computed_value": "125/2",
+              "display_value": "125/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q04",
+        "kind": "sci_mass_percent",
+        "passed": true,
+        "errors": [],
+        "value": 60,
+        "method": "Solve a 100 g-equivalent mixture balance including both solvent and solute.",
+        "registered_expected": "60",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 60,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "solvent_denominator",
+              "passed": true,
+              "computed_value": 150,
+              "display_value": 150
+            },
+            {
+              "choice_index": 0,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "3/5",
+              "display_value": "3/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q05",
+        "kind": "sci_mass_percent",
+        "passed": true,
+        "errors": [],
+        "value": 60,
+        "method": "Solve a 100 g-equivalent mixture balance including both solvent and solute.",
+        "registered_expected": "60",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 60,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "solvent_denominator",
+              "passed": true,
+              "computed_value": 150,
+              "display_value": 150
+            },
+            {
+              "choice_index": 0,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "3/5",
+              "display_value": "3/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q01",
+        "kind": "sci_recrystallization",
+        "passed": true,
+        "errors": [],
+        "value": 75,
+        "method": "Independently scale hot/cool dissolved masses to fixed water mass and subtract balances.",
+        "registered_expected": "75",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 75,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "water_scale_omitted",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            },
+            {
+              "choice_index": 0,
+              "tag": "dissolved_remainder_as_crystals",
+              "passed": true,
+              "computed_value": 45,
+              "display_value": 45
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q02",
+        "kind": "sci_recrystallization",
+        "passed": true,
+        "errors": [],
+        "value": 20,
+        "method": "Independently scale hot/cool dissolved masses to fixed water mass and subtract balances.",
+        "registered_expected": "20",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 20,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "water_scale_omitted",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            },
+            {
+              "choice_index": 2,
+              "tag": "dissolved_remainder_as_crystals",
+              "passed": true,
+              "computed_value": 8,
+              "display_value": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q03",
+        "kind": "sci_recrystallization",
+        "passed": true,
+        "errors": [],
+        "value": 100,
+        "method": "Independently scale hot/cool dissolved masses to fixed water mass and subtract balances.",
+        "registered_expected": "100",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 100,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "water_scale_omitted",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            },
+            {
+              "choice_index": 0,
+              "tag": "dissolved_remainder_as_crystals",
+              "passed": true,
+              "computed_value": 80,
+              "display_value": 80
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q04",
+        "kind": "sci_recrystallization",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Independently scale hot/cool dissolved masses to fixed water mass and subtract balances.",
+        "registered_expected": "5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "water_scale_omitted",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            },
+            {
+              "choice_index": 0,
+              "tag": "dissolved_remainder_as_crystals",
+              "passed": true,
+              "computed_value": 10,
+              "display_value": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q05",
+        "kind": "sci_recrystallization",
+        "passed": true,
+        "errors": [],
+        "value": 30,
+        "method": "Independently scale hot/cool dissolved masses to fixed water mass and subtract balances.",
+        "registered_expected": "30",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 30,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "water_scale_omitted",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            },
+            {
+              "choice_index": 1,
+              "tag": "dissolved_remainder_as_crystals",
+              "passed": true,
+              "computed_value": 15,
+              "display_value": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q01",
+        "kind": "sci_spring_extension",
+        "passed": true,
+        "errors": [],
+        "value": 4,
+        "method": "Infer force per extension, then solve target force = stiffness × target extension.",
+        "registered_expected": "4",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 4,
+          "expected_unit": "cm"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "total_length_as_extension",
+              "passed": true,
+              "computed_value": 14,
+              "display_value": 14
+            },
+            {
+              "choice_index": 1,
+              "tag": "inverse_proportion",
+              "passed": true,
+              "computed_value": 1,
+              "display_value": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q02",
+        "kind": "sci_spring_extension",
+        "passed": true,
+        "errors": [],
+        "value": "15/2",
+        "method": "Infer force per extension, then solve target force = stiffness × target extension.",
+        "registered_expected": "7.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "15/2",
+          "expected_unit": "cm"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "total_length_as_extension",
+              "passed": true,
+              "computed_value": "31/2",
+              "display_value": "31/2"
+            },
+            {
+              "choice_index": 1,
+              "tag": "inverse_proportion",
+              "passed": true,
+              "computed_value": "6/5",
+              "display_value": "6/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q03",
+        "kind": "sci_spring_extension",
+        "passed": true,
+        "errors": [],
+        "value": "3/4",
+        "method": "Infer force per extension, then solve target force = stiffness × target extension.",
+        "registered_expected": "0.75",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "3/4",
+          "expected_unit": "cm"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "total_length_as_extension",
+              "passed": true,
+              "computed_value": "51/4",
+              "display_value": "51/4"
+            },
+            {
+              "choice_index": 0,
+              "tag": "inverse_proportion",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q04",
+        "kind": "sci_spring_extension",
+        "passed": true,
+        "errors": [],
+        "value": "25/2",
+        "method": "Infer force per extension, then solve target force = stiffness × target extension.",
+        "registered_expected": "12.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "25/2",
+          "expected_unit": "cm"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "total_length_as_extension",
+              "passed": true,
+              "computed_value": "37/2",
+              "display_value": "37/2"
+            },
+            {
+              "choice_index": 1,
+              "tag": "inverse_proportion",
+              "passed": true,
+              "computed_value": "1/2",
+              "display_value": "1/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q05",
+        "kind": "sci_spring_extension",
+        "passed": true,
+        "errors": [],
+        "value": 2,
+        "method": "Infer force per extension, then solve target force = stiffness × target extension.",
+        "registered_expected": "2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 2,
+          "expected_unit": "cm"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "total_length_as_extension",
+              "passed": true,
+              "computed_value": 17,
+              "display_value": 17
+            },
+            {
+              "choice_index": 0,
+              "tag": "inverse_proportion",
+              "passed": true,
+              "computed_value": 8,
+              "display_value": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F01-Q01",
+        "kind": "sci_ohm_current",
+        "passed": true,
+        "errors": [],
+        "value": "1/2",
+        "method": "Solve the circuit constraint R × I = V with Fraction elimination.",
+        "registered_expected": "0.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "1/2",
+          "expected_unit": "A"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "ohm_multiply",
+              "passed": true,
+              "computed_value": 72,
+              "display_value": 72
+            },
+            {
+              "choice_index": 1,
+              "tag": "ohm_inverted",
+              "passed": true,
+              "computed_value": 2,
+              "display_value": 2
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F01-Q02",
+        "kind": "sci_ohm_current",
+        "passed": true,
+        "errors": [],
+        "value": "2/5",
+        "method": "Solve the circuit constraint R × I = V with Fraction elimination.",
+        "registered_expected": "0.4",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "2/5",
+          "expected_unit": "A"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "ohm_multiply",
+              "passed": true,
+              "computed_value": 40,
+              "display_value": 40
+            },
+            {
+              "choice_index": 0,
+              "tag": "ohm_inverted",
+              "passed": true,
+              "computed_value": "5/2",
+              "display_value": "5/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F01-Q03",
+        "kind": "sci_ohm_current",
+        "passed": true,
+        "errors": [],
+        "value": "4/5",
+        "method": "Solve the circuit constraint R × I = V with Fraction elimination.",
+        "registered_expected": "0.8",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "4/5",
+          "expected_unit": "A"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "ohm_multiply",
+              "passed": true,
+              "computed_value": 180,
+              "display_value": 180
+            },
+            {
+              "choice_index": 1,
+              "tag": "ohm_inverted",
+              "passed": true,
+              "computed_value": "5/4",
+              "display_value": "5/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F01-Q04",
+        "kind": "sci_ohm_current",
+        "passed": true,
+        "errors": [],
+        "value": "5/4",
+        "method": "Solve the circuit constraint R × I = V with Fraction elimination.",
+        "registered_expected": "1.25",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "5/4",
+          "expected_unit": "A"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "ohm_multiply",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            },
+            {
+              "choice_index": 0,
+              "tag": "ohm_inverted",
+              "passed": true,
+              "computed_value": "4/5",
+              "display_value": "4/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F01-Q05",
+        "kind": "sci_ohm_current",
+        "passed": true,
+        "errors": [],
+        "value": "5/2",
+        "method": "Solve the circuit constraint R × I = V with Fraction elimination.",
+        "registered_expected": "2.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "5/2",
+          "expected_unit": "A"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "ohm_multiply",
+              "passed": true,
+              "computed_value": 40,
+              "display_value": 40
+            },
+            {
+              "choice_index": 1,
+              "tag": "ohm_inverted",
+              "passed": true,
+              "computed_value": "2/5",
+              "display_value": "2/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F02-Q01",
+        "kind": "sci_electric_energy",
+        "passed": true,
+        "errors": [],
+        "value": 60,
+        "method": "Find transferred charge I×t, then use energy per unit charge V.",
+        "registered_expected": "60",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 60,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "current_factor_omitted",
+              "passed": true,
+              "computed_value": 120,
+              "display_value": 120
+            },
+            {
+              "choice_index": 0,
+              "tag": "power_as_energy",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F02-Q02",
+        "kind": "sci_electric_energy",
+        "passed": true,
+        "errors": [],
+        "value": 480,
+        "method": "Find transferred charge I×t, then use energy per unit charge V.",
+        "registered_expected": "480",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 480,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "current_factor_omitted",
+              "passed": true,
+              "computed_value": 240,
+              "display_value": 240
+            },
+            {
+              "choice_index": 1,
+              "tag": "power_as_energy",
+              "passed": true,
+              "computed_value": 12,
+              "display_value": 12
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F02-Q03",
+        "kind": "sci_electric_energy",
+        "passed": true,
+        "errors": [],
+        "value": 120,
+        "method": "Find transferred charge I×t, then use energy per unit charge V.",
+        "registered_expected": "120",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 120,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "current_factor_omitted",
+              "passed": true,
+              "computed_value": 300,
+              "display_value": 300
+            },
+            {
+              "choice_index": 2,
+              "tag": "power_as_energy",
+              "passed": true,
+              "computed_value": "12/5",
+              "display_value": "12/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F02-Q04",
+        "kind": "sci_electric_energy",
+        "passed": true,
+        "errors": [],
+        "value": 900,
+        "method": "Find transferred charge I×t, then use energy per unit charge V.",
+        "registered_expected": "900",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 900,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "current_factor_omitted",
+              "passed": true,
+              "computed_value": 600,
+              "display_value": 600
+            },
+            {
+              "choice_index": 1,
+              "tag": "power_as_energy",
+              "passed": true,
+              "computed_value": 15,
+              "display_value": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F02-Q05",
+        "kind": "sci_electric_energy",
+        "passed": true,
+        "errors": [],
+        "value": 288,
+        "method": "Find transferred charge I×t, then use energy per unit charge V.",
+        "registered_expected": "288",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 288,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "current_factor_omitted",
+              "passed": true,
+              "computed_value": 360,
+              "display_value": 360
+            },
+            {
+              "choice_index": 2,
+              "tag": "power_as_energy",
+              "passed": true,
+              "computed_value": "48/5",
+              "display_value": "48/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F03-Q01",
+        "kind": "sci_reaction_product",
+        "passed": true,
+        "errors": [],
+        "value": "5/2",
+        "method": "Find oxygen mass by ratio balance, then conserve metal-plus-oxygen mass.",
+        "registered_expected": "2.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "5/2",
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "oxygen_only",
+              "passed": true,
+              "computed_value": "1/2",
+              "display_value": "1/2"
+            },
+            {
+              "choice_index": 0,
+              "tag": "ratio_reversed_total",
+              "passed": true,
+              "computed_value": 10,
+              "display_value": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F03-Q02",
+        "kind": "sci_reaction_product",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Find oxygen mass by ratio balance, then conserve metal-plus-oxygen mass.",
+        "registered_expected": "5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "oxygen_only",
+              "passed": true,
+              "computed_value": 1,
+              "display_value": 1
+            },
+            {
+              "choice_index": 0,
+              "tag": "oxygen_subtracted",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F03-Q03",
+        "kind": "sci_reaction_product",
+        "passed": true,
+        "errors": [],
+        "value": "15/2",
+        "method": "Find oxygen mass by ratio balance, then conserve metal-plus-oxygen mass.",
+        "registered_expected": "7.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "15/2",
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "oxygen_only",
+              "passed": true,
+              "computed_value": "3/2",
+              "display_value": "3/2"
+            },
+            {
+              "choice_index": 2,
+              "tag": "ratio_reversed_total",
+              "passed": true,
+              "computed_value": 30,
+              "display_value": 30
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F03-Q04",
+        "kind": "sci_reaction_product",
+        "passed": true,
+        "errors": [],
+        "value": 10,
+        "method": "Find oxygen mass by ratio balance, then conserve metal-plus-oxygen mass.",
+        "registered_expected": "10",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 10,
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "oxygen_only",
+              "passed": true,
+              "computed_value": 2,
+              "display_value": 2
+            },
+            {
+              "choice_index": 1,
+              "tag": "oxygen_subtracted",
+              "passed": true,
+              "computed_value": 6,
+              "display_value": 6
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F03-Q05",
+        "kind": "sci_reaction_product",
+        "passed": true,
+        "errors": [],
+        "value": "25/2",
+        "method": "Find oxygen mass by ratio balance, then conserve metal-plus-oxygen mass.",
+        "registered_expected": "12.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "25/2",
+          "expected_unit": "g"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "oxygen_only",
+              "passed": true,
+              "computed_value": "5/2",
+              "display_value": "5/2"
+            },
+            {
+              "choice_index": 0,
+              "tag": "ratio_reversed_total",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F04-Q01",
+        "kind": "sci_relative_humidity",
+        "passed": true,
+        "errors": [],
+        "value": 60,
+        "method": "Calculate the unsaturated percentage and subtract it from 100 percent.",
+        "registered_expected": "60",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 60,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "vapor_deficit_as_humidity",
+              "passed": true,
+              "computed_value": 40,
+              "display_value": 40
+            },
+            {
+              "choice_index": 1,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "3/5",
+              "display_value": "3/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F04-Q02",
+        "kind": "sci_relative_humidity",
+        "passed": true,
+        "errors": [],
+        "value": 40,
+        "method": "Calculate the unsaturated percentage and subtract it from 100 percent.",
+        "registered_expected": "40",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 40,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "vapor_deficit_as_humidity",
+              "passed": true,
+              "computed_value": 60,
+              "display_value": 60
+            },
+            {
+              "choice_index": 1,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "2/5",
+              "display_value": "2/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F04-Q03",
+        "kind": "sci_relative_humidity",
+        "passed": true,
+        "errors": [],
+        "value": 75,
+        "method": "Calculate the unsaturated percentage and subtract it from 100 percent.",
+        "registered_expected": "75",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 75,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "vapor_deficit_as_humidity",
+              "passed": true,
+              "computed_value": 25,
+              "display_value": 25
+            },
+            {
+              "choice_index": 1,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "3/4",
+              "display_value": "3/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F04-Q04",
+        "kind": "sci_relative_humidity",
+        "passed": true,
+        "errors": [],
+        "value": 25,
+        "method": "Calculate the unsaturated percentage and subtract it from 100 percent.",
+        "registered_expected": "25",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 25,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "vapor_deficit_as_humidity",
+              "passed": true,
+              "computed_value": 75,
+              "display_value": 75
+            },
+            {
+              "choice_index": 0,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "1/4",
+              "display_value": "1/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G2-F04-Q05",
+        "kind": "sci_relative_humidity",
+        "passed": true,
+        "errors": [],
+        "value": 80,
+        "method": "Calculate the unsaturated percentage and subtract it from 100 percent.",
+        "registered_expected": "80",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 80,
+          "expected_unit": "%"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "vapor_deficit_as_humidity",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            },
+            {
+              "choice_index": 2,
+              "tag": "percent_factor_omitted",
+              "passed": true,
+              "computed_value": "4/5",
+              "display_value": "4/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q01",
+        "kind": "sci_two_interval_speed",
+        "passed": true,
+        "errors": [],
+        "value": "13/4",
+        "method": "Solve v × total elapsed time = total travelled distance.",
+        "registered_expected": "3.25",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "13/4",
+          "expected_unit": "m/s"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "unweighted_mean_of_speeds",
+              "passed": true,
+              "computed_value": "7/2",
+              "display_value": "7/2"
+            },
+            {
+              "choice_index": 1,
+              "tag": "second_interval_time_omitted",
+              "passed": true,
+              "computed_value": 13,
+              "display_value": 13
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q02",
+        "kind": "sci_two_interval_speed",
+        "passed": true,
+        "errors": [],
+        "value": "18/5",
+        "method": "Solve v × total elapsed time = total travelled distance.",
+        "registered_expected": "3.6",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "18/5",
+          "expected_unit": "m/s"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "unweighted_mean_of_speeds",
+              "passed": true,
+              "computed_value": 4,
+              "display_value": 4
+            },
+            {
+              "choice_index": 1,
+              "tag": "second_interval_time_omitted",
+              "passed": true,
+              "computed_value": 12,
+              "display_value": 12
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q03",
+        "kind": "sci_two_interval_speed",
+        "passed": true,
+        "errors": [],
+        "value": 6,
+        "method": "Solve v × total elapsed time = total travelled distance.",
+        "registered_expected": "6",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 6,
+          "expected_unit": "m/s"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "unweighted_mean_of_speeds",
+              "passed": true,
+              "computed_value": "11/2",
+              "display_value": "11/2"
+            },
+            {
+              "choice_index": 1,
+              "tag": "second_interval_time_omitted",
+              "passed": true,
+              "computed_value": 10,
+              "display_value": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q04",
+        "kind": "sci_two_interval_speed",
+        "passed": true,
+        "errors": [],
+        "value": "17/4",
+        "method": "Solve v × total elapsed time = total travelled distance.",
+        "registered_expected": "4.25",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "17/4",
+          "expected_unit": "m/s"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "unweighted_mean_of_speeds",
+              "passed": true,
+              "computed_value": "9/2",
+              "display_value": "9/2"
+            },
+            {
+              "choice_index": 2,
+              "tag": "second_interval_time_omitted",
+              "passed": true,
+              "computed_value": 17,
+              "display_value": 17
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q05",
+        "kind": "sci_two_interval_speed",
+        "passed": true,
+        "errors": [],
+        "value": "21/5",
+        "method": "Solve v × total elapsed time = total travelled distance.",
+        "registered_expected": "4.2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "21/5",
+          "expected_unit": "m/s"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "unweighted_mean_of_speeds",
+              "passed": true,
+              "computed_value": 3,
+              "display_value": 3
+            },
+            {
+              "choice_index": 0,
+              "tag": "second_interval_time_omitted",
+              "passed": true,
+              "computed_value": "21/4",
+              "display_value": "21/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F02-Q01",
+        "kind": "sci_work_power",
+        "passed": true,
+        "errors": [],
+        "value": 5,
+        "method": "Calculate displacement per second, then power = force × that speed.",
+        "registered_expected": "5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 5,
+          "expected_unit": "W"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "work_as_power",
+              "passed": true,
+              "computed_value": 40,
+              "display_value": 40
+            },
+            {
+              "choice_index": 1,
+              "tag": "speed_inverted",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F02-Q02",
+        "kind": "sci_work_power",
+        "passed": true,
+        "errors": [],
+        "value": 30,
+        "method": "Calculate displacement per second, then power = force × that speed.",
+        "registered_expected": "30",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 30,
+          "expected_unit": "W"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "work_as_power",
+              "passed": true,
+              "computed_value": 120,
+              "display_value": 120
+            },
+            {
+              "choice_index": 0,
+              "tag": "speed_inverted",
+              "passed": true,
+              "computed_value": "24/5",
+              "display_value": "24/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F02-Q03",
+        "kind": "sci_work_power",
+        "passed": true,
+        "errors": [],
+        "value": 30,
+        "method": "Calculate displacement per second, then power = force × that speed.",
+        "registered_expected": "30",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 30,
+          "expected_unit": "W"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "work_as_power",
+              "passed": true,
+              "computed_value": 90,
+              "display_value": 90
+            },
+            {
+              "choice_index": 2,
+              "tag": "speed_inverted",
+              "passed": true,
+              "computed_value": "15/2",
+              "display_value": "15/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F02-Q04",
+        "kind": "sci_work_power",
+        "passed": true,
+        "errors": [],
+        "value": 4,
+        "method": "Calculate displacement per second, then power = force × that speed.",
+        "registered_expected": "4",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 4,
+          "expected_unit": "W"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "work_as_power",
+              "passed": true,
+              "computed_value": 24,
+              "display_value": 24
+            },
+            {
+              "choice_index": 1,
+              "tag": "speed_inverted",
+              "passed": true,
+              "computed_value": 16,
+              "display_value": 16
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F02-Q05",
+        "kind": "sci_work_power",
+        "passed": true,
+        "errors": [],
+        "value": "48/5",
+        "method": "Calculate displacement per second, then power = force × that speed.",
+        "registered_expected": "9.6",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "48/5",
+          "expected_unit": "W"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "work_as_power",
+              "passed": true,
+              "computed_value": 48,
+              "display_value": 48
+            },
+            {
+              "choice_index": 0,
+              "tag": "speed_inverted",
+              "passed": true,
+              "computed_value": "15/4",
+              "display_value": "15/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F03-Q01",
+        "kind": "sci_potential_to_kinetic",
+        "passed": true,
+        "errors": [],
+        "value": 25,
+        "method": "Compute gravitational force from mass and field strength, then gravitational work over the descent.",
+        "registered_expected": "25",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 25,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "mass_as_weight",
+              "passed": true,
+              "computed_value": "5/2",
+              "display_value": "5/2"
+            },
+            {
+              "choice_index": 1,
+              "tag": "height_divisor",
+              "passed": true,
+              "computed_value": 16,
+              "display_value": 16
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F03-Q02",
+        "kind": "sci_potential_to_kinetic",
+        "passed": true,
+        "errors": [],
+        "value": "15/2",
+        "method": "Compute gravitational force from mass and field strength, then gravitational work over the descent.",
+        "registered_expected": "7.5",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "15/2",
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "mass_as_weight",
+              "passed": true,
+              "computed_value": "3/4",
+              "display_value": "3/4"
+            },
+            {
+              "choice_index": 1,
+              "tag": "height_divisor",
+              "passed": true,
+              "computed_value": 30,
+              "display_value": 30
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F03-Q03",
+        "kind": "sci_potential_to_kinetic",
+        "passed": true,
+        "errors": [],
+        "value": 10,
+        "method": "Compute gravitational force from mass and field strength, then gravitational work over the descent.",
+        "registered_expected": "10",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 10,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "mass_as_weight",
+              "passed": true,
+              "computed_value": 1,
+              "display_value": 1
+            },
+            {
+              "choice_index": 0,
+              "tag": "height_divisor",
+              "passed": true,
+              "computed_value": "8/5",
+              "display_value": "8/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F03-Q04",
+        "kind": "sci_potential_to_kinetic",
+        "passed": true,
+        "errors": [],
+        "value": "16/5",
+        "method": "Compute gravitational force from mass and field strength, then gravitational work over the descent.",
+        "registered_expected": "3.2",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": "16/5",
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "mass_as_weight",
+              "passed": true,
+              "computed_value": "8/25",
+              "display_value": "8/25"
+            },
+            {
+              "choice_index": 2,
+              "tag": "height_divisor",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F03-Q05",
+        "kind": "sci_potential_to_kinetic",
+        "passed": true,
+        "errors": [],
+        "value": 48,
+        "method": "Compute gravitational force from mass and field strength, then gravitational work over the descent.",
+        "registered_expected": "48",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 48,
+          "expected_unit": "J"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "mass_as_weight",
+              "passed": true,
+              "computed_value": "24/5",
+              "display_value": "24/5"
+            },
+            {
+              "choice_index": 1,
+              "tag": "height_divisor",
+              "passed": true,
+              "computed_value": "75/4",
+              "display_value": "75/4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F04-Q01",
+        "kind": "sci_neutralization_volume",
+        "passed": true,
+        "errors": [],
+        "value": 30,
+        "method": "Assign common neutralizing amount to reference samples, balance amount for the new acid volume.",
+        "registered_expected": "30",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 30,
+          "expected_unit": "mL"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "reference_volume_unchanged",
+              "passed": true,
+              "computed_value": 12,
+              "display_value": 12
+            },
+            {
+              "choice_index": 1,
+              "tag": "inverse_volume_proportion",
+              "passed": true,
+              "computed_value": "24/5",
+              "display_value": "24/5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F04-Q02",
+        "kind": "sci_neutralization_volume",
+        "passed": true,
+        "errors": [],
+        "value": 6,
+        "method": "Assign common neutralizing amount to reference samples, balance amount for the new acid volume.",
+        "registered_expected": "6",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 6,
+          "expected_unit": "mL"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 0,
+              "tag": "reference_volume_unchanged",
+              "passed": true,
+              "computed_value": 15,
+              "display_value": 15
+            },
+            {
+              "choice_index": 2,
+              "tag": "inverse_volume_proportion",
+              "passed": true,
+              "computed_value": "75/2",
+              "display_value": "75/2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F04-Q03",
+        "kind": "sci_neutralization_volume",
+        "passed": true,
+        "errors": [],
+        "value": 36,
+        "method": "Assign common neutralizing amount to reference samples, balance amount for the new acid volume.",
+        "registered_expected": "36",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 36,
+          "expected_unit": "mL"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "reference_volume_unchanged",
+              "passed": true,
+              "computed_value": 18,
+              "display_value": 18
+            },
+            {
+              "choice_index": 1,
+              "tag": "inverse_volume_proportion",
+              "passed": true,
+              "computed_value": 9,
+              "display_value": 9
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F04-Q04",
+        "kind": "sci_neutralization_volume",
+        "passed": true,
+        "errors": [],
+        "value": 25,
+        "method": "Assign common neutralizing amount to reference samples, balance amount for the new acid volume.",
+        "registered_expected": "25",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 25,
+          "expected_unit": "mL"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 1,
+              "tag": "reference_volume_unchanged",
+              "passed": true,
+              "computed_value": 10,
+              "display_value": 10
+            },
+            {
+              "choice_index": 0,
+              "tag": "inverse_volume_proportion",
+              "passed": true,
+              "computed_value": 4,
+              "display_value": 4
+            }
+          ]
+        }
+      },
+      {
+        "id": "C1-SCI-G3-F04-Q05",
+        "kind": "sci_neutralization_volume",
+        "passed": true,
+        "errors": [],
+        "value": 8,
+        "method": "Assign common neutralizing amount to reference samples, balance amount for the new acid volume.",
+        "registered_expected": "8",
+        "display": {
+          "passed": true,
+          "errors": [],
+          "correct_display_value": 8,
+          "expected_unit": "mL"
+        },
+        "misconceptions": {
+          "implemented": true,
+          "checked": 2,
+          "errors": [],
+          "results": [
+            {
+              "choice_index": 2,
+              "tag": "reference_volume_unchanged",
+              "passed": true,
+              "computed_value": 20,
+              "display_value": 20
+            },
+            {
+              "choice_index": 1,
+              "tag": "inverse_volume_proportion",
+              "passed": true,
+              "computed_value": 50,
+              "display_value": 50
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "self_audit": {
+    "recorded": 300,
+    "incomplete_ids": [],
+    "hidden_answer_solved": 300,
+    "hidden_answer_mismatch_ids": [],
+    "hidden_answer_objections": [],
+    "counterexample_found_count": 50,
+    "counterexample_found_ids": [
+      "C1-JPN-G1-F01-Q05",
+      "C1-JPN-G1-F02-Q04",
+      "C1-JPN-G1-F03-Q02",
+      "C1-JPN-G2-F03-Q03",
+      "C1-JPN-G2-F04-Q05",
+      "C1-JPN-G3-F01-Q03",
+      "C1-JPN-G3-F03-Q05",
+      "C1-MAT-G1-F04-Q01",
+      "C1-MAT-G1-F04-Q02",
+      "C1-MAT-G1-F04-Q03",
+      "C1-MAT-G1-F04-Q04",
+      "C1-MAT-G1-F04-Q05",
+      "C1-MAT-G2-F04-Q03",
+      "C1-MAT-G2-F04-Q05",
+      "C1-MAT-G3-F02-Q01",
+      "C1-MAT-G3-F02-Q02",
+      "C1-MAT-G3-F02-Q03",
+      "C1-MAT-G3-F02-Q04",
+      "C1-MAT-G3-F02-Q05",
+      "C1-ENG-G2-F01-Q05",
+      "C1-ENG-G2-F03-Q02",
+      "C1-ENG-G2-F04-Q01",
+      "C1-ENG-G2-F04-Q02",
+      "C1-ENG-G3-F01-Q02",
+      "C1-ENG-G3-F02-Q04",
+      "C1-ENG-G3-F03-Q03",
+      "C1-SCI-G1-F02-Q01",
+      "C1-SCI-G1-F02-Q03",
+      "C1-SCI-G1-F03-Q01",
+      "C1-SCI-G1-F03-Q03",
+      "C1-SCI-G1-F03-Q04",
+      "C1-SCI-G1-F04-Q03",
+      "C1-SCI-G1-F04-Q05",
+      "C1-SCI-G3-F01-Q03",
+      "C1-SCI-G3-F01-Q05",
+      "C1-SCI-G3-F04-Q01",
+      "C1-SCI-G3-F04-Q02",
+      "C1-SCI-G3-F04-Q03",
+      "C1-SCI-G3-F04-Q04",
+      "C1-SCI-G3-F04-Q05",
+      "C1-SOC-G1-F04-Q04",
+      "C1-SOC-G2-F01-Q05",
+      "C1-SOC-G2-F02-Q01",
+      "C1-SOC-G2-F04-Q03",
+      "C1-SOC-G3-F03-Q01",
+      "C1-SOC-G3-F04-Q01",
+      "C1-SOC-G3-F04-Q02",
+      "C1-SOC-G3-F04-Q03",
+      "C1-SOC-G3-F04-Q04",
+      "C1-SOC-G3-F04-Q05"
+    ],
+    "fixed_count": 56,
+    "fixed_ids": [
+      "C1-JPN-G1-F01-Q04",
+      "C1-JPN-G1-F01-Q05",
+      "C1-JPN-G1-F02-Q04",
+      "C1-JPN-G1-F03-Q02",
+      "C1-JPN-G2-F03-Q01",
+      "C1-JPN-G2-F03-Q02",
+      "C1-JPN-G2-F03-Q03",
+      "C1-JPN-G2-F03-Q04",
+      "C1-JPN-G2-F04-Q05",
+      "C1-JPN-G3-F01-Q03",
+      "C1-JPN-G3-F03-Q01",
+      "C1-JPN-G3-F03-Q03",
+      "C1-JPN-G3-F03-Q05",
+      "C1-MAT-G1-F04-Q01",
+      "C1-MAT-G1-F04-Q02",
+      "C1-MAT-G1-F04-Q03",
+      "C1-MAT-G1-F04-Q04",
+      "C1-MAT-G1-F04-Q05",
+      "C1-MAT-G2-F04-Q03",
+      "C1-MAT-G2-F04-Q05",
+      "C1-MAT-G3-F02-Q01",
+      "C1-MAT-G3-F02-Q02",
+      "C1-MAT-G3-F02-Q03",
+      "C1-MAT-G3-F02-Q04",
+      "C1-MAT-G3-F02-Q05",
+      "C1-ENG-G2-F01-Q05",
+      "C1-ENG-G2-F03-Q02",
+      "C1-ENG-G2-F04-Q01",
+      "C1-ENG-G2-F04-Q02",
+      "C1-ENG-G3-F01-Q02",
+      "C1-ENG-G3-F02-Q04",
+      "C1-ENG-G3-F03-Q03",
+      "C1-SCI-G1-F02-Q01",
+      "C1-SCI-G1-F02-Q03",
+      "C1-SCI-G1-F03-Q01",
+      "C1-SCI-G1-F03-Q03",
+      "C1-SCI-G1-F03-Q04",
+      "C1-SCI-G1-F04-Q03",
+      "C1-SCI-G1-F04-Q05",
+      "C1-SCI-G3-F01-Q03",
+      "C1-SCI-G3-F01-Q05",
+      "C1-SCI-G3-F04-Q01",
+      "C1-SCI-G3-F04-Q02",
+      "C1-SCI-G3-F04-Q03",
+      "C1-SCI-G3-F04-Q04",
+      "C1-SCI-G3-F04-Q05",
+      "C1-SOC-G1-F04-Q04",
+      "C1-SOC-G2-F01-Q05",
+      "C1-SOC-G2-F02-Q01",
+      "C1-SOC-G2-F04-Q03",
+      "C1-SOC-G3-F03-Q01",
+      "C1-SOC-G3-F04-Q01",
+      "C1-SOC-G3-F04-Q02",
+      "C1-SOC-G3-F04-Q03",
+      "C1-SOC-G3-F04-Q04",
+      "C1-SOC-G3-F04-Q05"
+    ],
+    "remaining_concerns": [
+      {
+        "id": "C1-MAT-G1-F04-Q01",
+        "concerns": [
+          "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q02",
+        "concerns": [
+          "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q03",
+        "concerns": [
+          "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q04",
+        "concerns": [
+          "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G1-F04-Q05",
+        "concerns": [
+          "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q01",
+        "concerns": [
+          "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q02",
+        "concerns": [
+          "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q03",
+        "concerns": [
+          "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q04",
+        "concerns": [
+          "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F02-Q05",
+        "concerns": [
+          "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q01",
+        "concerns": [
+          "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q02",
+        "concerns": [
+          "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q03",
+        "concerns": [
+          "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q04",
+        "concerns": [
+          "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G2-F03-Q05",
+        "concerns": [
+          "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q01",
+        "concerns": [
+          "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q02",
+        "concerns": [
+          "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q03",
+        "concerns": [
+          "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q04",
+        "concerns": [
+          "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+        ]
+      },
+      {
+        "id": "C1-MAT-G3-F04-Q05",
+        "concerns": [
+          "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q01",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q03",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q04",
+        "concerns": [
+          "数値が100%を超える誤答のある項目では、定義を理解すると計算途中で消去できる。これは単位・意味による判断だが、選択肢全体の難度は独立監査で確認する。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F02-Q05",
+        "concerns": [
+          "数値が100%を超える誤答のある項目では、定義を理解すると計算途中で消去できる。これは単位・意味による判断だが、選択肢全体の難度は独立監査で確認する。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q01",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q03",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F03-Q04",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q03",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G1-F04-Q05",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q03",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SCI-G3-F01-Q05",
+        "concerns": [
+          "初稿のファミリーでは正答の数値の大小順位が5問とも固定だったため、推測の手掛かりとして修正した。これは問題単体の複数正解とは別の懸念。修正後の選択肢は大小順位が家族内で固定しない。"
+        ]
+      },
+      {
+        "id": "C1-SOC-G1-F03-Q05",
+        "concerns": [
+          "都市発展の資料批判は広い技能であり、古代史の用語定着とは別に評価する"
+        ]
+      }
+    ],
+    "classification": "ChatGPT producer self-check only; independent Claude audit = 0"
+  },
+  "sources": {
+    "references_by_state": {
+      "body_obtained": 661,
+      "answer_crosschecked": 40
+    },
+    "unique_urls_by_state": {
+      "body_obtained": [
+        "https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_saian_1_2502.pdf?20250130=",
+        "https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_saian_2_2502.pdf?20250130=",
+        "https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_saian_3_2502.pdf?20250130=",
+        "https://ten.tokyo-shoseki.co.jp/text/chu/shakai/rekishi/download/documents/R7shakai_rekishi_keikaku.pdf?20250130=",
+        "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK1.pdf",
+        "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK2.pdf",
+        "https://www.dainippon-tosho.co.jp/science/files/r7_science_HK3.pdf",
+        "https://www.dainippon-tosho.co.jp/science/files/r7_science_SK.pdf",
+        "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387018_002.pdf",
+        "https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf",
+        "https://www.mext.go.jp/content/20240919-mxt_kyoiku01-100002608.pdf",
+        "https://www.mext.go.jp/content/20260730-mxt_kyoiku01-100002608_05.pdf",
+        "https://www.mitsumura-tosho.co.jp/download_file/view/28dc859f-f9cf-4e41-8421-6e372f8be976/609",
+        "https://www.mitsumura-tosho.co.jp/download_file/view/5d59f752-0934-4c85-9de9-d987cc93bc86/609",
+        "https://www.mitsumura-tosho.co.jp/download_file/view/bfb73f32-ada5-413d-aa39-27d9ce0cf1b6/609",
+        "https://www.mof.go.jp/kids/2018/qanda/q11.html",
+        "https://www.nichibun-g.co.jp/textbooks/c-shakai/koumin/download/r7/r7_c-shakai_kou_nenkei3.pdf",
+        "https://www.teikokushoin.co.jp/files/product1/07中図中社/帝国書院_令和7年度版以降「中学生の地理」_年間指導計画案サンプル.pdf"
+      ],
+      "answer_crosschecked": [
+        "https://jpsearch.go.jp/item/cobas-179595",
+        "https://www.archives.go.jp/exhibition/digital/modean_state/contents/return/index.html",
+        "https://www.kokusen.go.jp/pdf/n-20240131_1_lf.pdf",
+        "https://www.ktr.mlit.go.jp/shimodate/shimodate_know030.html",
+        "https://www.metmuseum.org/ja/essays/the-origins-of-writing",
+        "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/mext_03454.html",
+        "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/mext_03459.html",
+        "https://www.no-trouble.caa.go.jp/qa/advertising.html",
+        "https://www.nta.go.jp/about/organization/kantoshinetsu/education/chugaku/pdf/gunma.pdf",
+        "https://www.pref.gunma.jp/page/5192.html",
+        "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm",
+        "https://www.yoshinogari.jp/ym/episode02/"
+      ]
+    },
+    "scope": "Source assertions are author records; availability, body retrieval and answer cross-check remain distinct"
+  }
+}

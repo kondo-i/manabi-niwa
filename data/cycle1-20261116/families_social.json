@@ -1,0 +1,194 @@
+[
+  {
+    "family_id": "C1-SOC-G1-F01",
+    "subject": "social",
+    "grade": 1,
+    "unit": "地図と位置の資料読解",
+    "skill": "位置を表す条件から地図の情報を選ぶ",
+    "template": "座標表・凡例・目的を読み、該当する記述を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "low",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "帝国R7指導計画PDF p.1 緯度と経度・地球儀と世界地図。MEXT社会解説 PDF pp.44,48–49／印刷pp.38,42–43：位置と地域構成、目的に応じた地図"
+  },
+  {
+    "family_id": "C1-SOC-G1-F02",
+    "subject": "social",
+    "grade": 1,
+    "unit": "気候資料の比較",
+    "skill": "気温と降水の資料から気候の特徴を限定して読む",
+    "template": "学習用架空の平年値・月別資料を比較し、裏付けのある説明を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "気候帯の断定や測定期間を超える推論を避けられているか確認する",
+    "question_count": 5,
+    "source_scope": "帝国R7指導計画：世界各地の人々の生活と環境。資料の数値は架空。MEXT社会解説 PDF pp.49–50／印刷pp.43–44：世界各地の人々の生活と環境、気候条件"
+  },
+  {
+    "family_id": "C1-SOC-G1-F03",
+    "subject": "social",
+    "grade": 1,
+    "unit": "古代都市と資料の読み方",
+    "skill": "古代資料に残る情報から裏付けのある社会像を読む",
+    "template": "学習用要約と資料の性格を用いて、根拠に合う推論を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "東京書籍R7指導計画：古代までの日本と世界。MET文字の起源本文を照合。MEXT社会解説 PDF p.100／印刷p.94：B(1)古代までの日本、世界の古代文明"
+  },
+  {
+    "family_id": "C1-SOC-G1-F04",
+    "subject": "social",
+    "grade": 1,
+    "unit": "日本古代の生産と国家",
+    "skill": "遺跡や歴史要約から生産と統治の関係を読む",
+    "template": "居住・貯蔵・寺院・荷札の資料を根拠に社会のしくみを判断する",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "吉野ヶ里・群馬県文化遺産課・国立文化財機構由来の荷札解説を本文照合。MEXT社会解説 PDF p.100／印刷p.94：B(1)日本列島における国家形成・律令国家の形成"
+  },
+  {
+    "family_id": "C1-SOC-G2-F01",
+    "subject": "social",
+    "grade": 2,
+    "unit": "地域統計の読み比べ",
+    "skill": "統計の項目・分母・対象期間を区別して地域を比較する",
+    "template": "学習用架空の地域表から、指定項目に裏付けられた説明を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "帝国R7地理指導計画の日本の諸地域・地域の調査を参考。統計は架空。MEXT社会解説 PDF pp.63–66／印刷pp.57–60：C(2)日本の地域的特色、人口・産業"
+  },
+  {
+    "family_id": "C1-SOC-G2-F02",
+    "subject": "social",
+    "grade": 2,
+    "unit": "近世の暮らしと制度の資料読解",
+    "skill": "歴史要約から制度・技術と生活の関係を読む",
+    "template": "税・教育・河川整備の学習用要約から目的や条件のつながりを選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "財務省・MEXT学制百年史・国土交通省河川史本文を照合。MEXT社会解説 PDF pp.112–114／印刷pp.106–108：B(3)近世、農村・産業・教育の普及"
+  },
+  {
+    "family_id": "C1-SOC-G2-F03",
+    "subject": "social",
+    "grade": 2,
+    "unit": "近代国家形成の史料読解",
+    "skill": "政策の変更点を歴史資料から限定して読む",
+    "template": "学習用要約の変更前後を比べ、制度の目的・達成と計画を区別する",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "制度の公布と実際の普及を混同しないか、計画段階の断定を監査する",
+    "question_count": 5,
+    "source_scope": "国立公文書館の版籍奉還・廃藩置県、MEXT学制の制定を照合。MEXT社会解説 PDF pp.116,118／印刷pp.110,112：C(1)明治維新と近代国家の形成"
+  },
+  {
+    "family_id": "C1-SOC-G2-F04",
+    "subject": "social",
+    "grade": 2,
+    "unit": "産業立地と地域のつながり",
+    "skill": "産業の条件と流通の資料を結び付ける",
+    "template": "学習用架空の立地・輸送・生産資料から条件に合う説明を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "帝国R7地理指導計画の日本の諸地域・産業と地域の結び付きを参考。MEXT社会解説 PDF pp.66–67／印刷pp.60–61：C(2)産業・交通と地域の結び付き"
+  },
+  {
+    "family_id": "C1-SOC-G3-F01",
+    "subject": "social",
+    "grade": 3,
+    "unit": "政治制度の資料読解",
+    "skill": "制度資料から機関相互の役割を区別する",
+    "template": "憲法の学習用要約と事例を対応させて担当する役割を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "日本文教R7公民計画を範囲参考、衆議院掲載憲法の関係条文を本文照合。MEXT社会解説 PDF pp.160–162／印刷pp.154–156：C(2)民主政治と政治参加、権力分立・公正な裁判"
+  },
+  {
+    "family_id": "C1-SOC-G3-F02",
+    "subject": "social",
+    "grade": 3,
+    "unit": "人権事例の資料読解",
+    "skill": "憲法の原則と具体例の対応を判断する",
+    "template": "学習用要約と架空の行為を照合し、直接関係する保障を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "複数の人権が重なる可能性があるため問いの対象を指定する",
+    "question_count": 5,
+    "source_scope": "衆議院掲載日本国憲法第14・15・20・21・26条を照合。MEXT社会解説 PDF pp.157,159／印刷pp.151,153：C(1)基本的人権・具体的事例"
+  },
+  {
+    "family_id": "C1-SOC-G3-F03",
+    "subject": "social",
+    "grade": 3,
+    "unit": "経済活動の資料比較",
+    "skill": "経済の条件を分けて資料から関係を判断する",
+    "template": "架空の取引・生産・財政資料で、指定条件が支持する説明を選ぶ",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "資料から言える範囲と推測の区別を独立監査で確認する",
+    "question_count": 5,
+    "source_scope": "日本文教R7公民計画と国税庁中学生教材の財政役割を参考。MEXT社会解説 PDF pp.148–149,153–154／印刷pp.142–143,147–148：B(1)(2)経済・政府の役割"
+  },
+  {
+    "family_id": "C1-SOC-G3-F04",
+    "subject": "social",
+    "grade": 3,
+    "unit": "消費者の資料読解",
+    "skill": "契約の条件と確認すべき情報を資料から選ぶ",
+    "template": "架空の広告・契約の条件と学習用の制度要約を読み合わせて判断する",
+    "parameter_spec": {
+      "variants": "資料と判断対象の異なる5例。数値差替えドリルではない"
+    },
+    "oracle_kind": "none",
+    "risk": "medium",
+    "risk_reason": "通販返品・契約成立・定期購入の条件と一般化の範囲を監査する",
+    "question_count": 5,
+    "source_scope": "消費者庁通信販売広告Q&A本文を照合。個別の法的判断を求めない資料問題。MEXT社会解説 PDF pp.153–154／印刷pp.147–148：B(2)消費者保護と自立の支援"
+  }
+]

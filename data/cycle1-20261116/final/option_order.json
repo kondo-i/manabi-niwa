@@ -1,0 +1,132 @@
+{
+  "japanese": {
+    "seed": "manabi-cycle1-option-order-v1-japanese",
+    "attempt": 2,
+    "counts": [
+      20,
+      20,
+      20
+    ],
+    "period_detector": "period 1..5 repeated at least three consecutive times",
+    "periods_in_subject": [],
+    "periods_in_packet": [],
+    "prior_subject_suffix": [],
+    "periods_including_boundary": []
+  },
+  "math": {
+    "seed": "manabi-cycle1-option-order-v1-math",
+    "attempt": 2,
+    "counts": [
+      20,
+      20,
+      20
+    ],
+    "period_detector": "period 1..5 repeated at least three consecutive times",
+    "periods_in_subject": [],
+    "periods_in_packet": [],
+    "prior_subject_suffix": [
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      2,
+      1,
+      2
+    ],
+    "periods_including_boundary": []
+  },
+  "english": {
+    "seed": "manabi-cycle1-option-order-v1-english",
+    "attempt": 1,
+    "counts": [
+      20,
+      20,
+      20
+    ],
+    "period_detector": "period 1..5 repeated at least three consecutive times",
+    "periods_in_subject": [],
+    "periods_in_packet": [],
+    "prior_subject_suffix": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      1,
+      2,
+      1
+    ],
+    "periods_including_boundary": []
+  },
+  "science": {
+    "seed": "manabi-cycle1-option-order-v1-science",
+    "attempt": 1,
+    "counts": [
+      20,
+      20,
+      20
+    ],
+    "period_detector": "period 1..5 repeated at least three consecutive times",
+    "periods_in_subject": [],
+    "periods_in_packet": [],
+    "prior_subject_suffix": [
+      0,
+      2,
+      2,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      2,
+      0,
+      1
+    ],
+    "periods_including_boundary": []
+  },
+  "social": {
+    "seed": "manabi-cycle1-option-order-v1-social",
+    "attempt": 1,
+    "counts": [
+      20,
+      20,
+      20
+    ],
+    "period_detector": "period 1..5 repeated at least three consecutive times",
+    "periods_in_subject": [],
+    "periods_in_packet": [],
+    "prior_subject_suffix": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      0
+    ],
+    "periods_including_boundary": []
+  }
+}

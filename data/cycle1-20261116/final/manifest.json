@@ -1,0 +1,30 @@
+{
+  "repository": "kondo-i/manabi-niwa",
+  "branch": "draft/cycle1-20261116",
+  "comparison_base": "ba1c965789f0c1785b452e0988bcd644e10bb92c",
+  "question_count": 300,
+  "family_count": 60,
+  "sha256_questions": "736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b",
+  "sample_count": 142,
+  "claude_reviewed": 0,
+  "app_integration": false,
+  "publishing": false,
+  "source_inputs_sha256": {
+    "japanese.json": "984ea85fed949d6b497c64b60c09c553931966a5ccbc23a3b5aae51df3b0f98e",
+    "families_japanese.json": "b18909094c334dc163d4146a8082e80e209f815e48df046768678da5381e6747",
+    "author_changes_japanese.json": "8f96518088770b17c640db8eab758b6e8f8b1c94d672e2f6efd0b74cde90b88d",
+    "math.json": "847410c3e1556651dd8be25fbce2325c5db2bdf2d640eb139aca5154efb36148",
+    "families_math.json": "69d69d791cf848134f976dce621592f1f842dd7068aad8b20517401d7bc5f1cd",
+    "author_changes_math.json": "0b36cbfbb73521bfa02cacc639065e54390b92e58ee24a31aaaa2c65ded7623f",
+    "english.json": "7f5b1a802c874fafad29708f04ddf444493f7053afc9202d1f4ade991badbf6e",
+    "families_english.json": "6e6d3875b6759f19329ed31707bb4da54a0f4921979199e1f63767a3c0975ee3",
+    "author_changes_english.json": "210f4cfc0fd3fa63527432fc5764932d2a5ca29666dcf44cd87e2e6e0bec293d",
+    "science.json": "e2cdaca7923381c2ac93f353b765dd3583e71190ade22e95de5be907daa0d55d",
+    "families_science.json": "6dfa67ccf183ba747c8e2b19e173be234f9985ff79086bcb01ad122843e81552",
+    "author_changes_science.json": "58e963b6e5730aca1364dbf37e53b474ca90e57d6dc73738328bcc4a250a6718",
+    "social.json": "9bcef0dfad278b567c7ab34bb12c11ed9888aff063f0446af58fcf84420cc550",
+    "families_social.json": "b74a2ea0b5be05a7c12552af446dd0b2aa163185f75160d0697ed157206780cd",
+    "author_changes_social.json": "5c6b4a72627a259e5ff97a55da9e53d3819718aeb1acba2e3345492dcfff77c1"
+  },
+  "csv_contract": "Each nonempty cell is JSON; empty means absent field, null is literal null"
+}

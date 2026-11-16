@@ -1,0 +1,1867 @@
+{
+  "title": "Cycle1 機械候補の文脈自己点検",
+  "date": "2026-11-16",
+  "reviewer": "ChatGPT (producer internal self-check; with ChatGPT subagent second reading of 13 near-duplicate pairs)",
+  "not_claude_content_audit": true,
+  "not_hidden_answer_solve": true,
+  "manuscripts_modified": false,
+  "review_status": "candidate_context_review_complete_for_initial_snapshot; final_version_unchecked",
+  "input_sha256": {
+    "/tmp/manabi-cycle1-prepare-w0ewz1sx/questions.json": "56a0b80091eba4b746196a7e006d431fb17da2308935b3b285fda5e7036e4585",
+    "/tmp/manabi-cycle1-verify-grkux0_x/answer_leak_candidates.json": "f23f204e660eb75ee9426ec8a43dc2c01617dececdf9b010f9a4fb8aa43892ae",
+    "/tmp/manabi-cycle1-verify-grkux0_x/near_duplicates.json": "40c7fec1d6f7c801a4a5d61e899e2a212a0629f6833e4b5a56268ef097b4cd57",
+    "/tmp/manabi-cycle1-verify-grkux0_x/old_definition_candidates.json": "294a2a0a3caaac694f682468b88931dba8c7853be37d78885b3e004603fdf730",
+    "/tmp/manabi-cycle1-verify-grkux0_x/machine_results.json": "0248844b4e237c63ebb6c5513c6fa688e48483e3241209d82f1ef7440df90503"
+  },
+  "method": "初期生成スナップショットの候補元・相手問の設問、全選択肢、正答、解説を既知の状態で読み、候補の意味を分類。旧記述は設問・選択肢・解説と自己点検fの所在を照合。原稿の正答を隠した解答、Claude判定、外部資料による内容照合ではない。",
+  "counts": {
+    "snapshot_question_count": 300,
+    "literal_candidates_reviewed": 28,
+    "literal_source_ids": 23,
+    "literal_target_ids": 10,
+    "literal_union_ids": 28,
+    "near_duplicate_machine_pairs": 166,
+    "near_duplicate_non_numeric_pairs_reviewed": 13,
+    "near_duplicate_numeric_pairs_not_contextually_reviewed_here": 153,
+    "old_definition_candidates_reviewed": 5,
+    "form_length_question_ids_reviewed": 1,
+    "all_unique_ids_read": 42
+  },
+  "read_ids": [
+    "C1-ENG-G1-F03-Q01",
+    "C1-ENG-G1-F03-Q02",
+    "C1-ENG-G1-F03-Q03",
+    "C1-ENG-G1-F03-Q04",
+    "C1-ENG-G1-F04-Q03",
+    "C1-ENG-G2-F01-Q01",
+    "C1-ENG-G2-F01-Q02",
+    "C1-ENG-G2-F01-Q03",
+    "C1-ENG-G2-F01-Q04",
+    "C1-ENG-G2-F01-Q05",
+    "C1-ENG-G2-F02-Q01",
+    "C1-ENG-G2-F02-Q02",
+    "C1-ENG-G2-F02-Q03",
+    "C1-ENG-G2-F02-Q04",
+    "C1-ENG-G2-F02-Q05",
+    "C1-ENG-G2-F03-Q01",
+    "C1-ENG-G2-F03-Q03",
+    "C1-ENG-G2-F03-Q05",
+    "C1-ENG-G3-F01-Q01",
+    "C1-ENG-G3-F01-Q02",
+    "C1-ENG-G3-F02-Q01",
+    "C1-ENG-G3-F02-Q02",
+    "C1-ENG-G3-F02-Q03",
+    "C1-ENG-G3-F03-Q01",
+    "C1-ENG-G3-F03-Q02",
+    "C1-ENG-G3-F03-Q03",
+    "C1-ENG-G3-F03-Q04",
+    "C1-ENG-G3-F03-Q05",
+    "C1-ENG-G3-F04-Q05",
+    "C1-JPN-G1-F01-Q01",
+    "C1-JPN-G1-F01-Q02",
+    "C1-JPN-G1-F01-Q03",
+    "C1-JPN-G1-F01-Q04",
+    "C1-JPN-G1-F01-Q05",
+    "C1-JPN-G3-F01-Q01",
+    "C1-JPN-G3-F01-Q03",
+    "C1-JPN-G3-F01-Q04",
+    "C1-MAT-G1-F04-Q01",
+    "C1-MAT-G1-F04-Q02",
+    "C1-MAT-G1-F04-Q03",
+    "C1-MAT-G1-F04-Q04",
+    "C1-MAT-G1-F04-Q05"
+  ],
+  "results_for_reviewed_candidates_only": {
+    "literal_classifications": {
+      "shared_general_grammar_or_inflected_form": 28
+    },
+    "near_duplicate_classifications": {
+      "different_targets_in_repeated_question_template": 13
+    },
+    "old_definition_classifications": {
+      "historical_self_audit_only": 5
+    },
+    "form_length_remaining_concern_ids": [
+      "C1-ENG-G3-F01-Q02"
+    ]
+  },
+  "answer_literal_reviews": [
+    {
+      "candidate_number": 1,
+      "explanation_id": "C1-ENG-G1-F03-Q01",
+      "matched_text": "made",
+      "other_answer_ids": [
+        "C1-ENG-G3-F02-Q02"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "madeという綴りは同じだが、出典はyesterdayに合わせるmakeの過去形、相手問は自転車を受け身で修飾する過去分詞を問う。父の昼食と日本製自転車は別の内容である。",
+      "source_context": {
+        "id": "C1-ENG-G1-F03-Q01",
+        "prompt": "「昨日、父は昼食を作りました」と伝えます。空所に入る語を選びなさい。\nMy father (   ) lunch yesterday.",
+        "choices": [
+          "made",
+          "makes",
+          "make"
+        ],
+        "correct_answer": "made",
+        "explanation": "yesterdayで過去の出来事を表す肯定文なのでmakeの過去形madeを使う。makeは原形で、この過去の肯定文の述語には合わない。makesは現在の三人称単数の形で、昨日の出来事という条件に合わない。時を表す語句と、動詞の過去形を組にして確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F02-Q02",
+          "prompt": "「日本で作られた自転車」と言うときの空所を選びなさい。\na bicycle (   ) in Japan",
+          "choices": [
+            "made",
+            "making",
+            "makes"
+          ],
+          "correct_answer": "made",
+          "explanation": "自転車は作られる対象なので、過去分詞madeを後ろに置いて説明する。makingでは自転車が作る側となり、指定の受け身の関係に合わない。makesは現在の動詞の形で、この後置修飾の過去分詞にはならない。物が作るのか、物が作られるのかという関係を確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 2,
+      "explanation_id": "C1-ENG-G1-F03-Q02",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典はDidの後で原形seeを選ぶ規則、相手問はDidで始まる問いへの短い肯定応答did。助動詞の共有であり、公園へ行ったという相手問の結論は出典にない。",
+      "source_context": {
+        "id": "C1-ENG-G1-F03-Q02",
+        "prompt": "「先週、由紀に会いましたか」とたずねます。空所に入る語を選びなさい。\nDid you (   ) Yuki last week?",
+        "choices": [
+          "seen",
+          "saw",
+          "see"
+        ],
+        "correct_answer": "see",
+        "explanation": "過去の疑問文ではDidが過去を示すので、その後は原形seeになる。sawを使うとDidとともに動詞にも過去形を重ねてしまう。seenは過去分詞で、Didの後に置く原形にはならない。Didの後の動詞が原形になっているか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 3,
+      "explanation_id": "C1-ENG-G1-F03-Q03",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典はdid notの後で原形watchを使う否定文、相手問はYes, I didの短答。過去の助動詞の一般的共有である。",
+      "source_context": {
+        "id": "C1-ENG-G1-F03-Q03",
+        "prompt": "葵は昨夜その映画を見ませんでした。空所に入る語を選びなさい。\nAoi did not (   ) the movie last night.",
+        "choices": [
+          "watching",
+          "watch",
+          "watched"
+        ],
+        "correct_answer": "watch",
+        "explanation": "did notで過去の否定を表すとき、その後の動詞は原形watchになる。watchedではdidと動詞の両方に過去の形を重ねている。watchingはing形で、did notにそのまま続けられない。過去の否定文を作るdid notと原形の組を確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 4,
+      "explanation_id": "C1-ENG-G1-F04-Q03",
+      "matched_text": "watch",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q03"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典では進行形のbe動詞後に原形watchを置けないと説明し、相手問ではdid not後の原形watchを選ぶ。原形という語形は同じでも適用する構文が異なる。",
+      "source_context": {
+        "id": "C1-ENG-G1-F04-Q03",
+        "prompt": "「私は今、テレビを見ていません」と伝えます。空所に入る語句を選びなさい。\nI (   ) TV now.",
+        "choices": [
+          "am not watch",
+          "am not watching",
+          "do not watching"
+        ],
+        "correct_answer": "am not watching",
+        "explanation": "今していない動作を現在進行形で表すのでam not watchingを使う。do notの後にwatchingを置いて現在進行形の否定文を作ることはできない。am notの後にはこの動作を表すing形が必要で、原形watchは置けない。進行形の否定語notがbe動詞の後にあるか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q03",
+          "prompt": "葵は昨夜その映画を見ませんでした。空所に入る語を選びなさい。\nAoi did not (   ) the movie last night.",
+          "choices": [
+            "watching",
+            "watch",
+            "watched"
+          ],
+          "correct_answer": "watch",
+          "explanation": "did notで過去の否定を表すとき、その後の動詞は原形watchになる。watchedではdidと動詞の両方に過去の形を重ねている。watchingはing形で、did notにそのまま続けられない。過去の否定文を作るdid notと原形の組を確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 5,
+      "explanation_id": "C1-ENG-G2-F01-Q01",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "禁止must notと義務have toと不要do not have toの意味を一般的に対比している。相手問の用紙・金曜の条件を述べていないが、have to＝必要という規則は相手問へ直接転用できる。",
+      "source_context": {
+        "id": "C1-ENG-G2-F01-Q01",
+        "prompt": "博物館の決まりとして、「ここで走ってはいけません」と伝えます。空所に入る語句を選びなさい。\nYou (   ) run here.",
+        "choices": [
+          "do not have to",
+          "must not",
+          "have to"
+        ],
+        "correct_answer": "must not",
+        "explanation": "must notはしてはいけないという禁止を表す。do not have toはする必要がないという意味で、禁止を表さない。have toはする必要があるという意味で、禁止とは逆になる。否定が禁止なのか必要の否定なのかを確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 6,
+      "explanation_id": "C1-ENG-G2-F01-Q02",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典の主題はdo not have to＝持参不要であり、havetoは否定表現の内部にも一致する。相手問の提出義務とは極性が逆で、同じ必要表現の知識を共有する。",
+      "source_context": {
+        "id": "C1-ENG-G2-F01-Q02",
+        "prompt": "先生が言いました。\nYou do not have to bring pencils tomorrow. We have some here.\n最初の文の意味を選びなさい。",
+        "choices": [
+          "明日、鉛筆を持参してはいけない。",
+          "明日、鉛筆を持参する必要がある。",
+          "明日、鉛筆を持参する必要はない。"
+        ],
+        "correct_answer": "明日、鉛筆を持参する必要はない。",
+        "explanation": "do not have toは必要がないことを表すので、鉛筆の持参を求めていない。禁止とは述べておらず、持参したらいけないという意味にはならない。have toを否定しているため、持参が必要という意味ではない。必要がないという表現と禁止の表現を並べて確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 7,
+      "explanation_id": "C1-ENG-G2-F01-Q03",
+      "matched_text": "mustnot",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典は肯定mustによるヘルメット着用義務をmust notによる禁止と区別する。相手問は走る禁止をmust notで表す一般規則の応用であり、同じ場面の結論ではない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F01-Q03",
+        "prompt": "安全の決まりを伝える文です。\nYou must wear a helmet on this course.\nこの文が求めていることを選びなさい。",
+        "choices": [
+          "このコースではヘルメットの着用が不要だ。",
+          "このコースではヘルメットの着用が必要だ。",
+          "このコースではヘルメットの着用が禁止だ。"
+        ],
+        "correct_answer": "このコースではヘルメットの着用が必要だ。",
+        "explanation": "安全の決まりを述べるmust wearは着用の義務を表す。mustを否定していないので、着用が不要という意味ではない。must notではないため、着用禁止という意味ではない。mustとmust notの違いを、規則の内容と合わせて確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q01",
+          "prompt": "博物館の決まりとして、「ここで走ってはいけません」と伝えます。空所に入る語句を選びなさい。\nYou (   ) run here.",
+          "choices": [
+            "do not have to",
+            "must not",
+            "have to"
+          ],
+          "correct_answer": "must not",
+          "explanation": "must notはしてはいけないという禁止を表す。do not have toはする必要がないという意味で、禁止を表さない。have toはする必要があるという意味で、禁止とは逆になる。否定が禁止なのか必要の否定なのかを確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 8,
+      "explanation_id": "C1-ENG-G2-F01-Q04",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典はhave to cleanの掃除義務、相手問はhave to hand inの提出義務。一般規則は同じで転用可能だが、相手問の用紙・期限という固有条件を先に示さない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F01-Q04",
+        "prompt": "部活動の規則に次の文があります。\nWe have to clean the room after practice.\nこの規則の内容を選びなさい。",
+        "choices": [
+          "練習の後に部屋を掃除してはいけない。",
+          "練習の後に部屋を掃除しなくてもよい。",
+          "練習の後に部屋を掃除しなければならない。"
+        ],
+        "correct_answer": "練習の後に部屋を掃除しなければならない。",
+        "explanation": "have to cleanは掃除する必要があるという義務を表す。do not have toとは書いていないので、掃除の必要がないという意味ではない。掃除を禁止する表現ではなく、掃除を求める規則である。have toの肯定と否定で、必要の有無がどう変わるか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 9,
+      "explanation_id": "C1-ENG-G2-F01-Q05",
+      "matched_text": "mustnot",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典ではmust notを提出禁止という誤答の意味として説明し、相手問では走る禁止の正答になる。禁止表現という一般知識の共有である。",
+      "source_context": {
+        "id": "C1-ENG-G2-F01-Q05",
+        "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+        "choices": [
+          "have to",
+          "do not have to",
+          "must not"
+        ],
+        "correct_answer": "have to",
+        "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q01",
+          "prompt": "博物館の決まりとして、「ここで走ってはいけません」と伝えます。空所に入る語句を選びなさい。\nYou (   ) run here.",
+          "choices": [
+            "do not have to",
+            "must not",
+            "have to"
+          ],
+          "correct_answer": "must not",
+          "explanation": "must notはしてはいけないという禁止を表す。do not have toはする必要がないという意味で、禁止を表さない。have toはする必要があるという意味で、禁止とは逆になる。否定が禁止なのか必要の否定なのかを確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 10,
+      "explanation_id": "C1-ENG-G2-F02-Q01",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のdidはdid not have toという過去の不要表現の一部。相手問のYes, I didという短答の完成を直接示していない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q01",
+        "prompt": "次の英文を読み、内容として言えることを選びなさい。\nThe train was late, so I did not have to run to the station.",
+        "choices": [
+          "駅まで走ることは禁止されていた。",
+          "駅まで走ることはできなかった。",
+          "駅まで走る必要はなかった。"
+        ],
+        "correct_answer": "駅まで走る必要はなかった。",
+        "explanation": "did not have toは過去に必要がなかったことを表す。走る能力がなかったという意味ではなく、能力の有無はこの文から分からない。禁止を表す形ではなく、走ってはいけなかったとは述べていない。必要・能力・禁止を分け、実際に走ったかも決めつけないようにしよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 11,
+      "explanation_id": "C1-ENG-G2-F02-Q01",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "一致したhavetoはdid not have toという否定表現内部の部分文字列。出典は走る必要がなかったこと、相手問は提出する必要があることを扱い、極性と場面が異なる。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q01",
+        "prompt": "次の英文を読み、内容として言えることを選びなさい。\nThe train was late, so I did not have to run to the station.",
+        "choices": [
+          "駅まで走ることは禁止されていた。",
+          "駅まで走ることはできなかった。",
+          "駅まで走る必要はなかった。"
+        ],
+        "correct_answer": "駅まで走る必要はなかった。",
+        "explanation": "did not have toは過去に必要がなかったことを表す。走る能力がなかったという意味ではなく、能力の有無はこの文から分からない。禁止を表す形ではなく、走ってはいけなかったとは述べていない。必要・能力・禁止を分け、実際に走ったかも決めつけないようにしよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 12,
+      "explanation_id": "C1-ENG-G2-F02-Q02",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のdidは過去の不要表現とbut she didによる調理の実行を示す。短答にも使う助動詞・代用表現の共有だが、公園への肯定応答は出典にない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q02",
+        "prompt": "次の二文に合う内容を選びなさい。\nSaki did not have to cook dinner, but she did.",
+        "choices": [
+          "夕食を作る必要はなく、作らなかった。",
+          "夕食を作る必要はなかったが、作った。",
+          "夕食を作る必要があったので、作った。"
+        ],
+        "correct_answer": "夕食を作る必要はなかったが、作った。",
+        "explanation": "did not have toが必要のなさを示し、but she didが実際には作ったことを示す。必要があったという内容はdid not have toと反する。but she didで調理をしたと述べているため、作らなかったとは読めない。必要の有無と実際の行動を、それぞれどの節が示すか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 13,
+      "explanation_id": "C1-ENG-G2-F02-Q02",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典はdid not have to cookという不要をbut she didの実行と分ける。havetoは否定表現内の一致であり、相手問の提出義務の肯定表現とは異なる。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q02",
+        "prompt": "次の二文に合う内容を選びなさい。\nSaki did not have to cook dinner, but she did.",
+        "choices": [
+          "夕食を作る必要はなく、作らなかった。",
+          "夕食を作る必要はなかったが、作った。",
+          "夕食を作る必要があったので、作った。"
+        ],
+        "correct_answer": "夕食を作る必要はなかったが、作った。",
+        "explanation": "did not have toが必要のなさを示し、but she didが実際には作ったことを示す。必要があったという内容はdid not have toと反する。but she didで調理をしたと述べているため、作らなかったとは読めない。必要の有無と実際の行動を、それぞれどの節が示すか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 14,
+      "explanation_id": "C1-ENG-G2-F02-Q03",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典は制服の着用不要をdid not have toで表す。相手問の短い肯定応答didとは助動詞を共有するが、着用したか自体は出典でも未確定とされる。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q03",
+        "prompt": "次の英文だけでは、どの情報が決まりませんか。\nYesterday at the festival, we did not have to wear a uniform.",
+        "choices": [
+          "制服を着る必要があったかどうか。",
+          "実際に制服を着たかどうか。",
+          "その祭りが昨日だったかどうか。"
+        ],
+        "correct_answer": "実際に制服を着たかどうか。",
+        "explanation": "did not have toは着用が不要だったことを示すが、着用したかは述べていない。制服を着る必要がなかったことはdid not have toから分かる。その祭りが昨日の出来事であることはYesterdayから分かる。英文に明示された情報と、明示されていない行動を分けよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 15,
+      "explanation_id": "C1-ENG-G2-F02-Q03",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のhavetoは着用不要を表すdid not have to内の一致。実際の行動は不明という読解と、相手問の提出義務は別の課題である。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q03",
+        "prompt": "次の英文だけでは、どの情報が決まりませんか。\nYesterday at the festival, we did not have to wear a uniform.",
+        "choices": [
+          "制服を着る必要があったかどうか。",
+          "実際に制服を着たかどうか。",
+          "その祭りが昨日だったかどうか。"
+        ],
+        "correct_answer": "実際に制服を着たかどうか。",
+        "explanation": "did not have toは着用が不要だったことを示すが、着用したかは述べていない。制服を着る必要がなかったことはdid not have toから分かる。その祭りが昨日の出来事であることはYesterdayから分かる。英文に明示された情報と、明示されていない行動を分けよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 16,
+      "explanation_id": "C1-ENG-G2-F02-Q04",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典はdid not have to helpの意味を読む問題。相手問のYes, I didと同じ過去助動詞を含むが、手伝いの実行も公園への訪問も先に確定していない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q04",
+        "prompt": "次の英文だけから言えることを選びなさい。\nTom did not have to help with the event.",
+        "choices": [
+          "トムはその行事を実際に手伝った。",
+          "トムはその行事を実際に手伝わなかった。",
+          "トムにはその行事を手伝う必要がなかった。"
+        ],
+        "correct_answer": "トムにはその行事を手伝う必要がなかった。",
+        "explanation": "did not have to helpが表すのは、手伝う必要がなかったことである。手伝わなかった可能性はあるが、この英文では実際の行動を述べていない。手伝った可能性もあるが、この英文では実際の行動を述べていない。必要がなかったことだけで行動の有無を決めていないか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 17,
+      "explanation_id": "C1-ENG-G2-F02-Q04",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のhavetoは手伝い不要を表す否定表現内にある。相手問の肯定の義務表現と反対の極性で、一般文法語の部分一致である。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q04",
+        "prompt": "次の英文だけから言えることを選びなさい。\nTom did not have to help with the event.",
+        "choices": [
+          "トムはその行事を実際に手伝った。",
+          "トムはその行事を実際に手伝わなかった。",
+          "トムにはその行事を手伝う必要がなかった。"
+        ],
+        "correct_answer": "トムにはその行事を手伝う必要がなかった。",
+        "explanation": "did not have to helpが表すのは、手伝う必要がなかったことである。手伝わなかった可能性はあるが、この英文では実際の行動を述べていない。手伝った可能性もあるが、この英文では実際の行動を述べていない。必要がなかったことだけで行動の有無を決めていないか確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 18,
+      "explanation_id": "C1-ENG-G2-F02-Q05",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典にはdid not have to bringとdid not bringの対比がある。相手問は肯定短答であり、過去助動詞の共有を越えて公園訪問の結論は示していない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q05",
+        "prompt": "「昨日は自分で昼食を持ってくる必要がありませんでした」と伝える文を選びなさい。実際に持ってきたかは伝えません。",
+        "choices": [
+          "I did not have to bring my lunch yesterday.",
+          "I did not bring my lunch yesterday.",
+          "I could not bring my lunch yesterday."
+        ],
+        "correct_answer": "I did not have to bring my lunch yesterday.",
+        "explanation": "did not have to bringは過去に持参の必要がなかったことを表し、実行の有無を決めない。did not bringは実際に持ってこなかったと述べ、指定していない行動を断定する。could not bringは持ってくることができなかったという意味で、必要のなさとは異なる。過去の不要・不実行・不可能を表す文を区別しよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 19,
+      "explanation_id": "C1-ENG-G2-F02-Q05",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のhavetoは昼食の持参不要を表す否定表現内にある。相手問の提出義務とは必要の有無が逆であり、部分文字列一致が正答の極性を保存していない。",
+      "source_context": {
+        "id": "C1-ENG-G2-F02-Q05",
+        "prompt": "「昨日は自分で昼食を持ってくる必要がありませんでした」と伝える文を選びなさい。実際に持ってきたかは伝えません。",
+        "choices": [
+          "I did not have to bring my lunch yesterday.",
+          "I did not bring my lunch yesterday.",
+          "I could not bring my lunch yesterday."
+        ],
+        "correct_answer": "I did not have to bring my lunch yesterday.",
+        "explanation": "did not have to bringは過去に持参の必要がなかったことを表し、実行の有無を決めない。did not bringは実際に持ってこなかったと述べ、指定していない行動を断定する。could not bringは持ってくることができなかったという意味で、必要のなさとは異なる。過去の不要・不実行・不可能を表す文を区別しよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to",
+          "explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 20,
+      "explanation_id": "C1-ENG-G2-F03-Q01",
+      "matched_text": "for",
+      "other_answer_ids": [
+        "C1-ENG-G3-F01-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典ではfor borrowを目的の表現として退け、相手問ではfor three yearsという期間の長さを選ぶ。同じ前置詞でも用法・後続語が異なる。",
+      "source_context": {
+        "id": "C1-ENG-G2-F03-Q01",
+        "prompt": "「本を借りるために図書館へ行きました」と伝えます。空所に入る語句を選びなさい。\nI went to the library (   ) some books.",
+        "choices": [
+          "to borrowing",
+          "for borrow",
+          "to borrow"
+        ],
+        "correct_answer": "to borrow",
+        "explanation": "行った目的を表すにはtoの後に動詞の原形borrowを置く。forの後に動詞の原形borrowをそのまま置くことはできない。目的を表すto不定詞のtoの後は原形であり、borrowingは置かない。どこへ行ったかと何のために行ったかを分けて確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F01-Q01",
+          "prompt": "今もこの町に住んでいます。「三年間ずっと住んでいる」と伝える空所を選びなさい。\nI have lived in this town (   ) three years.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ],
+          "correct_answer": "for",
+          "explanation": "three yearsは期間の長さなので、現在完了の継続にはforを使う。sinceは継続の始まった時点を示し、three yearsという長さはその時点にならない。duringはある特定の期間の中を表すが、この形のthree yearsで継続の長さは表せない。長さを示す期間と、始まりを示す時点を区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 21,
+      "explanation_id": "C1-ENG-G2-F03-Q03",
+      "matched_text": "for",
+      "other_answer_ids": [
+        "C1-ENG-G3-F01-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典ではfor catchを退け、相手問では期間のforを使う。目的のto不定詞と現在完了の継続期間を問う別構文である。",
+      "source_context": {
+        "id": "C1-ENG-G2-F03-Q03",
+        "prompt": "「電車に乗るために早起きしました」と伝えます。空所に入る語句を選びなさい。\nWe got up early (   ) the train.",
+        "choices": [
+          "to catch",
+          "to catching",
+          "for catch"
+        ],
+        "correct_answer": "to catch",
+        "explanation": "早起きした目的を表すのでtoに原形catchを続ける。目的のto不定詞ではtoの後をcatchingにはしない。forの後に原形catchをそのまま置いて目的の句にはできない。目的を表すtoと動詞の原形の組を声に出して確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F01-Q01",
+          "prompt": "今もこの町に住んでいます。「三年間ずっと住んでいる」と伝える空所を選びなさい。\nI have lived in this town (   ) three years.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ],
+          "correct_answer": "for",
+          "explanation": "three yearsは期間の長さなので、現在完了の継続にはforを使う。sinceは継続の始まった時点を示し、three yearsという長さはその時点にならない。duringはある特定の期間の中を表すが、この形のthree yearsで継続の長さは表せない。長さを示す期間と、始まりを示す時点を区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 22,
+      "explanation_id": "C1-ENG-G2-F03-Q05",
+      "matched_text": "for",
+      "other_answer_ids": [
+        "C1-ENG-G3-F01-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典ではfor makeを退け、相手問ではfor three yearsを使う。目的の動詞原形と期間名詞句という後続要素が異なる。",
+      "source_context": {
+        "id": "C1-ENG-G2-F03-Q05",
+        "prompt": "工作で箱を使う理由を伝えます。「おもちゃを作るために、この箱が必要です」に合う文を選びなさい。",
+        "choices": [
+          "I need this box to making a toy.",
+          "I need this box for make a toy.",
+          "I need this box to make a toy."
+        ],
+        "correct_answer": "I need this box to make a toy.",
+        "explanation": "箱が必要な目的をto make a toyというtoと原形の組で表せる。to makingは、この目的を表すto不定詞の形ではない。forの直後に原形makeを置いてこの目的を表すことはできない。必要な物とその使い道を伝えるto不定詞を確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F01-Q01",
+          "prompt": "今もこの町に住んでいます。「三年間ずっと住んでいる」と伝える空所を選びなさい。\nI have lived in this town (   ) three years.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ],
+          "correct_answer": "for",
+          "explanation": "three yearsは期間の長さなので、現在完了の継続にはforを使う。sinceは継続の始まった時点を示し、three yearsという長さはその時点にならない。duringはある特定の期間の中を表すが、この形のthree yearsで継続の長さは表せない。長さを示す期間と、始まりを示す時点を区別しよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 23,
+      "explanation_id": "C1-ENG-G3-F02-Q02",
+      "matched_text": "made",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典では受け身の後置修飾のmade、相手問ではyesterdayに伴うmakeの過去形madeを選ぶ。過去形と過去分詞が同形という学習知識の共有である。",
+      "source_context": {
+        "id": "C1-ENG-G3-F02-Q02",
+        "prompt": "「日本で作られた自転車」と言うときの空所を選びなさい。\na bicycle (   ) in Japan",
+        "choices": [
+          "made",
+          "making",
+          "makes"
+        ],
+        "correct_answer": "made",
+        "explanation": "自転車は作られる対象なので、過去分詞madeを後ろに置いて説明する。makingでは自転車が作る側となり、指定の受け身の関係に合わない。makesは現在の動詞の形で、この後置修飾の過去分詞にはならない。物が作るのか、物が作られるのかという関係を確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q01",
+          "prompt": "「昨日、父は昼食を作りました」と伝えます。空所に入る語を選びなさい。\nMy father (   ) lunch yesterday.",
+          "choices": [
+            "made",
+            "makes",
+            "make"
+          ],
+          "correct_answer": "made",
+          "explanation": "yesterdayで過去の出来事を表す肯定文なのでmakeの過去形madeを使う。makeは原形で、この過去の肯定文の述語には合わない。makesは現在の三人称単数の形で、昨日の出来事という条件に合わない。時を表す語句と、動詞の過去形を組にして確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 24,
+      "explanation_id": "C1-ENG-G3-F02-Q03",
+      "matched_text": "written",
+      "other_answer_ids": [
+        "C1-ENG-G3-F02-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のwritten by Yumiは物語の書き手・対象を読むための句で、相手問は手紙を修飾する過去分詞writtenの形を選ぶ。一般的な分詞修飾の転用はあるが同じ手紙・人物の結論ではない。",
+      "source_context": {
+        "id": "C1-ENG-G3-F02-Q03",
+        "prompt": "次の英文で、夕美が書いたものを選びなさい。\nThe story written by Yumi is interesting.",
+        "choices": [
+          "その読者。",
+          "その書き手。",
+          "その物語。"
+        ],
+        "correct_answer": "その物語。",
+        "explanation": "written by YumiがThe storyを説明しているので、夕美が書いたのはその物語である。書き手は夕美自身であり、夕美が書き手という人を執筆したのではない。読者という語は原文になく、夕美が読者を書いたことも述べていない。過去分詞句のすぐ前の名詞と、byの後の動作主を確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F02-Q01",
+          "prompt": "「英語で書かれた手紙」というまとまりを作ります。空所を選びなさい。\na letter (   ) in English",
+          "choices": [
+            "wrote",
+            "written",
+            "writing"
+          ],
+          "correct_answer": "written",
+          "explanation": "手紙は書かれる対象なので、過去分詞writtenを使って後ろから説明する。writingでは手紙が書く側の動作をする形になり、指定の受け身の関係に合わない。wroteは過去形であり、この名詞を修飾する過去分詞の形にはならない。修飾される名詞が動作をする側か、される側かを確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 25,
+      "explanation_id": "C1-ENG-G3-F03-Q02",
+      "matched_text": "that",
+      "other_answer_ids": [
+        "C1-ENG-G3-F03-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のthatは主格で単数cameraを受けるためtakesと対応する。相手問のthatはpaintedの目的格で省略可能かを問う。同じ関係代名詞でも主格と目的格の機能が異なる。",
+      "source_context": {
+        "id": "C1-ENG-G3-F03-Q02",
+        "prompt": "現在の機能を説明しています。空所に入る語を選びなさい。\nThis is a camera that (   ) clear pictures.",
+        "choices": [
+          "takes",
+          "take",
+          "taking"
+        ],
+        "correct_answer": "takes",
+        "explanation": "thatは単数のa cameraを受けて節の主語となるため、現在形の動詞はtakesになる。takeはこの現在の肯定文で単数のcameraを受けるthatと数が合わない。takingだけでは、この関係代名詞節に必要な述語動詞がそろわない。関係代名詞の先行詞の数を、後ろの動詞にも対応させよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F03-Q05",
+          "prompt": "次の文から一語を取り除いても、同じ人と物の関係を表す自然な英文になる語を選びなさい。\nThis is the picture that I painted.",
+          "choices": [
+            "painted",
+            "that",
+            "I"
+          ],
+          "correct_answer": "that",
+          "explanation": "thatはpaintedの目的語に当たる関係代名詞なので、この文では省略できる。Iを取るとpaintedの動作主がなくなり、元の私が描いたという関係を保てない。paintedを取ると関係節の動詞がなくなり、元の内容を表す文にならない。関係代名詞を省略した後にも、主語と動詞が残るか確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 26,
+      "explanation_id": "C1-ENG-G3-F03-Q03",
+      "matched_text": "that",
+      "other_answer_ids": [
+        "C1-ENG-G3-F03-Q05"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のthat Emi wroteは書き手が恵美であることを読む句。相手問はthat I paintedから省略可能な語を選び、恵美の本についての結論を再利用する問ではない。",
+      "source_context": {
+        "id": "C1-ENG-G3-F03-Q03",
+        "prompt": "次の英文で、この本を書いたと明示されている人を選びなさい。\nThis is the book that Emi wrote.",
+        "choices": [
+          "恵美の友人。",
+          "恵美。",
+          "話し手。"
+        ],
+        "correct_answer": "恵美。",
+        "explanation": "that Emi wroteではEmiがwroteの主語であり、恵美がこの本を書いたことを表す。関係節の主語はEmiであり、話し手が書いたとは述べていない。恵美の友人という人物は原文に登場せず、書き手として示されていない。関係代名詞の後ろにある主語と、欠けている目的語を確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F03-Q05",
+          "prompt": "次の文から一語を取り除いても、同じ人と物の関係を表す自然な英文になる語を選びなさい。\nThis is the picture that I painted.",
+          "choices": [
+            "painted",
+            "that",
+            "I"
+          ],
+          "correct_answer": "that",
+          "explanation": "thatはpaintedの目的語に当たる関係代名詞なので、この文では省略できる。Iを取るとpaintedの動作主がなくなり、元の私が描いたという関係を保てない。paintedを取ると関係節の動詞がなくなり、元の内容を表す文にならない。関係代名詞を省略した後にも、主語と動詞が残るか確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 27,
+      "explanation_id": "C1-ENG-G3-F03-Q04",
+      "matched_text": "who",
+      "other_answer_ids": [
+        "C1-ENG-G3-F03-Q01"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のwhoは少年を受ける主格の関係代名詞で、相手問も人を受ける主格whoを選ぶ。同じ一般規則が直接転用できるが、少年・兄弟と大阪の友達は別の内容である。",
+      "source_context": {
+        "id": "C1-ENG-G3-F03-Q04",
+        "prompt": "次の英文で、私たちを助けた人を選びなさい。\nThe boy who helped us is my brother.",
+        "choices": [
+          "話し手と一緒にいた人たち。",
+          "話し手が助けていた少年。",
+          "話し手の兄弟である少年。"
+        ],
+        "correct_answer": "話し手の兄弟である少年。",
+        "explanation": "whoがThe boyを受けてhelpedの主語となり、その少年が話し手の兄弟だと述べる。usは助けられた側の目的語であり、助けた側としては述べられていない。原文では少年が助けた側であり、話し手が少年を助けたとは述べていない。whoが主語になっている節で、動作の向きを確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G3-F03-Q01",
+          "prompt": "人である友達を後ろの節で説明します。空所を選びなさい。\nI have a friend (   ) lives in Osaka.",
+          "choices": [
+            "who",
+            "what",
+            "which"
+          ],
+          "correct_answer": "who",
+          "explanation": "人を表すa friendを主語のない節で説明するので、主格の関係代名詞whoを使える。whichはここで人を表すa friendを受ける関係代名詞として使わない。whatはこの形で先行詞a friendを受ける関係代名詞にはならない。先行詞が人か物かと、後ろの節で欠けている成分を確かめよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    },
+    {
+      "candidate_number": 28,
+      "explanation_id": "C1-ENG-G3-F04-Q05",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "status": "literal_candidate_requires_context_review",
+      "classification": "shared_general_grammar_or_inflected_form",
+      "classification_ja": "一般文法語・活用形の共有",
+      "reason": "出典のdidは直接疑問where did they go及び誤形did wentの説明に現れる。相手問はDidへの肯定短答であり、間接疑問の語順と短答という別の働きを問う。",
+      "source_context": {
+        "id": "C1-ENG-G3-F04-Q05",
+        "prompt": "「彼らが昨日どこへ行ったか教えてください」と依頼します。空所を選びなさい。\nPlease tell me (   ) yesterday.",
+        "choices": [
+          "where they went",
+          "where they did went",
+          "where did they go"
+        ],
+        "correct_answer": "where they went",
+        "explanation": "間接疑問ではwhereの後をthey wentの語順にし、過去の行先を表す。where did they goは直接疑問の語順で、tell meの後の節にはそのまま置かない。didの後には原形が必要で、did wentという組合せにはしない。過去の間接疑問は、疑問詞と主語と過去形の順で確かめよう。"
+      },
+      "target_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did",
+          "explanation": "Didでたずねた過去の一般動詞の文にはYes, I didと応答する。doでは現在の一般動詞への応答になり、昨日をたずねるDidに合わない。wasはbe動詞の過去形であり、このDid you goへの短い応答には使わない。疑問文の助動詞と短い応答の形を対応させよう。"
+        }
+      ],
+      "specific_year_value_or_item_conclusion_disclosed": false,
+      "remaining_note": "同じ語・規則を解説から学び、他問に転用できる余地はある。授業用の共通知識の反復と、評価時に解説を見られる構成の影響は区別が必要。",
+      "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+    }
+  ],
+  "near_duplicate_reviews": [
+    {
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q02",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "観察は対象を詳しく見る行為、推測は既知から未知を考える行為。解説中に隣接概念の比較はあるが、判別する語義は異なる。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "choices": [
+            "対象の様子を注意して詳しく見ること",
+            "対象の様子を手掛かりから想像すること",
+            "対象の様子を望む形に作り変えること"
+          ],
+          "correct_answer": "対象の様子を注意して詳しく見ること",
+          "explanation": "「観察する」は、対象の様子や変化を注意深く見ることを表す。手掛かりから想像するのは、見た事実から考えを導くことであり、詳しく見る行為とは異なる。望む形に作り変えるのは対象への働き掛けであり、様子を確かめる行為とは異なる。次は、実際に見たことと、見たことから考えたことを分けて記録しよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "choices": [
+            "分かっている事柄を紙面から書き写すこと",
+            "分かっている事柄を順序に従って読み上げること",
+            "分かっている事柄を基に未知の事柄を考えること"
+          ],
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること",
+          "explanation": "「推測する」は、手掛かりとなる事実から、まだ分からない事柄を考えることを表す。順序に従って読み上げる行為は、未知の事柄を考えることを含まない。書き写す行為は、与えられた内容を別の場所に移すことである。次は、考えの手掛かりにした事実を一つ挙げよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q03",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "観察は詳しく見る行為、要約は要点を短くまとめる行為。対象・操作が異なる。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "choices": [
+            "対象の様子を注意して詳しく見ること",
+            "対象の様子を手掛かりから想像すること",
+            "対象の様子を望む形に作り変えること"
+          ],
+          "correct_answer": "対象の様子を注意して詳しく見ること",
+          "explanation": "「観察する」は、対象の様子や変化を注意深く見ることを表す。手掛かりから想像するのは、見た事実から考えを導くことであり、詳しく見る行為とは異なる。望む形に作り変えるのは対象への働き掛けであり、様子を確かめる行為とは異なる。次は、実際に見たことと、見たことから考えたことを分けて記録しよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "choices": [
+            "話や文章の順序を逆にして並べること",
+            "話や文章の表現を別の言語に移すこと",
+            "話や文章の大事な点を短くまとめること"
+          ],
+          "correct_answer": "話や文章の大事な点を短くまとめること",
+          "explanation": "「要約する」は、話や文章の要点を取り出して短くまとめることを表す。別の言語に移す行為は、内容を短くまとめることとは異なる。順序を逆に並べる行為には、大事な点を選ぶ意味が含まれない。次は、中心となる内容を落とさず短くできているか確かめよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q04",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "観察は様子を確かめる行為、分類は共通する特徴を基準に群に分ける行為。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "choices": [
+            "対象の様子を注意して詳しく見ること",
+            "対象の様子を手掛かりから想像すること",
+            "対象の様子を望む形に作り変えること"
+          ],
+          "correct_answer": "対象の様子を注意して詳しく見ること",
+          "explanation": "「観察する」は、対象の様子や変化を注意深く見ることを表す。手掛かりから想像するのは、見た事実から考えを導くことであり、詳しく見る行為とは異なる。望む形に作り変えるのは対象への働き掛けであり、様子を確かめる行為とは異なる。次は、実際に見たことと、見たことから考えたことを分けて記録しよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "choices": [
+            "共通する特徴を基準に幾つかの群に分けること",
+            "使う予定のない品を一つずつ処分すること",
+            "ばらばらの順番をくじで一つの列に決めること"
+          ],
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること",
+          "explanation": "「分類する」は、共通する性質などを基準にして物事を幾つかの群に分けることを表す。くじで順番を決める行為は、特徴を基準に群を作ることではない。品を処分する行為は、種類ごとに分けることを意味しない。次は、何を基準に分けたのかを言葉にしよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "観察は対象を見る行為、比較は複数の物事の共通点・相違点を調べる行為。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "choices": [
+            "対象の様子を注意して詳しく見ること",
+            "対象の様子を手掛かりから想像すること",
+            "対象の様子を望む形に作り変えること"
+          ],
+          "correct_answer": "対象の様子を注意して詳しく見ること",
+          "explanation": "「観察する」は、対象の様子や変化を注意深く見ることを表す。手掛かりから想像するのは、見た事実から考えを導くことであり、詳しく見る行為とは異なる。望む形に作り変えるのは対象への働き掛けであり、様子を確かめる行為とは異なる。次は、実際に見たことと、見たことから考えたことを分けて記録しよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "choices": [
+            "物事を照らし合わせて共通点や相違点を調べること",
+            "物事のうち気に入ったものを理由なく選び取ること",
+            "物事の名称を覚えた順に繰り返して読み上げること"
+          ],
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること",
+          "explanation": "「比較する」は、複数の物事を照らし合わせ、同じ点や異なる点を調べることを表す。理由なく一つを選ぶ行為には、共通点や相違点を調べる意味が含まれない。名称を繰り返し読む行為には、物事どうしを照らし合わせる意味が含まれない。次は、比べる観点をそろえて共通点と相違点を書こう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q02",
+      "b": "C1-JPN-G1-F01-Q03",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "推測は未知を導く行為、要約は与えられた話・文章の要点を短くまとめる行為。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "choices": [
+            "分かっている事柄を紙面から書き写すこと",
+            "分かっている事柄を順序に従って読み上げること",
+            "分かっている事柄を基に未知の事柄を考えること"
+          ],
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること",
+          "explanation": "「推測する」は、手掛かりとなる事実から、まだ分からない事柄を考えることを表す。順序に従って読み上げる行為は、未知の事柄を考えることを含まない。書き写す行為は、与えられた内容を別の場所に移すことである。次は、考えの手掛かりにした事実を一つ挙げよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "choices": [
+            "話や文章の順序を逆にして並べること",
+            "話や文章の表現を別の言語に移すこと",
+            "話や文章の大事な点を短くまとめること"
+          ],
+          "correct_answer": "話や文章の大事な点を短くまとめること",
+          "explanation": "「要約する」は、話や文章の要点を取り出して短くまとめることを表す。別の言語に移す行為は、内容を短くまとめることとは異なる。順序を逆に並べる行為には、大事な点を選ぶ意味が含まれない。次は、中心となる内容を落とさず短くできているか確かめよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q02",
+      "b": "C1-JPN-G1-F01-Q04",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "推測は既知から未知を考える行為、分類は特徴を基準に群に分ける行為。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "choices": [
+            "分かっている事柄を紙面から書き写すこと",
+            "分かっている事柄を順序に従って読み上げること",
+            "分かっている事柄を基に未知の事柄を考えること"
+          ],
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること",
+          "explanation": "「推測する」は、手掛かりとなる事実から、まだ分からない事柄を考えることを表す。順序に従って読み上げる行為は、未知の事柄を考えることを含まない。書き写す行為は、与えられた内容を別の場所に移すことである。次は、考えの手掛かりにした事実を一つ挙げよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "choices": [
+            "共通する特徴を基準に幾つかの群に分けること",
+            "使う予定のない品を一つずつ処分すること",
+            "ばらばらの順番をくじで一つの列に決めること"
+          ],
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること",
+          "explanation": "「分類する」は、共通する性質などを基準にして物事を幾つかの群に分けることを表す。くじで順番を決める行為は、特徴を基準に群を作ることではない。品を処分する行為は、種類ごとに分けることを意味しない。次は、何を基準に分けたのかを言葉にしよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q02",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "推測は未知の事柄を考える行為、比較は複数の物事の同異を調べる行為。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "choices": [
+            "分かっている事柄を紙面から書き写すこと",
+            "分かっている事柄を順序に従って読み上げること",
+            "分かっている事柄を基に未知の事柄を考えること"
+          ],
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること",
+          "explanation": "「推測する」は、手掛かりとなる事実から、まだ分からない事柄を考えることを表す。順序に従って読み上げる行為は、未知の事柄を考えることを含まない。書き写す行為は、与えられた内容を別の場所に移すことである。次は、考えの手掛かりにした事実を一つ挙げよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "choices": [
+            "物事を照らし合わせて共通点や相違点を調べること",
+            "物事のうち気に入ったものを理由なく選び取ること",
+            "物事の名称を覚えた順に繰り返して読み上げること"
+          ],
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること",
+          "explanation": "「比較する」は、複数の物事を照らし合わせ、同じ点や異なる点を調べることを表す。理由なく一つを選ぶ行為には、共通点や相違点を調べる意味が含まれない。名称を繰り返し読む行為には、物事どうしを照らし合わせる意味が含まれない。次は、比べる観点をそろえて共通点と相違点を書こう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q03",
+      "b": "C1-JPN-G1-F01-Q04",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "要約は重要部分を選んで短くする行為、分類は共通特徴によって群に分ける行為。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "choices": [
+            "話や文章の順序を逆にして並べること",
+            "話や文章の表現を別の言語に移すこと",
+            "話や文章の大事な点を短くまとめること"
+          ],
+          "correct_answer": "話や文章の大事な点を短くまとめること",
+          "explanation": "「要約する」は、話や文章の要点を取り出して短くまとめることを表す。別の言語に移す行為は、内容を短くまとめることとは異なる。順序を逆に並べる行為には、大事な点を選ぶ意味が含まれない。次は、中心となる内容を落とさず短くできているか確かめよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "choices": [
+            "共通する特徴を基準に幾つかの群に分けること",
+            "使う予定のない品を一つずつ処分すること",
+            "ばらばらの順番をくじで一つの列に決めること"
+          ],
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること",
+          "explanation": "「分類する」は、共通する性質などを基準にして物事を幾つかの群に分けることを表す。くじで順番を決める行為は、特徴を基準に群を作ることではない。品を処分する行為は、種類ごとに分けることを意味しない。次は、何を基準に分けたのかを言葉にしよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q03",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "要約は要点の抽出と短縮、比較は共通点・相違点の調査。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "choices": [
+            "話や文章の順序を逆にして並べること",
+            "話や文章の表現を別の言語に移すこと",
+            "話や文章の大事な点を短くまとめること"
+          ],
+          "correct_answer": "話や文章の大事な点を短くまとめること",
+          "explanation": "「要約する」は、話や文章の要点を取り出して短くまとめることを表す。別の言語に移す行為は、内容を短くまとめることとは異なる。順序を逆に並べる行為には、大事な点を選ぶ意味が含まれない。次は、中心となる内容を落とさず短くできているか確かめよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "choices": [
+            "物事を照らし合わせて共通点や相違点を調べること",
+            "物事のうち気に入ったものを理由なく選び取ること",
+            "物事の名称を覚えた順に繰り返して読み上げること"
+          ],
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること",
+          "explanation": "「比較する」は、複数の物事を照らし合わせ、同じ点や異なる点を調べることを表す。理由なく一つを選ぶ行為には、共通点や相違点を調べる意味が含まれない。名称を繰り返し読む行為には、物事どうしを照らし合わせる意味が含まれない。次は、比べる観点をそろえて共通点と相違点を書こう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G1-F01-Q04",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "分類は基準に沿った群分け、比較は同異の調査。関連する作業でも語義は異なる。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "choices": [
+            "共通する特徴を基準に幾つかの群に分けること",
+            "使う予定のない品を一つずつ処分すること",
+            "ばらばらの順番をくじで一つの列に決めること"
+          ],
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること",
+          "explanation": "「分類する」は、共通する性質などを基準にして物事を幾つかの群に分けることを表す。くじで順番を決める行為は、特徴を基準に群を作ることではない。品を処分する行為は、種類ごとに分けることを意味しない。次は、何を基準に分けたのかを言葉にしよう。"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "choices": [
+            "物事を照らし合わせて共通点や相違点を調べること",
+            "物事のうち気に入ったものを理由なく選び取ること",
+            "物事の名称を覚えた順に繰り返して読み上げること"
+          ],
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること",
+          "explanation": "「比較する」は、複数の物事を照らし合わせ、同じ点や異なる点を調べることを表す。理由なく一つを選ぶ行為には、共通点や相違点を調べる意味が含まれない。名称を繰り返し読む行為には、物事どうしを照らし合わせる意味が含まれない。次は、比べる観点をそろえて共通点と相違点を書こう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G3-F01-Q01",
+      "b": "C1-JPN-G3-F01-Q03",
+      "jaccard_3gram": 0.72727,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "相対的は他との関係・比較で定まる性質、普遍的は広く多くに共通して成り立つ性質。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G3-F01-Q01",
+          "prompt": "「相対的」の意味として適切なものはどれか。",
+          "choices": [
+            "他との関係や比較によって定まるという性質をもつこと",
+            "他との関係や比較を避けて判断を延ばすという性質をもつこと",
+            "他との関係や比較を離れて成り立つという性質をもつこと"
+          ],
+          "correct_answer": "他との関係や比較によって定まるという性質をもつこと",
+          "explanation": "「相対的」は、他との関係や比較の上で定まる性質を表す。他との比較を離れて成り立つという説明は、関係の中で定まる相対的とは異なる。判断を延ばすという説明は決定の時期のことで、他との比較で定まる意味ではない。次は、何と比べたときの判断なのかを明らかにしよう。"
+        },
+        {
+          "id": "C1-JPN-G3-F01-Q03",
+          "prompt": "「普遍的」の意味として適切なものはどれか。",
+          "choices": [
+            "ある時点から別の時点へ急に変わるという性質をもつこと",
+            "限られた一つの場面に特有に現れるという性質をもつこと",
+            "広く多くの物事に共通して成り立つという性質をもつこと"
+          ],
+          "correct_answer": "広く多くの物事に共通して成り立つという性質をもつこと",
+          "explanation": "「普遍的」は、広い範囲の多くの物事に共通して当てはまる性質を表す。一つの限られた場面に特有という説明は、広い範囲に共通するという意味と異なる。時点の間で急に変わるという説明は変化の仕方であり、広く当てはまる性質を表さない。次は、その考えが異なる場所や場面でも当てはまるか検討しよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G3-F01-Q01",
+      "b": "C1-JPN-G3-F01-Q04",
+      "jaccard_3gram": 0.72727,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "相対的は関係・比較に依存する性質、暫定的は正式決定まで仮に定める性質。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G3-F01-Q01",
+          "prompt": "「相対的」の意味として適切なものはどれか。",
+          "choices": [
+            "他との関係や比較によって定まるという性質をもつこと",
+            "他との関係や比較を避けて判断を延ばすという性質をもつこと",
+            "他との関係や比較を離れて成り立つという性質をもつこと"
+          ],
+          "correct_answer": "他との関係や比較によって定まるという性質をもつこと",
+          "explanation": "「相対的」は、他との関係や比較の上で定まる性質を表す。他との比較を離れて成り立つという説明は、関係の中で定まる相対的とは異なる。判断を延ばすという説明は決定の時期のことで、他との比較で定まる意味ではない。次は、何と比べたときの判断なのかを明らかにしよう。"
+        },
+        {
+          "id": "C1-JPN-G3-F01-Q04",
+          "prompt": "「暫定的」の意味として適切なものはどれか。",
+          "choices": [
+            "正式に決まるまで仮に定めておくという性質をもつこと",
+            "正式に決まったことを外部に知らせるという性質をもつこと",
+            "正式に決める権限を他者に渡すという性質をもつこと"
+          ],
+          "correct_answer": "正式に決まるまで仮に定めておくという性質をもつこと",
+          "explanation": "「暫定的」は、正式な決定に至るまで仮に定めておく性質を表す。決定内容を外部に知らせる説明は情報の伝え方で、仮に定めるという意味ではない。決定権限を渡す説明は決める主体の変更で、正式決定まで仮に定める意味ではない。次は、正式な決定なのか、当面の仮の決定なのかを確かめよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "a": "C1-JPN-G3-F01-Q03",
+      "b": "C1-JPN-G3-F01-Q04",
+      "jaccard_3gram": 0.72727,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "different_targets_in_repeated_question_template",
+      "classification_ja": "異なる語義を問う文型反復ドリル",
+      "reason": "普遍的は適用範囲の広さ、暫定的は決定の仮の位置付け。判断軸が異なる。",
+      "same_fact_reverse_lookup": false,
+      "same_meaning_question": false,
+      "contexts": [
+        {
+          "id": "C1-JPN-G3-F01-Q03",
+          "prompt": "「普遍的」の意味として適切なものはどれか。",
+          "choices": [
+            "ある時点から別の時点へ急に変わるという性質をもつこと",
+            "限られた一つの場面に特有に現れるという性質をもつこと",
+            "広く多くの物事に共通して成り立つという性質をもつこと"
+          ],
+          "correct_answer": "広く多くの物事に共通して成り立つという性質をもつこと",
+          "explanation": "「普遍的」は、広い範囲の多くの物事に共通して当てはまる性質を表す。一つの限られた場面に特有という説明は、広い範囲に共通するという意味と異なる。時点の間で急に変わるという説明は変化の仕方であり、広く当てはまる性質を表さない。次は、その考えが異なる場所や場面でも当てはまるか検討しよう。"
+        },
+        {
+          "id": "C1-JPN-G3-F01-Q04",
+          "prompt": "「暫定的」の意味として適切なものはどれか。",
+          "choices": [
+            "正式に決まるまで仮に定めておくという性質をもつこと",
+            "正式に決まったことを外部に知らせるという性質をもつこと",
+            "正式に決める権限を他者に渡すという性質をもつこと"
+          ],
+          "correct_answer": "正式に決まるまで仮に定めておくという性質をもつこと",
+          "explanation": "「暫定的」は、正式な決定に至るまで仮に定めておく性質を表す。決定内容を外部に知らせる説明は情報の伝え方で、仮に定めるという意味ではない。決定権限を渡す説明は決める主体の変更で、正式決定まで仮に定める意味ではない。次は、正式な決定なのか、当面の仮の決定なのかを確かめよう。"
+        }
+      ],
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    }
+  ],
+  "old_definition_reviews": [
+    {
+      "id": "C1-MAT-G1-F04-Q01",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "historical_self_audit_only",
+      "classification_ja": "自己点検履歴欄のみ",
+      "old_text_present_in_student_fields": [],
+      "old_text_present_in_history_fields": [
+        "self_audit.f"
+      ],
+      "revoked_phrase": "二つの三角柱で直方体",
+      "revoked_phrase_present_in_student_fields": false,
+      "reason": "候補old_textは自己点検fの文頭として残る。続く文が初稿の確認方法を撤回した履歴である。生徒用の設問は三角形の底辺・高さと底面間垂直距離、解説は三角形と同底辺・高さの長方形との面積比較を述べる。",
+      "student_context": {
+        "prompt": "三角柱の底面の三角形は、底辺が6 cm、その底辺に垂直な高さが4 cmである。平行な二つの底面の間の垂直な距離は7 cmである。この三角柱の体積はどれか。",
+        "choices": [
+          "84 cm³",
+          "12 cm³",
+          "168 cm³"
+        ],
+        "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+      },
+      "self_audit_f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "limitation": "候補の所在確認であり、全履歴の数学的正しさや全旧記述の網羅検査ではない。",
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "id": "C1-MAT-G1-F04-Q02",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "historical_self_audit_only",
+      "classification_ja": "自己点検履歴欄のみ",
+      "old_text_present_in_student_fields": [],
+      "old_text_present_in_history_fields": [
+        "self_audit.f"
+      ],
+      "revoked_phrase": "二つの三角柱で直方体",
+      "revoked_phrase_present_in_student_fields": false,
+      "reason": "候補old_textは自己点検fの文頭として残る。続く文が初稿の確認方法を撤回した履歴である。生徒用の設問は三角形の底辺・高さと底面間垂直距離、解説は三角形と同底辺・高さの長方形との面積比較を述べる。",
+      "student_context": {
+        "prompt": "三角柱の底面の三角形は、底辺が8 cm、その底辺に垂直な高さが5 cmである。平行な二つの底面の間の垂直な距離は6 cmである。この三角柱の体積はどれか。",
+        "choices": [
+          "120 cm³",
+          "20 cm³",
+          "240 cm³"
+        ],
+        "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+      },
+      "self_audit_f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "limitation": "候補の所在確認であり、全履歴の数学的正しさや全旧記述の網羅検査ではない。",
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "id": "C1-MAT-G1-F04-Q03",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "historical_self_audit_only",
+      "classification_ja": "自己点検履歴欄のみ",
+      "old_text_present_in_student_fields": [],
+      "old_text_present_in_history_fields": [
+        "self_audit.f"
+      ],
+      "revoked_phrase": "二つの三角柱で直方体",
+      "revoked_phrase_present_in_student_fields": false,
+      "reason": "候補old_textは自己点検fの文頭として残る。続く文が初稿の確認方法を撤回した履歴である。生徒用の設問は三角形の底辺・高さと底面間垂直距離、解説は三角形と同底辺・高さの長方形との面積比較を述べる。",
+      "student_context": {
+        "prompt": "三角柱の底面の三角形は、底辺が7 cm、その底辺に垂直な高さが6 cmである。平行な二つの底面の間の垂直な距離は9 cmである。この三角柱の体積はどれか。",
+        "choices": [
+          "21 cm³",
+          "189 cm³",
+          "378 cm³"
+        ],
+        "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+      },
+      "self_audit_f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "limitation": "候補の所在確認であり、全履歴の数学的正しさや全旧記述の網羅検査ではない。",
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "id": "C1-MAT-G1-F04-Q04",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "historical_self_audit_only",
+      "classification_ja": "自己点検履歴欄のみ",
+      "old_text_present_in_student_fields": [],
+      "old_text_present_in_history_fields": [
+        "self_audit.f"
+      ],
+      "revoked_phrase": "二つの三角柱で直方体",
+      "revoked_phrase_present_in_student_fields": false,
+      "reason": "候補old_textは自己点検fの文頭として残る。続く文が初稿の確認方法を撤回した履歴である。生徒用の設問は三角形の底辺・高さと底面間垂直距離、解説は三角形と同底辺・高さの長方形との面積比較を述べる。",
+      "student_context": {
+        "prompt": "三角柱の底面の三角形は、底辺が9 cm、その底辺に垂直な高さが4 cmである。平行な二つの底面の間の垂直な距離は8 cmである。この三角柱の体積はどれか。",
+        "choices": [
+          "288 cm³",
+          "18 cm³",
+          "144 cm³"
+        ],
+        "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+      },
+      "self_audit_f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "limitation": "候補の所在確認であり、全履歴の数学的正しさや全旧記述の網羅検査ではない。",
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    },
+    {
+      "id": "C1-MAT-G1-F04-Q05",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "historical_self_audit_only",
+      "classification_ja": "自己点検履歴欄のみ",
+      "old_text_present_in_student_fields": [],
+      "old_text_present_in_history_fields": [
+        "self_audit.f"
+      ],
+      "revoked_phrase": "二つの三角柱で直方体",
+      "revoked_phrase_present_in_student_fields": false,
+      "reason": "候補old_textは自己点検fの文頭として残る。続く文が初稿の確認方法を撤回した履歴である。生徒用の設問は三角形の底辺・高さと底面間垂直距離、解説は三角形と同底辺・高さの長方形との面積比較を述べる。",
+      "student_context": {
+        "prompt": "三角柱の底面の三角形は、底辺が10 cm、その底辺に垂直な高さが7 cmである。平行な二つの底面の間の垂直な距離は5 cmである。この三角柱の体積はどれか。",
+        "choices": [
+          "175 cm³",
+          "350 cm³",
+          "35 cm³"
+        ],
+        "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+      },
+      "self_audit_f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "limitation": "候補の所在確認であり、全履歴の数学的正しさや全旧記述の網羅検査ではない。",
+      "version_scope": "initial_snapshot_only; final_regeneration_unchecked"
+    }
+  ],
+  "form_length_review": {
+    "id": "C1-ENG-G3-F01-Q02",
+    "prompt": "「昨日、この鍵を見つけました」と、終わった過去の出来事を伝えます。標準的な英文の空所を選びなさい。\nI (   ) this key yesterday.",
+    "choices": [
+      "found",
+      "have found",
+      "have been finding"
+    ],
+    "correct_answer": "found",
+    "explanation": "yesterdayという終わった過去の時点での発見なので、過去形foundを使う。have foundという現在完了を、特定の過去の時点yesterdayとこの形で結びつけない。have been findingは現在まで続く動作の形で、一度の発見を昨日の出来事として述べる条件に合わない。特定の過去の時点を言っているか、現在までのつながりを言っているか確かめよう。",
+    "lengths_without_whitespace": [
+      5,
+      9,
+      15
+    ],
+    "correct_length_rank": "unique_shortest",
+    "machine_forms": [
+      "english_word",
+      "english_sentence",
+      "english_sentence"
+    ],
+    "form_review": {
+      "classification": "coarse_label_false_positive",
+      "reason": "found / have found / have been findingは、いずれもIとthis keyの間を埋める述語の動詞（句）。複語というだけで完結した英文にはならないため、単語対文という型の差は粗い機械分類による。"
+    },
+    "length_review": {
+      "classification": "concern_remains",
+      "reason": "空白除外の長さは5/9/15で、最長/最短は3.0。正答foundだけが唯一最短であり、長さ帯の偏りは実在する。文法上の対比に由来することは偏り自体を解消しない。",
+      "next_action": "英語修正担当へ懸念を伝達。修正後の選択肢と長さを再生成物で再確認する。"
+    },
+    "content_note": "yesterdayと単発の発見を指定している点から、初期版の正答foundの文法上の根拠は読める。この所見だけで単一正答性や学年適合を独立に監査した扱いにはしない。",
+    "version_scope": "initial_snapshot_only; final_english_revision_unchecked"
+  },
+  "counterexamples_to_automatic_flag_interpretation": [
+    {
+      "candidate_numbers": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "example": "havetoという正規化文字列はdid not have toにも含まれる。不要を述べる文から肯定の義務という他問の答えがそのまま漏れたとは読めない。"
+    },
+    {
+      "candidate_numbers": [
+        20,
+        21,
+        22
+      ],
+      "example": "forは目的のfor borrow等を退ける説明にも、期間for three yearsの正答にも現れ、文字列一致だけでは用法が一致しない。"
+    },
+    {
+      "ids": [
+        "C1-JPN-G1-F01-Q01",
+        "C1-JPN-G1-F01-Q02"
+      ],
+      "example": "共通する「意味として適切なものはどれか」という文型で3gramは高いが、観察と推測は直接見る行為と未知を考える行為に分かれる。"
+    },
+    {
+      "id": "C1-ENG-G3-F01-Q02",
+      "example": "型ラベルのword/sentence差は述語句の語数差だが、長さ5/9/15という偏りは別に実在するため、機械候補を一括して無害とは処理できない。"
+    }
+  ],
+  "limits": [
+    "英語・社会は別工程の修正が進行中。最終修正原稿の再生成物と照合しておらず、初期版との差がある箇所の最終判定は未確認。英語28候補と表面型・長さの1問の所見を最終版へ自動転用しない。",
+    "候補外を含む300問の意味重複・漏れ・内容品質は全数文脈審査していない。153件のnumeric_drill近似ペアはこの担当では実読対象外。",
+    "この28件には一般規則の再利用があり、解説の提示順やテストで解説を閲覧できる条件により他問が解きやすくなる可能性は残る。表示順・出題制御は確認していない。",
+    "機械の初期machine_gateはFAILでhidden-answer solve不足を記録。本報告はその不足を埋めるものではなく、公開・凍結・Claude監査合格の判定ではない。"
+  ]
+}

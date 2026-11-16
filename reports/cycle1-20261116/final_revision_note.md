@@ -1,0 +1,10 @@
+# 最終編集と再確認の対応
+
+作者報告の原稿ハッシュは各担当の作業終了時点を記す。以後の編集・実際の前後値はauthor_changes各教科およびfinal_editor_changes.json、正本はfinal/questions.jsonを参照する。
+最終正本SHA256: 736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b
+
+修正後の再解答はreblind_japanese_results.json（6問）、reblind_final_results.json（7問）、reblind_last_two_results.json（2問）、reblind_semantic_results.json（1問）に記録。旧入力の問題を最終版の確認済みに置換せず、最終blind_{subject}.jsonへ現在の問題と内容ハッシュが一致する解答だけを統合した。
+初回300問＋再解答16件という読書事象であり、問題IDの数は300。重ねて解いたIDを新規問題数に加算しない。
+入力ハッシュはid/prompt/全choices（順序によらないソート）をcanonical JSONにしたSHA256で、制作側が実際の盲検入力から付記した。実施来歴そのものを暗号学的に証明するものではない。
+最新の文脈候補確認はfinal_heuristic_context_recheck.json/md（最終版で50ID実読）。それより前のheuristic報告は各スナップショットに限定し、新版の内容合格には流用しない。
+全記録はChatGPT制作担当の自己点検。Claude内容監査は0問。

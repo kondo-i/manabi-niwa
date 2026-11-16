@@ -1,0 +1,1649 @@
+{
+  "review_type": "ChatGPT制作者内の最終候補文脈確認（Claude監査ではない）",
+  "created_at_utc": "2026-11-16T12:20:48.773840+00:00",
+  "fresh_read_basis": "指定の最終正本と指定の最終機械出力を新規に読み、前段スナップショットの判定を継承せずに分類した。",
+  "question_source": "/workspace/manabi-niwa/data/cycle1-20261116/final/questions.json",
+  "question_sha256": "0ea0e20dad606620a3553c32a4e5ccad35ab95af501231af376bdaea6c616255",
+  "input_files": [
+    {
+      "path": "/workspace/manabi-niwa/data/cycle1-20261116/final/questions.json",
+      "sha256": "0ea0e20dad606620a3553c32a4e5ccad35ab95af501231af376bdaea6c616255"
+    },
+    {
+      "path": "/tmp/manabi-cycle1-verify-qv051z9g/answer_leak_candidates.json",
+      "sha256": "0874da87a29dde1afe922ab47412a0d9045d08b728a81458ad005a24dfaaca7d"
+    },
+    {
+      "path": "/tmp/manabi-cycle1-verify-qv051z9g/near_duplicates.json",
+      "sha256": "40c7fec1d6f7c801a4a5d61e899e2a212a0629f6833e4b5a56268ef097b4cd57"
+    },
+    {
+      "path": "/tmp/manabi-cycle1-verify-qv051z9g/old_definition_candidates.json",
+      "sha256": "f870df7169ebb593ecd266a5b18a2dcbbce445aa3273c43f90bfe7983800990a"
+    },
+    {
+      "path": "/tmp/manabi-cycle1-verify-qv051z9g/machine_results.json",
+      "sha256": "b760b4ba0956804a1fd2c5f9386c16869f2652a32d1191452ed9bad73d73acbf"
+    }
+  ],
+  "counts": {
+    "canonical_questions": 300,
+    "leak_candidates_reviewed": 31,
+    "leak_source_and_target_unique_ids_read": 37,
+    "near_pairs_total_machine": 166,
+    "near_pairs_declared_numeric_machine": 153,
+    "non_numeric_near_pairs_reviewed": 13,
+    "old_definition_candidates_reviewed": 6,
+    "unique_question_ids_read": 51
+  },
+  "read_coverage": {
+    "unique_question_ids": [
+      "C1-ENG-G1-F03-Q01",
+      "C1-ENG-G1-F03-Q02",
+      "C1-ENG-G1-F03-Q03",
+      "C1-ENG-G1-F03-Q04",
+      "C1-ENG-G1-F04-Q03",
+      "C1-ENG-G2-F01-Q01",
+      "C1-ENG-G2-F01-Q02",
+      "C1-ENG-G2-F01-Q03",
+      "C1-ENG-G2-F01-Q04",
+      "C1-ENG-G2-F01-Q05",
+      "C1-ENG-G2-F02-Q01",
+      "C1-ENG-G2-F02-Q02",
+      "C1-ENG-G2-F02-Q03",
+      "C1-ENG-G2-F02-Q04",
+      "C1-ENG-G2-F02-Q05",
+      "C1-ENG-G2-F03-Q01",
+      "C1-ENG-G2-F03-Q03",
+      "C1-ENG-G2-F03-Q05",
+      "C1-ENG-G3-F01-Q01",
+      "C1-ENG-G3-F02-Q01",
+      "C1-ENG-G3-F02-Q02",
+      "C1-ENG-G3-F02-Q03",
+      "C1-ENG-G3-F03-Q01",
+      "C1-ENG-G3-F03-Q02",
+      "C1-ENG-G3-F03-Q03",
+      "C1-ENG-G3-F03-Q04",
+      "C1-ENG-G3-F03-Q05",
+      "C1-ENG-G3-F04-Q05",
+      "C1-JPN-G1-F01-Q01",
+      "C1-JPN-G1-F01-Q02",
+      "C1-JPN-G1-F01-Q03",
+      "C1-JPN-G1-F01-Q04",
+      "C1-JPN-G1-F01-Q05",
+      "C1-JPN-G2-F04-Q05",
+      "C1-JPN-G3-F01-Q01",
+      "C1-JPN-G3-F01-Q03",
+      "C1-JPN-G3-F01-Q04",
+      "C1-MAT-G1-F04-Q01",
+      "C1-MAT-G1-F04-Q02",
+      "C1-MAT-G1-F04-Q03",
+      "C1-MAT-G1-F04-Q04",
+      "C1-MAT-G1-F04-Q05",
+      "C1-MAT-G2-F01-Q01",
+      "C1-MAT-G2-F02-Q01",
+      "C1-MAT-G3-F01-Q01",
+      "C1-MAT-G3-F02-Q01",
+      "C1-SCI-G1-F01-Q01",
+      "C1-SCI-G1-F04-Q05",
+      "C1-SOC-G1-F01-Q01",
+      "C1-SOC-G1-F02-Q02",
+      "C1-SOC-G3-F04-Q02"
+    ],
+    "leak_unique_question_ids": [
+      "C1-ENG-G1-F03-Q01",
+      "C1-ENG-G1-F03-Q02",
+      "C1-ENG-G1-F03-Q03",
+      "C1-ENG-G1-F03-Q04",
+      "C1-ENG-G1-F04-Q03",
+      "C1-ENG-G2-F01-Q01",
+      "C1-ENG-G2-F01-Q02",
+      "C1-ENG-G2-F01-Q03",
+      "C1-ENG-G2-F01-Q04",
+      "C1-ENG-G2-F01-Q05",
+      "C1-ENG-G2-F02-Q01",
+      "C1-ENG-G2-F02-Q02",
+      "C1-ENG-G2-F02-Q03",
+      "C1-ENG-G2-F02-Q04",
+      "C1-ENG-G2-F02-Q05",
+      "C1-ENG-G2-F03-Q01",
+      "C1-ENG-G2-F03-Q03",
+      "C1-ENG-G2-F03-Q05",
+      "C1-ENG-G3-F01-Q01",
+      "C1-ENG-G3-F02-Q01",
+      "C1-ENG-G3-F02-Q02",
+      "C1-ENG-G3-F02-Q03",
+      "C1-ENG-G3-F03-Q01",
+      "C1-ENG-G3-F03-Q02",
+      "C1-ENG-G3-F03-Q03",
+      "C1-ENG-G3-F03-Q04",
+      "C1-ENG-G3-F03-Q05",
+      "C1-ENG-G3-F04-Q05",
+      "C1-MAT-G2-F01-Q01",
+      "C1-MAT-G2-F02-Q01",
+      "C1-MAT-G3-F01-Q01",
+      "C1-MAT-G3-F02-Q01",
+      "C1-SCI-G1-F01-Q01",
+      "C1-SCI-G1-F04-Q05",
+      "C1-SOC-G1-F01-Q01",
+      "C1-SOC-G1-F02-Q02",
+      "C1-SOC-G3-F04-Q02"
+    ],
+    "near_and_old_unique_question_ids": [
+      "C1-JPN-G1-F01-Q01",
+      "C1-JPN-G1-F01-Q02",
+      "C1-JPN-G1-F01-Q03",
+      "C1-JPN-G1-F01-Q04",
+      "C1-JPN-G1-F01-Q05",
+      "C1-JPN-G2-F04-Q05",
+      "C1-JPN-G3-F01-Q01",
+      "C1-JPN-G3-F01-Q03",
+      "C1-JPN-G3-F01-Q04",
+      "C1-MAT-G1-F04-Q01",
+      "C1-MAT-G1-F04-Q02",
+      "C1-MAT-G1-F04-Q03",
+      "C1-MAT-G1-F04-Q04",
+      "C1-MAT-G1-F04-Q05"
+    ],
+    "fields_read_for_all_51": [
+      "prompt",
+      "choices",
+      "correct_answer",
+      "explanation"
+    ],
+    "additional_fields_read": {
+      "C1-JPN-G2-F04-Q05": [
+        "self_audit.e",
+        "self_audit.f"
+      ],
+      "C1-MAT-G1-F04-Q01..Q05": [
+        "self_audit.e",
+        "self_audit.f"
+      ]
+    },
+    "independent_confirmation": "近似・旧文14IDは別のChatGPT制作担当も同じ最終SHAから新規実読した。判定を統合する担当も51IDの生徒用本文と当該自己点検欄を実読した。"
+  },
+  "machine_output_context": {
+    "machine_gate": "PASS",
+    "scope": "Machine structure, exact arithmetic and recorded-check coverage only; no content approval or Claude verdict",
+    "question_sha256_matches": true,
+    "heuristic_warnings": [
+      {
+        "kind": "answer_leak_literal",
+        "candidate_count": 31,
+        "scope": "Needs recorded producer contextual review; not Claude verdict"
+      },
+      {
+        "kind": "old_definition",
+        "candidate_count": 6,
+        "scope": "Needs recorded producer contextual review; not Claude verdict"
+      }
+    ],
+    "audited_status_counts": {
+      "selected_pending": 142,
+      "not_submitted": 158,
+      "unaudited": 300,
+      "claude_reviewed": 0
+    },
+    "note": "machine_gateの構造・算術・記録充足の結果から内容承認へ拡張しない。"
+  },
+  "classification_summary": {
+    "answer_leak_classification_counts": {
+      "shared_inflection_spelling_distinct_grammar": 2,
+      "shared_general_grammar_rule": 8,
+      "shared_word_in_rejected_form": 1,
+      "negated_phrase_substring_general_rule": 6,
+      "same_form_meaning_reversal_overlap_risk": 1,
+      "phrase_component_distinct_function": 3,
+      "shared_preposition_distinct_construction": 3,
+      "shared_participle_distinct_task": 1,
+      "shared_relative_pronoun_distinct_function": 1,
+      "shared_relative_pronoun_distinct_task": 1,
+      "shared_relative_pronoun_rule_distinct_task": 1,
+      "numeric_coincidence_different_quantity_and_units": 3
+    },
+    "near_pair_classification_counts": {
+      "shared_prompt_template_distinct_target_meanings": 13
+    },
+    "old_definition_classification_counts": {
+      "current_explanation_summary_in_self_audit_with_subsequent_revision_history": 5,
+      "rejected_draft_history_original_change_field_not_current_location": 1
+    }
+  },
+  "answer_leak_reviews": [
+    {
+      "explanation_id": "C1-ENG-G1-F03-Q01",
+      "matched_text": "made",
+      "other_answer_ids": [
+        "C1-ENG-G3-F02-Q02"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-01",
+      "classification": "shared_inflection_spelling_distinct_grammar",
+      "reason": "makeの過去形madeを説明している。対象問はa bicycleを修飾する過去分詞madeで、同じ綴りでも過去の述語と受け身の後置修飾という別の文法判断。自転車・製造地という対象問固有の情報は引用していない。",
+      "source_explanation": "yesterdayで過去の出来事を表す肯定文なのでmakeの過去形madeを使う。makeは原形で、この過去の肯定文の述語には合わない。makesは現在の三人称単数の形で、昨日の出来事という条件に合わない。時を表す語句と、動詞の過去形を組にして確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F02-Q02",
+          "prompt": "「日本で作られた自転車」と言うときの空所を選びなさい。\na bicycle (   ) in Japan",
+          "choices": [
+            "made",
+            "making",
+            "makes"
+          ],
+          "correct_answer": "made"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G1-F03-Q02",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-02",
+      "classification": "shared_general_grammar_rule",
+      "reason": "Didの後に原形seeを置く規則の説明。対象問はDid you goへの肯定の短い応答didを問うため、疑問文内の助動詞という共通語だけでは短い応答の選択は示されない。",
+      "source_explanation": "過去の疑問文ではDidが過去を示すので、その後は原形seeになる。sawを使うとDidとともに動詞にも過去形を重ねてしまう。seenは過去分詞で、Didの後に置く原形にはならない。Didの後の動詞が原形になっているか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G1-F03-Q03",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-03",
+      "classification": "shared_general_grammar_rule",
+      "reason": "did notと原形watchの組を説明している。対象問のYes, I didという短い肯定応答とは構文上の役割が異なる。",
+      "source_explanation": "did notで過去の否定を表すとき、その後の動詞は原形watchになる。watchedではdidと動詞の両方に過去の形を重ねている。watchingはing形で、did notにそのまま続けられない。過去の否定文を作るdid notと原形の組を確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G1-F04-Q03",
+      "matched_text": "watch",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q03"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-04",
+      "classification": "shared_word_in_rejected_form",
+      "reason": "現在進行形の否定では原形watchをam notの後に置けないと退ける説明。対象問では過去否定did notの後にwatchを置くため、同一動詞でも要求される構文条件が異なる。",
+      "source_explanation": "今していない動作を現在進行形で表すのでam not watchingを使う。do notの後にwatchingを置いて現在進行形の否定文を作ることはできない。am notの後にはこの動作を表すing形が必要で、原形watchは置けない。進行形の否定語notがbe動詞の後にあるか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q03",
+          "prompt": "葵は昨夜その映画を見ませんでした。空所に入る語を選びなさい。\nAoi did not (   ) the movie last night.",
+          "choices": [
+            "watching",
+            "watch",
+            "watched"
+          ],
+          "correct_answer": "watch"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F01-Q01",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-05",
+      "classification": "shared_general_grammar_rule",
+      "reason": "禁止must notとの対比としてhave toは必要を表すと説明する。対象問は提出義務の補充で、英語表現の一般的な意味対比が共有される。",
+      "source_explanation": "must notはしてはいけないという禁止を表す。do not have toはする必要がないという意味で、禁止を表さない。have toはする必要があるという意味で、禁止とは逆になる。否定が禁止なのか必要の否定なのかを確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F01-Q02",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-06",
+      "classification": "negated_phrase_substring_general_rule",
+      "reason": "do not have toの意味を述べ、否定の対象としてhave toに言及する。対象問の肯定义務have toと、否定全体do not have toを同一の答え内容として扱わない。",
+      "source_explanation": "do not have toは必要がないことを表すので、鉛筆の持参を求めていない。禁止とは述べておらず、持参したらいけないという意味にはならない。have toを否定しているため、持参が必要という意味ではない。必要がないという表現と禁止の表現を並べて確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F01-Q03",
+      "matched_text": "mustnot",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-07",
+      "classification": "shared_general_grammar_rule",
+      "reason": "must wearの肯定义務とmust notの禁止を区別するための語句。対象問の博物館での禁止を引用しているのではなく、mustの肯定と否定の一般的な意味対比。",
+      "source_explanation": "安全の決まりを述べるmust wearは着用の義務を表す。mustを否定していないので、着用が不要という意味ではない。must notではないため、着用禁止という意味ではない。mustとmust notの違いを、規則の内容と合わせて確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q01",
+          "prompt": "博物館の決まりとして、「ここで走ってはいけません」と伝えます。空所に入る語句を選びなさい。\nYou (   ) run here.",
+          "choices": [
+            "do not have to",
+            "must not",
+            "have to"
+          ],
+          "correct_answer": "must not"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F01-Q04",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-08",
+      "classification": "same_form_meaning_reversal_overlap_risk",
+      "reason": "Q04はhave to cleanを「掃除しなければならない」と読む英語→意味、Q05は「提出する必要がある」からhave toを補う意味→英語。同じhave toと義務の対応を逆向きに問い、行為の文脈が異なっても核心の意味判断が重なる。固有の用紙・曜日を漏らす一致ではないが、独立した概念問題としての意味重複リスクは残る。",
+      "source_explanation": "have to cleanは掃除する必要があるという義務を表す。do not have toとは書いていないので、掃除の必要がないという意味ではない。掃除を禁止する表現ではなく、掃除を求める規則である。have toの肯定と否定で、必要の有無がどう変わるか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F01-Q05",
+      "matched_text": "mustnot",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-09",
+      "classification": "shared_general_grammar_rule",
+      "reason": "have toの義務に対する誤答must notを禁止として退ける。対象問は博物館の禁止で、一般的な禁止表現の共有として読む。",
+      "source_explanation": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q01",
+          "prompt": "博物館の決まりとして、「ここで走ってはいけません」と伝えます。空所に入る語句を選びなさい。\nYou (   ) run here.",
+          "choices": [
+            "do not have to",
+            "must not",
+            "have to"
+          ],
+          "correct_answer": "must not"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q01",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-10",
+      "classification": "phrase_component_distinct_function",
+      "reason": "did not have toという過去の不要表現の一部didが一致する。対象問はYes, I didという肯定応答であり、不要の意味からその短答は直接示されない。",
+      "source_explanation": "did not have toは過去に必要がなかったことを表す。走る能力がなかったという意味ではなく、能力の有無はこの文から分からない。禁止を表す形ではなく、走ってはいけなかったとは述べていない。必要・能力・禁止を分け、実際に走ったかも決めつけないようにしよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q01",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-11",
+      "classification": "negated_phrase_substring_general_rule",
+      "reason": "一致するhave toはdid not have to全体の一部で、解説の主張は必要がなかったこと。対象問の肯定义務have toと意味の極性が違う。",
+      "source_explanation": "did not have toは過去に必要がなかったことを表す。走る能力がなかったという意味ではなく、能力の有無はこの文から分からない。禁止を表す形ではなく、走ってはいけなかったとは述べていない。必要・能力・禁止を分け、実際に走ったかも決めつけないようにしよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q02",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-12",
+      "classification": "shared_general_grammar_rule",
+      "reason": "did not have toとbut she didを対比し、実際の調理を読む説明。対象問はDid you goへの短い応答。didの代用・時制という一般規則は転移するが、公園の問の固有解答参照ではない。",
+      "source_explanation": "did not have toが必要のなさを示し、but she didが実際には作ったことを示す。必要があったという内容はdid not have toと反する。but she didで調理をしたと述べているため、作らなかったとは読めない。必要の有無と実際の行動を、それぞれどの節が示すか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q02",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-13",
+      "classification": "negated_phrase_substring_general_rule",
+      "reason": "did not have toが不要を表すと述べる箇所にhave toが含まれる。対象問の肯定义務とはnotの有無で意味が異なる。",
+      "source_explanation": "did not have toが必要のなさを示し、but she didが実際には作ったことを示す。必要があったという内容はdid not have toと反する。but she didで調理をしたと述べているため、作らなかったとは読めない。必要の有無と実際の行動を、それぞれどの節が示すか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q03",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-14",
+      "classification": "phrase_component_distinct_function",
+      "reason": "did not have toが不要を表す一部のdidで、着用行動は不明と説明する。対象問の短い肯定応答とは課題が異なる。",
+      "source_explanation": "did not have toは着用が不要だったことを示すが、着用したかは述べていない。制服を着る必要がなかったことはdid not have toから分かる。その祭りが昨日の出来事であることはYesterdayから分かる。英文に明示された情報と、明示されていない行動を分けよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q03",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-15",
+      "classification": "negated_phrase_substring_general_rule",
+      "reason": "制服着用の不要を表すdid not have to内の文字列have to。対象問の提出義務に対する肯定表現の意味を、そのまま記した一致ではない。",
+      "source_explanation": "did not have toは着用が不要だったことを示すが、着用したかは述べていない。制服を着る必要がなかったことはdid not have toから分かる。その祭りが昨日の出来事であることはYesterdayから分かる。英文に明示された情報と、明示されていない行動を分けよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q04",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-16",
+      "classification": "phrase_component_distinct_function",
+      "reason": "did not have to helpという不要の構文内のdid。対象問の過去疑問への短い応答と異なり、実際の行動は不明という読解をしている。",
+      "source_explanation": "did not have to helpが表すのは、手伝う必要がなかったことである。手伝わなかった可能性はあるが、この英文では実際の行動を述べていない。手伝った可能性もあるが、この英文では実際の行動を述べていない。必要がなかったことだけで行動の有無を決めていないか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q04",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-17",
+      "classification": "negated_phrase_substring_general_rule",
+      "reason": "一致箇所はdid not have to helpで、手伝う必要がなかったという否定全体の説明。対象問の肯定の義務have toとは区別が必要。",
+      "source_explanation": "did not have to helpが表すのは、手伝う必要がなかったことである。手伝わなかった可能性はあるが、この英文では実際の行動を述べていない。手伝った可能性もあるが、この英文では実際の行動を述べていない。必要がなかったことだけで行動の有無を決めていないか確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q05",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-18",
+      "classification": "shared_general_grammar_rule",
+      "reason": "did not have to bringとdid not bringを区別する過去の否定の説明。対象問の肯定の短い返答に共通の助動詞didがあるが、昼食を実際に持参したかを決めないという別の読解条件。",
+      "source_explanation": "did not have to bringは過去に持参の必要がなかったことを表し、実行の有無を決めない。did not bringは実際に持ってこなかったと述べ、指定していない行動を断定する。could not bringは持ってくることができなかったという意味で、必要のなさとは異なる。過去の不要・不実行・不可能を表す文を区別しよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F02-Q05",
+      "matched_text": "haveto",
+      "other_answer_ids": [
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-19",
+      "classification": "negated_phrase_substring_general_rule",
+      "reason": "did not have to bringの不要表現にhave toが含まれる。対象問ではnotのない義務の表現を選ぶため、同じ部分文字列を同義とは扱わない。",
+      "source_explanation": "did not have to bringは過去に持参の必要がなかったことを表し、実行の有無を決めない。did not bringは実際に持ってこなかったと述べ、指定していない行動を断定する。could not bringは持ってくることができなかったという意味で、必要のなさとは異なる。過去の不要・不実行・不可能を表す文を区別しよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G2-F01-Q05",
+          "prompt": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+          "choices": [
+            "have to",
+            "do not have to",
+            "must not"
+          ],
+          "correct_answer": "have to"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F03-Q01",
+      "matched_text": "for",
+      "other_answer_ids": [
+        "C1-ENG-G3-F01-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-20",
+      "classification": "shared_preposition_distinct_construction",
+      "reason": "forの直後に原形borrowを置けないと、目的のto不定詞との誤用対比を説明する。対象問は現在完了の継続期間three yearsの前のforで、後続要素と役割が異なる。",
+      "source_explanation": "行った目的を表すにはtoの後に動詞の原形borrowを置く。forの後に動詞の原形borrowをそのまま置くことはできない。目的を表すto不定詞のtoの後は原形であり、borrowingは置かない。どこへ行ったかと何のために行ったかを分けて確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F01-Q01",
+          "prompt": "今もこの町に住んでいます。「三年間ずっと住んでいる」と伝える空所を選びなさい。\nI have lived in this town (   ) three years.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ],
+          "correct_answer": "for"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F03-Q03",
+      "matched_text": "for",
+      "other_answer_ids": [
+        "C1-ENG-G3-F01-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-21",
+      "classification": "shared_preposition_distinct_construction",
+      "reason": "目的句としてfor catchを退ける説明。対象問はfor three yearsという期間表現で、for一般を誤りとしているのではない。",
+      "source_explanation": "早起きした目的を表すのでtoに原形catchを続ける。目的のto不定詞ではtoの後をcatchingにはしない。forの後に原形catchをそのまま置いて目的の句にはできない。目的を表すtoと動詞の原形の組を声に出して確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F01-Q01",
+          "prompt": "今もこの町に住んでいます。「三年間ずっと住んでいる」と伝える空所を選びなさい。\nI have lived in this town (   ) three years.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ],
+          "correct_answer": "for"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G2-F03-Q05",
+      "matched_text": "for",
+      "other_answer_ids": [
+        "C1-ENG-G3-F01-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-22",
+      "classification": "shared_preposition_distinct_construction",
+      "reason": "目的を表すfor makeという誤用を退ける。対象問のforはthree yearsという期間の長さを導くため、文法条件が別。",
+      "source_explanation": "箱が必要な目的をto make a toyというtoと原形の組で表せる。to makingは、この目的を表すto不定詞の形ではない。forの直後に原形makeを置いてこの目的を表すことはできない。必要な物とその使い道を伝えるto不定詞を確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F01-Q01",
+          "prompt": "今もこの町に住んでいます。「三年間ずっと住んでいる」と伝える空所を選びなさい。\nI have lived in this town (   ) three years.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ],
+          "correct_answer": "for"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G3-F02-Q02",
+      "matched_text": "made",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-23",
+      "classification": "shared_inflection_spelling_distinct_grammar",
+      "reason": "自転車を後置修飾する過去分詞madeの説明。対象問はyesterdayに対応するmakeの過去形で、同じ綴りの活用知識は共有するが、過去分詞修飾と過去述語を同じ設問とは扱わない。",
+      "source_explanation": "自転車は作られる対象なので、過去分詞madeを後ろに置いて説明する。makingでは自転車が作る側となり、指定の受け身の関係に合わない。makesは現在の動詞の形で、この後置修飾の過去分詞にはならない。物が作るのか、物が作られるのかという関係を確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q01",
+          "prompt": "「昨日、父は昼食を作りました」と伝えます。空所に入る語を選びなさい。\nMy father (   ) lunch yesterday.",
+          "choices": [
+            "made",
+            "makes",
+            "make"
+          ],
+          "correct_answer": "made"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G3-F02-Q03",
+      "matched_text": "written",
+      "other_answer_ids": [
+        "C1-ENG-G3-F02-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-24",
+      "classification": "shared_participle_distinct_task",
+      "reason": "written by YumiがThe storyを説明すると読むためにwrittenに言及する。対象問はa letterを受け身で後置修飾する過去分詞の形の補充。一般的な過去分詞句の例示は共有するが、書かれた対象の読解と形の選択は異なる。",
+      "source_explanation": "written by YumiがThe storyを説明しているので、夕美が書いたのはその物語である。書き手は夕美自身であり、夕美が書き手という人を執筆したのではない。読者という語は原文になく、夕美が読者を書いたことも述べていない。過去分詞句のすぐ前の名詞と、byの後の動作主を確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F02-Q01",
+          "prompt": "「英語で書かれた手紙」というまとまりを作ります。空所を選びなさい。\na letter (   ) in English",
+          "choices": [
+            "wrote",
+            "written",
+            "writing"
+          ],
+          "correct_answer": "written"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G3-F03-Q02",
+      "matched_text": "that",
+      "other_answer_ids": [
+        "C1-ENG-G3-F03-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-25",
+      "classification": "shared_relative_pronoun_distinct_function",
+      "reason": "thatはa cameraを受ける関係節の主語でtakesと数を対応させる。対象問のthatはpaintedの目的語で省略可能性を問う。主格と目的格の機能が異なり、単なるthat一致から省略の答えは得られない。",
+      "source_explanation": "thatは単数のa cameraを受けて節の主語となるため、現在形の動詞はtakesになる。takeはこの現在の肯定文で単数のcameraを受けるthatと数が合わない。takingだけでは、この関係代名詞節に必要な述語動詞がそろわない。関係代名詞の先行詞の数を、後ろの動詞にも対応させよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F03-Q05",
+          "prompt": "次の文から一語を取り除いても、同じ人と物の関係を表す自然な英文になる語を選びなさい。\nThis is the picture that I painted.",
+          "choices": [
+            "painted",
+            "that",
+            "I"
+          ],
+          "correct_answer": "that"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G3-F03-Q03",
+      "matched_text": "that",
+      "other_answer_ids": [
+        "C1-ENG-G3-F03-Q05"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-26",
+      "classification": "shared_relative_pronoun_distinct_task",
+      "reason": "that Emi wroteで主語Emiを読んで書いた人を選ぶ説明。対象問はthat I paintedの目的格関係代名詞の省略で、同じ目的格関係節の一般知識は転移するが、省略条件自体を説明していない。",
+      "source_explanation": "that Emi wroteではEmiがwroteの主語であり、恵美がこの本を書いたことを表す。関係節の主語はEmiであり、話し手が書いたとは述べていない。恵美の友人という人物は原文に登場せず、書き手として示されていない。関係代名詞の後ろにある主語と、欠けている目的語を確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F03-Q05",
+          "prompt": "次の文から一語を取り除いても、同じ人と物の関係を表す自然な英文になる語を選びなさい。\nThis is the picture that I painted.",
+          "choices": [
+            "painted",
+            "that",
+            "I"
+          ],
+          "correct_answer": "that"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G3-F03-Q04",
+      "matched_text": "who",
+      "other_answer_ids": [
+        "C1-ENG-G3-F03-Q01"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-27",
+      "classification": "shared_relative_pronoun_rule_distinct_task",
+      "reason": "whoがThe boyを受けhelpedの主語と説明する一般的な人の主格関係代名詞の例。対象問はa friendを受けるwhoの補充。共通規則の学習効果はあるが、助けた人の読解と語の補充では問う箇所が異なる。",
+      "source_explanation": "whoがThe boyを受けてhelpedの主語となり、その少年が話し手の兄弟だと述べる。usは助けられた側の目的語であり、助けた側としては述べられていない。原文では少年が助けた側であり、話し手が少年を助けたとは述べていない。whoが主語になっている節で、動作の向きを確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G3-F03-Q01",
+          "prompt": "人である友達を後ろの節で説明します。空所を選びなさい。\nI have a friend (   ) lives in Osaka.",
+          "choices": [
+            "who",
+            "what",
+            "which"
+          ],
+          "correct_answer": "who"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-ENG-G3-F04-Q05",
+      "matched_text": "did",
+      "other_answer_ids": [
+        "C1-ENG-G1-F03-Q04"
+      ],
+      "match_type": "answer_text",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-28",
+      "classification": "shared_general_grammar_rule",
+      "reason": "did wentの誤りと直接疑問の語順を退け、間接疑問where they wentを選ぶ説明。対象問は過去疑問へのYes, I didという応答で、didという助動詞の共有。",
+      "source_explanation": "間接疑問ではwhereの後をthey wentの語順にし、過去の行先を表す。where did they goは直接疑問の語順で、tell meの後の節にはそのまま置かない。didの後には原形が必要で、did wentという組合せにはしない。過去の間接疑問は、疑問詞と主語と過去形の順で確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-ENG-G1-F03-Q04",
+          "prompt": "昨日のことを聞かれ、行ったと短く答えます。空所に入る語を選びなさい。\nA: Did you go to the park yesterday?\nB: Yes, I (   ).",
+          "choices": [
+            "did",
+            "was",
+            "do"
+          ],
+          "correct_answer": "did"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-SOC-G1-F01-Q01",
+      "matched_text": "2",
+      "other_answer_ids": [
+        "C1-MAT-G2-F01-Q01",
+        "C1-MAT-G2-F02-Q01",
+        "C1-MAT-G3-F01-Q01",
+        "C1-MAT-G3-F02-Q01",
+        "C1-SCI-G1-F01-Q01",
+        "C1-SCI-G1-F04-Q05"
+      ],
+      "match_type": "numeric_value_including_single_digits",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-29",
+      "classification": "numeric_coincidence_different_quantity_and_units",
+      "reason": "2は北緯の地点の個数（アとイ）を表す。参照6問の2は連立方程式のx、変化の割合、根号外の係数、二次方程式の大きい解、密度2 g/cm³、伸び2 cm。対象・演算・単位を捨てた数値一致。",
+      "source_explanation": "北緯で表す2地点のうち、緯度が大きい地点がアより北にある。アは比較の基準そのもので、アより北という条件を満たさない。ウは南緯で表され、赤道より南にある。次は北緯と南緯を分けてから位置を比べよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-MAT-G2-F01-Q01",
+          "prompt": "連立方程式 x + y = 7、2x - y = -1 を満たすxの値はどれか。",
+          "choices": [
+            "7",
+            "2",
+            "5"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G2-F02-Q01",
+          "prompt": "一次関数yについて、x=1のときy=5、x=4のときy=11である。xが1から4まで増加するときの変化の割合はどれか。",
+          "choices": [
+            "6",
+            "2",
+            "1/2"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G3-F01-Q01",
+          "prompt": "√12をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+          "choices": [
+            "4",
+            "3",
+            "2"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G3-F02-Q01",
+          "prompt": "二次方程式 x² + 3x - 10 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+          "choices": [
+            "2",
+            "-3",
+            "-5"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-SCI-G1-F01-Q01",
+          "prompt": "質量60 gの固体を、水に完全に沈めた。メスシリンダーの水の体積の読みは、沈める前が20 cm³、沈めた後が50 cm³だった。固体は水に溶けず、水を吸わず、気泡は付かず、水の出入りもない。この固体の密度はいくらか。",
+          "choices": [
+            "3 g/cm³",
+            "2 g/cm³",
+            "1.2 g/cm³"
+          ],
+          "correct_answer": "2 g/cm³"
+        },
+        {
+          "id": "C1-SCI-G1-F04-Q05",
+          "prompt": "力を加えないときの長さが15 cmのばねを引く。2 Nの力で引くと、力を加えないときに比べて4 cm伸びた。同じばねを1 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+          "choices": [
+            "8 cm",
+            "2 cm",
+            "17 cm"
+          ],
+          "correct_answer": "2 cm"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-SOC-G1-F02-Q02",
+      "matched_text": "2",
+      "other_answer_ids": [
+        "C1-MAT-G2-F01-Q01",
+        "C1-MAT-G2-F02-Q01",
+        "C1-MAT-G3-F01-Q01",
+        "C1-MAT-G3-F02-Q01",
+        "C1-SCI-G1-F01-Q01",
+        "C1-SCI-G1-F04-Q05"
+      ],
+      "match_type": "numeric_value_including_single_digits",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-30",
+      "classification": "numeric_coincidence_different_quantity_and_units",
+      "reason": "2は比較する月の個数（7月と1月）。参照6問の2はx、変化の割合、根号係数、二次方程式の解、密度、伸びであり、月数の2から各固有答えは導かれない。",
+      "source_explanation": "2か月を同じ項目で比べると、夏の月は気温が高く降水量が少ない。降水量は夏の月のほうが少なく、多雨という説明は逆である。気温は夏の月のほうが高く、低温という説明は逆である。次は他の月も調べて年間の傾向を確かめよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-MAT-G2-F01-Q01",
+          "prompt": "連立方程式 x + y = 7、2x - y = -1 を満たすxの値はどれか。",
+          "choices": [
+            "7",
+            "2",
+            "5"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G2-F02-Q01",
+          "prompt": "一次関数yについて、x=1のときy=5、x=4のときy=11である。xが1から4まで増加するときの変化の割合はどれか。",
+          "choices": [
+            "6",
+            "2",
+            "1/2"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G3-F01-Q01",
+          "prompt": "√12をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+          "choices": [
+            "4",
+            "3",
+            "2"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G3-F02-Q01",
+          "prompt": "二次方程式 x² + 3x - 10 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+          "choices": [
+            "2",
+            "-3",
+            "-5"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-SCI-G1-F01-Q01",
+          "prompt": "質量60 gの固体を、水に完全に沈めた。メスシリンダーの水の体積の読みは、沈める前が20 cm³、沈めた後が50 cm³だった。固体は水に溶けず、水を吸わず、気泡は付かず、水の出入りもない。この固体の密度はいくらか。",
+          "choices": [
+            "3 g/cm³",
+            "2 g/cm³",
+            "1.2 g/cm³"
+          ],
+          "correct_answer": "2 g/cm³"
+        },
+        {
+          "id": "C1-SCI-G1-F04-Q05",
+          "prompt": "力を加えないときの長さが15 cmのばねを引く。2 Nの力で引くと、力を加えないときに比べて4 cm伸びた。同じばねを1 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+          "choices": [
+            "8 cm",
+            "2 cm",
+            "17 cm"
+          ],
+          "correct_answer": "2 cm"
+        }
+      ]
+    },
+    {
+      "explanation_id": "C1-SOC-G3-F04-Q02",
+      "matched_text": "2",
+      "other_answer_ids": [
+        "C1-MAT-G2-F01-Q01",
+        "C1-MAT-G2-F02-Q01",
+        "C1-MAT-G3-F01-Q01",
+        "C1-MAT-G3-F02-Q01",
+        "C1-SCI-G1-F01-Q01",
+        "C1-SCI-G1-F04-Q05"
+      ],
+      "match_type": "numeric_value_including_single_digits",
+      "status": "literal_candidate_requires_context_review",
+      "candidate_id": "LEAK-31",
+      "classification": "numeric_coincidence_different_quantity_and_units",
+      "reason": "2は定期購入の「2回目以降」という序数。参照6問の2は数学的な値または密度・伸びで、購入順序を数学・理科の答えとして用いる関係はない。",
+      "source_explanation": "定期購入では初回以外の負担や継続・解約の条件を合わせて確認する必要がある。初回の割引額から2回目以降の価格や解約条件は分からない。申込み後に初めて解約条件を読むと、契約前に条件を確かめられない。次は初回の表示と契約全体の条件を分けて整理しよう。",
+      "other_question_contexts": [
+        {
+          "id": "C1-MAT-G2-F01-Q01",
+          "prompt": "連立方程式 x + y = 7、2x - y = -1 を満たすxの値はどれか。",
+          "choices": [
+            "7",
+            "2",
+            "5"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G2-F02-Q01",
+          "prompt": "一次関数yについて、x=1のときy=5、x=4のときy=11である。xが1から4まで増加するときの変化の割合はどれか。",
+          "choices": [
+            "6",
+            "2",
+            "1/2"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G3-F01-Q01",
+          "prompt": "√12をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+          "choices": [
+            "4",
+            "3",
+            "2"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-MAT-G3-F02-Q01",
+          "prompt": "二次方程式 x² + 3x - 10 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+          "choices": [
+            "2",
+            "-3",
+            "-5"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "id": "C1-SCI-G1-F01-Q01",
+          "prompt": "質量60 gの固体を、水に完全に沈めた。メスシリンダーの水の体積の読みは、沈める前が20 cm³、沈めた後が50 cm³だった。固体は水に溶けず、水を吸わず、気泡は付かず、水の出入りもない。この固体の密度はいくらか。",
+          "choices": [
+            "3 g/cm³",
+            "2 g/cm³",
+            "1.2 g/cm³"
+          ],
+          "correct_answer": "2 g/cm³"
+        },
+        {
+          "id": "C1-SCI-G1-F04-Q05",
+          "prompt": "力を加えないときの長さが15 cmのばねを引く。2 Nの力で引くと、力を加えないときに比べて4 cm伸びた。同じばねを1 Nの力で引くとき、力を加えないときに比べた伸びはいくらか。使う力の範囲では、ばねは弾性範囲内にあり、伸びは力の大きさに比例する。",
+          "choices": [
+            "8 cm",
+            "2 cm",
+            "17 cm"
+          ],
+          "correct_answer": "2 cm"
+        }
+      ]
+    }
+  ],
+  "non_numeric_near_pair_reviews": [
+    {
+      "candidate_id": "ND-N01",
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q02",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "観察は対象を詳しく見る行為、推測は既知の事実から未知を考える行為。関連する調べ方でも別の語義であり、同義の問いの向きを逆にした組ではない。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "correct_answer": "対象の様子を注意して詳しく見ること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N02",
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q03",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "観察は詳しく見る行為、要約は話や文章の要点の選択と短縮。問う対象と判断に必要な語義が異なる。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "correct_answer": "対象の様子を注意して詳しく見ること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "correct_answer": "話や文章の大事な点を短くまとめること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N03",
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q04",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "観察は詳しく見る行為、分類は共通特徴を基準に群分けする行為。共通の設問定型による近似。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "correct_answer": "対象の様子を注意して詳しく見ること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N04",
+      "a": "C1-JPN-G1-F01-Q01",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "観察は詳しく見る行為、比較は複数の物事を照合して共通点・相違点を調べる行為。観察結果を比較できても同義ではない。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q01",
+          "prompt": "「観察する」の意味として適切なものはどれか。",
+          "correct_answer": "対象の様子を注意して詳しく見ること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N05",
+      "a": "C1-JPN-G1-F01-Q02",
+      "b": "C1-JPN-G1-F01-Q03",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "推測は既知から未知を考える行為、要約は既存の話や文章を要点を保って短くする行為。独立した対象語の語義を問う。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "correct_answer": "話や文章の大事な点を短くまとめること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N06",
+      "a": "C1-JPN-G1-F01-Q02",
+      "b": "C1-JPN-G1-F01-Q04",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "推測は既知から未知を考える行為、分類は共通特徴で群を作る行為。思考を伴う点が共通しても同義ではない。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N07",
+      "a": "C1-JPN-G1-F01-Q02",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "推測は未知の内容の導出、比較は複数対象の共通点・相違点の調査。比較を推測の材料にできても必要な語義は異なる。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q02",
+          "prompt": "「推測する」の意味として適切なものはどれか。",
+          "correct_answer": "分かっている事柄を基に未知の事柄を考えること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N08",
+      "a": "C1-JPN-G1-F01-Q03",
+      "b": "C1-JPN-G1-F01-Q04",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "要約は要点の選択と短縮、分類は共通特徴による群分け。文章の整理に使う行為でも別技能。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "correct_answer": "話や文章の大事な点を短くまとめること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N09",
+      "a": "C1-JPN-G1-F01-Q03",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "要約は話や文章を短くまとめる行為、比較は物事を照合して共通点・相違点を調べる行為。正答の内容が異なる。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q03",
+          "prompt": "「要約する」の意味として適切なものはどれか。",
+          "correct_answer": "話や文章の大事な点を短くまとめること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N10",
+      "a": "C1-JPN-G1-F01-Q04",
+      "b": "C1-JPN-G1-F01-Q05",
+      "jaccard_3gram": 0.73913,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "分類は特徴ごとの群分け、比較は対象間の共通点・相違点の調査。分類に比較が役立つ場合でも同義の逆問ではない。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G1-F01-Q04",
+          "prompt": "「分類する」の意味として適切なものはどれか。",
+          "correct_answer": "共通する特徴を基準に幾つかの群に分けること"
+        },
+        {
+          "id": "C1-JPN-G1-F01-Q05",
+          "prompt": "「比較する」の意味として適切なものはどれか。",
+          "correct_answer": "物事を照らし合わせて共通点や相違点を調べること"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N11",
+      "a": "C1-JPN-G3-F01-Q01",
+      "b": "C1-JPN-G3-F01-Q03",
+      "jaccard_3gram": 0.72727,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "相対的は他との関係・比較に依存して定まる性質、普遍的は対象範囲全体に共通する性質。二つの異なる概念を同じ設問定型で問う。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G3-F01-Q01",
+          "prompt": "「相対的」の意味として適切なものはどれか。",
+          "correct_answer": "他との関係や比較によって定まるという性質をもつこと"
+        },
+        {
+          "id": "C1-JPN-G3-F01-Q03",
+          "prompt": "「普遍的」の意味として適切なものはどれか。",
+          "correct_answer": "対象とする範囲の全体に共通して成り立つという性質をもつこと"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N12",
+      "a": "C1-JPN-G3-F01-Q01",
+      "b": "C1-JPN-G3-F01-Q04",
+      "jaccard_3gram": 0.72727,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "相対的は関係・比較への依存、暫定的は正式決定までの仮決定。判断の相対性と決定の確定度は別の概念。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G3-F01-Q01",
+          "prompt": "「相対的」の意味として適切なものはどれか。",
+          "correct_answer": "他との関係や比較によって定まるという性質をもつこと"
+        },
+        {
+          "id": "C1-JPN-G3-F01-Q04",
+          "prompt": "「暫定的」の意味として適切なものはどれか。",
+          "correct_answer": "正式に決まるまで仮に定めておくという性質をもつこと"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ND-N13",
+      "a": "C1-JPN-G3-F01-Q03",
+      "b": "C1-JPN-G3-F01-Q04",
+      "jaccard_3gram": 0.72727,
+      "same_family": true,
+      "declared_numeric_drill": false,
+      "classification": "shared_prompt_template_distinct_target_meanings",
+      "reverse_same_meaning_question": false,
+      "reason": "普遍的は対象範囲の全体に共通して成り立つ性質、暫定的は正式決定まで仮に定める性質。範囲の共通性と仮決定を区別している。",
+      "evidence": [
+        {
+          "id": "C1-JPN-G3-F01-Q03",
+          "prompt": "「普遍的」の意味として適切なものはどれか。",
+          "correct_answer": "対象とする範囲の全体に共通して成り立つという性質をもつこと"
+        },
+        {
+          "id": "C1-JPN-G3-F01-Q04",
+          "prompt": "「暫定的」の意味として適切なものはどれか。",
+          "correct_answer": "正式に決まるまで仮に定めておくという性質をもつこと"
+        }
+      ]
+    }
+  ],
+  "old_definition_reviews": [
+    {
+      "candidate_id": "OLD-01",
+      "id": "C1-JPN-G2-F04-Q05",
+      "field": "correct_answer",
+      "old_text": "どちらかといえば",
+      "classification": "rejected_draft_history_original_change_field_not_current_location",
+      "listed_field_contains_old_text": false,
+      "actual_old_text_locations_in_question": [
+        "self_audit.e"
+      ],
+      "student_prompt_choices_answer_explanation_contain_old_text": false,
+      "reason": "候補のfieldはcorrect_answerだが、最終正本の同フィールドに「どちらかといえば」はない。self_audit.eに「旧稿の…では…弱まる反例」と撤回理由を記録している。生徒用の設問・選択肢・正答・解説は、近道という捉え方を退け遠回りと捉える方が適切とする文脈機能を直接示す。",
+      "evidence": {
+        "student_fields": {
+          "prompt": "「この道は近道ではない。むしろ遠回りだ」の「むしろ」が、文のつながりで果たす働きはどれか。",
+          "choices": [
+            "先の出来事を原因として、後の出来事が生じたと示すこと",
+            "先の捉え方を一般論として、後にその具体例を示すこと",
+            "近道という捉え方を退け、遠回りと捉える方が適切だと示すこと"
+          ],
+          "correct_answer": "近道という捉え方を退け、遠回りと捉える方が適切だと示すこと",
+          "explanation": "ここでの「むしろ」は近道という捉え方を退け、遠回りという捉え方の方が適切だと示している。前後は同じ道の捉え方を比べており、前の出来事を原因に後の出来事が起きたという説明ではない。後の文は「近道ではない」の具体例を足すのではなく、遠回りという捉え方をより適切だとして押し出している。次は、否定された「近道」という捉え方と、より適切だとされた「遠回り」という捉え方を並べて確かめよう。"
+        },
+        "self_audit_excerpt": "旧稿の「どちらかといえば」では訂正と反対評価の強さが弱まる反例を確認した。近似語置換をやめ、文脈で果たす働きを同型の三択で直接問う。 最終微修正では「先の捉え方」の指示先が前文全体にも読める点を除き、「近道という捉え方」と対象を明示した。"
+      }
+    },
+    {
+      "candidate_id": "OLD-02",
+      "id": "C1-MAT-G1-F04-Q01",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "current_explanation_summary_in_self_audit_with_subsequent_revision_history",
+      "listed_field_contains_old_text": true,
+      "actual_old_text_locations_in_question": [
+        "self_audit.f"
+      ],
+      "student_prompt_choices_answer_explanation_contain_old_text": false,
+      "reason": "一致した候補文字列そのものは「第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。」という自己点検要約であり、現解説の第2・第3文と対応する。誤った旧説明の残存とは分類しない。同じself_audit.fの後続文は、初稿の「二つの三角柱で直方体」という確認方法を撤回した履歴を明記している。生徒用解説の確認方法は同じ底辺・高さの長方形との面積比較である。",
+      "evidence": {
+        "student_fields": {
+          "prompt": "三角柱の底面の三角形は、底辺が6 cm、その底辺に垂直な高さが4 cmである。平行な二つの底面の間の垂直な距離は7 cmである。この三角柱の体積はどれか。",
+          "choices": [
+            "84 cm³",
+            "12 cm³",
+            "168 cm³"
+          ],
+          "correct_answer": "84 cm³",
+          "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+        },
+        "self_audit_excerpt": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。"
+      }
+    },
+    {
+      "candidate_id": "OLD-03",
+      "id": "C1-MAT-G1-F04-Q02",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "current_explanation_summary_in_self_audit_with_subsequent_revision_history",
+      "listed_field_contains_old_text": true,
+      "actual_old_text_locations_in_question": [
+        "self_audit.f"
+      ],
+      "student_prompt_choices_answer_explanation_contain_old_text": false,
+      "reason": "一致した候補文字列そのものは「第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。」という自己点検要約であり、現解説の第2・第3文と対応する。誤った旧説明の残存とは分類しない。同じself_audit.fの後続文は、初稿の「二つの三角柱で直方体」という確認方法を撤回した履歴を明記している。生徒用解説の確認方法は同じ底辺・高さの長方形との面積比較である。",
+      "evidence": {
+        "student_fields": {
+          "prompt": "三角柱の底面の三角形は、底辺が8 cm、その底辺に垂直な高さが5 cmである。平行な二つの底面の間の垂直な距離は6 cmである。この三角柱の体積はどれか。",
+          "choices": [
+            "120 cm³",
+            "20 cm³",
+            "240 cm³"
+          ],
+          "correct_answer": "120 cm³",
+          "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+        },
+        "self_audit_excerpt": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。"
+      }
+    },
+    {
+      "candidate_id": "OLD-04",
+      "id": "C1-MAT-G1-F04-Q03",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "current_explanation_summary_in_self_audit_with_subsequent_revision_history",
+      "listed_field_contains_old_text": true,
+      "actual_old_text_locations_in_question": [
+        "self_audit.f"
+      ],
+      "student_prompt_choices_answer_explanation_contain_old_text": false,
+      "reason": "一致した候補文字列そのものは「第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。」という自己点検要約であり、現解説の第2・第3文と対応する。誤った旧説明の残存とは分類しない。同じself_audit.fの後続文は、初稿の「二つの三角柱で直方体」という確認方法を撤回した履歴を明記している。生徒用解説の確認方法は同じ底辺・高さの長方形との面積比較である。",
+      "evidence": {
+        "student_fields": {
+          "prompt": "三角柱の底面の三角形は、底辺が7 cm、その底辺に垂直な高さが6 cmである。平行な二つの底面の間の垂直な距離は9 cmである。この三角柱の体積はどれか。",
+          "choices": [
+            "21 cm³",
+            "189 cm³",
+            "378 cm³"
+          ],
+          "correct_answer": "189 cm³",
+          "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+        },
+        "self_audit_excerpt": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。"
+      }
+    },
+    {
+      "candidate_id": "OLD-05",
+      "id": "C1-MAT-G1-F04-Q04",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "current_explanation_summary_in_self_audit_with_subsequent_revision_history",
+      "listed_field_contains_old_text": true,
+      "actual_old_text_locations_in_question": [
+        "self_audit.f"
+      ],
+      "student_prompt_choices_answer_explanation_contain_old_text": false,
+      "reason": "一致した候補文字列そのものは「第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。」という自己点検要約であり、現解説の第2・第3文と対応する。誤った旧説明の残存とは分類しない。同じself_audit.fの後続文は、初稿の「二つの三角柱で直方体」という確認方法を撤回した履歴を明記している。生徒用解説の確認方法は同じ底辺・高さの長方形との面積比較である。",
+      "evidence": {
+        "student_fields": {
+          "prompt": "三角柱の底面の三角形は、底辺が9 cm、その底辺に垂直な高さが4 cmである。平行な二つの底面の間の垂直な距離は8 cmである。この三角柱の体積はどれか。",
+          "choices": [
+            "288 cm³",
+            "18 cm³",
+            "144 cm³"
+          ],
+          "correct_answer": "144 cm³",
+          "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+        },
+        "self_audit_excerpt": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。"
+      }
+    },
+    {
+      "candidate_id": "OLD-06",
+      "id": "C1-MAT-G1-F04-Q05",
+      "field": "self_audit.f",
+      "old_text": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。",
+      "classification": "current_explanation_summary_in_self_audit_with_subsequent_revision_history",
+      "listed_field_contains_old_text": true,
+      "actual_old_text_locations_in_question": [
+        "self_audit.f"
+      ],
+      "student_prompt_choices_answer_explanation_contain_old_text": false,
+      "reason": "一致した候補文字列そのものは「第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。」という自己点検要約であり、現解説の第2・第3文と対応する。誤った旧説明の残存とは分類しない。同じself_audit.fの後続文は、初稿の「二つの三角柱で直方体」という確認方法を撤回した履歴を明記している。生徒用解説の確認方法は同じ底辺・高さの長方形との面積比較である。",
+      "evidence": {
+        "student_fields": {
+          "prompt": "三角柱の底面の三角形は、底辺が10 cm、その底辺に垂直な高さが7 cmである。平行な二つの底面の間の垂直な距離は5 cmである。この三角柱の体積はどれか。",
+          "choices": [
+            "175 cm³",
+            "350 cm³",
+            "35 cm³"
+          ],
+          "correct_answer": "175 cm³",
+          "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。"
+        },
+        "self_audit_excerpt": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。"
+      }
+    }
+  ],
+  "provenance_notes": [
+    {
+      "id": "C1-JPN-G2-F04-Q05",
+      "candidate_id": "OLD-01",
+      "reported_field": "correct_answer",
+      "actual_final_location": "self_audit.e",
+      "explanation": "verify.pyの旧文抽出はauthor change記録のfieldを表示し、before文字列を設問JSON全体から検索する。fieldは現在の文字列所在を保証しない。この候補はcorrect_answerに残った旧定義という意味ではなく、元の正答変更前文字列が撤回履歴に一致したもの。",
+      "implementation_read": "/workspace/manabi-niwa/scripts/cycle1-20261116/verify.py:267-280",
+      "resolution": "最終正本の現在所在を実読して分類。機械出力そのものは変更しない。"
+    }
+  ],
+  "unresolved_concrete_risks": [
+    {
+      "risk_id": "R-01",
+      "status": "unresolved_curricular_overlap",
+      "question_ids": [
+        "C1-ENG-G2-F01-Q04",
+        "C1-ENG-G2-F01-Q05"
+      ],
+      "associated_candidate_ids": [
+        "LEAK-08"
+      ],
+      "finding": "同じhave to↔義務の対応を英語から意味、意味から英語へ逆向きに問う。掃除と提出という行為文脈の差だけで独立した概念問題として数える場合、意味重複リスクが残る。",
+      "scope": "この文脈確認は学習の反復として許容するかを決定せず、原稿変更もしない。"
+    }
+  ],
+  "limitations": [
+    "対象は機械が抽出した漏れ31件・非numeric近似13ペア・旧文6件とその参照先の文脈確認。残る249問の全文意味監査や候補外の全組合せの意味重複探索は実施していない。",
+    "一般規則を説明すれば関連問題を解く学習効果は生じる。本分類はその転移を、他問の固有情報や固有解答の引用と区別している。",
+    "153のdeclared_numeric_drill近似ペアは今回の13ペア個別分類の対象外。機械上の分類だけで内容を承認しない。",
+    "生徒用本文としてprompt/choices/correct_answer/explanationと制作履歴self_auditをJSON上で区別した。表示・書き出し経路はここでは検証していない。",
+    "これはClaude監査ではなく、全問合格、全体の意味重複件数、答え漏れの完全な有無を判定する記録ではない。"
+  ],
+  "mutation_scope": "この担当による成果物はfinal_heuristic_context.jsonと.mdのみ。正本・原稿・コードは変更していない。",
+  "snapshot_validity": "本報告の実読・指摘はSHA256 0ea0e20dad606620a3553c32a4e5ccad35ab95af501231af376bdaea6c616255 のみを対象とする。制作ルートはR-01への原稿修正を予定しており、修正後の正本へ本判定を継承しない。"
+}

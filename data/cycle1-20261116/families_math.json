@@ -1,0 +1,285 @@
+[
+  {
+    "family_id": "C1-MAT-G1-F01",
+    "subject": "math",
+    "grade": 1,
+    "unit": "正負の数：異符号の加法",
+    "skill": "異符号の和の符号と絶対値を決める",
+    "template": "({a}) + ({b}) を計算する",
+    "parameter_spec": {
+      "a": "整数、bと異符号",
+      "b": "整数、絶対値はaと異なる"
+    },
+    "oracle_kind": "signed_sum",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+      "locator": "1年計画PDF p.2「1章 正負の数／2節 加法と減法」、教科書参照ページ29～40",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G1-F02",
+    "subject": "math",
+    "grade": 1,
+    "unit": "一次方程式：移項と除法",
+    "skill": "ax+b=cを等式の性質で解く",
+    "template": "{a}x + {b} = {c} の解",
+    "parameter_spec": {
+      "a": "2以上の整数",
+      "b": "aの非零整数倍",
+      "c": "整数で解と2誤答が衝突しない"
+    },
+    "oracle_kind": "linear_equation",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+      "locator": "1年計画PDF p.2「3章 方程式／1節 方程式とその解き方」、教科書参照ページ91～102",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G1-F03",
+    "subject": "math",
+    "grade": 1,
+    "unit": "反比例：対応する値",
+    "skill": "反比例ではxyが一定であることを用いる",
+    "template": "反比例で(x1,y1)を通るときx2に対応するyを求める",
+    "parameter_spec": {
+      "x1": "正の整数",
+      "y1": "正の整数",
+      "x2": "x1より大きい整数、正答と誤答がすべて整数"
+    },
+    "oracle_kind": "inverse_proportion",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+      "locator": "1年計画PDF p.2「4章 比例と反比例／3節 反比例の性質と調べ方」、教科書参照ページ139～148",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G1-F04",
+    "subject": "math",
+    "grade": 1,
+    "unit": "空間図形：三角柱の体積",
+    "skill": "三角形の底面積と柱の高さを区別して体積を求める",
+    "template": "三角形の底辺とそれに垂直な高さ、底面間の距離から体積",
+    "parameter_spec": {
+      "base": "底面三角形の底辺 cm",
+      "height": "その底辺への垂直な高さ cm",
+      "length": "平行な底面間の垂直距離 cm、1以外"
+    },
+    "oracle_kind": "triangular_prism_volume",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+      "locator": "1年計画PDF p.3「6章 空間図形／3節 立体の体積と表面積」、教科書参照ページ213～221",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G2-F01",
+    "subject": "math",
+    "grade": 2,
+    "unit": "連立方程式：加減法",
+    "skill": "yを消去して連立方程式のxを求める",
+    "template": "x+y=e、2x-y=fのxを求める",
+    "parameter_spec": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": -1,
+      "e": "整数",
+      "f": "整数、解xとyとeが互いに異なる"
+    },
+    "oracle_kind": "simultaneous_x",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+      "locator": "2年計画PDF p.2「2章 連立方程式／1節 連立方程式とその解き方」、教科書参照ページ35～48",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G2-F02",
+    "subject": "math",
+    "grade": 2,
+    "unit": "一次関数：変化の割合",
+    "skill": "二点の変化量の比から変化の割合を求める",
+    "template": "一次関数の二点(x1,y1),(x2,y2)の変化の割合",
+    "parameter_spec": {
+      "x1": "整数",
+      "y1": "整数",
+      "x2": "x1より大きく差が1以外",
+      "y2": "整数、変化率は0と±1以外"
+    },
+    "oracle_kind": "affine_rate",
+    "risk": "low",
+    "risk_reason": "整数・分数の正答を混在させ、分数という形式だけでは消去できない。各数値の妥当性はoracle、選択肢の教育上の働きは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+      "locator": "2年計画PDF p.2「3章 1次関数／2節 1次関数の性質と調べ方」、教科書参照ページ62～74",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G2-F03",
+    "subject": "math",
+    "grade": 2,
+    "unit": "確率：二つのさいころ",
+    "skill": "区別できる二つのさいころの順序つき場合を数える",
+    "template": "赤・青のさいころの和がtargetになる確率",
+    "parameter_spec": {
+      "target": "4,5,6,7,8のいずれか"
+    },
+    "oracle_kind": "two_dice_sum",
+    "risk": "medium",
+    "risk_reason": "和の値を等確率と誤認する誤答と、順序をまとめる誤答を区別。公平さ・独立性を明示したが、場合の数の説明の十分さを内容監査で確認する。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+      "locator": "2年計画PDF p.2「6章 確率／1節 確率」、教科書参照ページ161～172",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G2-F04",
+    "subject": "math",
+    "grade": 2,
+    "unit": "データの比較：四分位範囲",
+    "skill": "上下半分の中央値から四分位範囲を求める",
+    "template": "8個のデータでQ3-Q1を計算",
+    "parameter_spec": {
+      "data": "昇順の整数8個、四分位範囲と全範囲と中央値が相異なる"
+    },
+    "oracle_kind": "interquartile_range",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+      "locator": "2年計画PDF p.3「7章 データの比較／1節 四分位範囲と箱ひげ図」、教科書参照ページ179～187",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G3-F01",
+    "subject": "math",
+    "grade": 3,
+    "unit": "平方根：根号の外に出す係数",
+    "skill": "平方数の因数の平方根を係数として取り出す",
+    "template": "√n=k√mでmが平方数の因数をもたないときのk",
+    "parameter_spec": {
+      "n": "k²m、k>1、mは1より大きい平方数を因数にもたない、kとmとk²は相異なる"
+    },
+    "oracle_kind": "radical_coefficient",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+      "locator": "3年計画PDF p.2「2章 平方根／2節 根号をふくむ式の計算」、教科書参照ページ51～62",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G3-F02",
+    "subject": "math",
+    "grade": 3,
+    "unit": "二次方程式：二つの解の比較",
+    "skill": "因数分解して二つの実数解を求め大きい方を選ぶ",
+    "template": "x²-sum*x+product=0の大きい方の解",
+    "parameter_spec": {
+      "sum": "相異なる非零整数根の和（正負を混在）",
+      "product": "相異なる非零整数根の積（正負を混在）"
+    },
+    "oracle_kind": "quadratic_larger_root",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+      "locator": "3年計画PDF p.2「3章 2次方程式／1節 2次方程式とその解き方」、教科書参照ページ69～84",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G3-F03",
+    "subject": "math",
+    "grade": 3,
+    "unit": "関数y=ax²：区間の変化の割合",
+    "skill": "端点のyの増加量をxの増加量で割る",
+    "template": "y=a*x²、区間x1からx2での変化の割合",
+    "parameter_spec": {
+      "a": "非零整数",
+      "x1": "非零整数",
+      "x2": "x1より大きい整数、差は1以外、和は0以外"
+    },
+    "oracle_kind": "quadratic_average_rate",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+      "locator": "3年計画PDF p.2「4章 関数y=ax²／2節 性質と調べ方」、教科書参照ページ99～114",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  },
+  {
+    "family_id": "C1-MAT-G3-F04",
+    "subject": "math",
+    "grade": 3,
+    "unit": "三平方の定理：他方の辺の長さの二乗",
+    "skill": "斜辺の二乗から既知の直角を挟む辺の二乗を引く",
+    "template": "斜辺c、直角を挟む一辺aから他辺の長さの二乗を求める",
+    "parameter_spec": {
+      "hypotenuse": "斜辺 cm、正の整数",
+      "leg": "直角を挟む一辺 cm、hypotenuseより小さい正の整数"
+    },
+    "oracle_kind": "pythagorean_leg_square",
+    "risk": "low",
+    "risk_reason": "条件を明示した数値ドリル。別実装oracleで数値を照合するが、表現と誤答の教育上の適切さは内容監査が必要。",
+    "question_count": 5,
+    "source_scope": {
+      "plan_url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+      "locator": "3年計画PDF p.3「7章 三平方の定理／1節 三平方の定理」、教科書参照ページ187～194",
+      "coverage": "制作上の技能と公開計画との対応。採択版全単元の完全対応表ではない。",
+      "family_kind": "numeric_drill",
+      "variant_count": 5
+    }
+  }
+]

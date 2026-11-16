@@ -1,0 +1,114 @@
+{
+  "root": "/tmp/cycle1-gate-recheck-z30ks_7l",
+  "fixture_warning": "ALL blind records are synthetic. Baseline PASS confirms only gate fixture consistency, not real content or a real solve.",
+  "verify_sha256": "ebeec895cd47f6e573a3dedbd626090ca229dc9ef1f5eddb684a4e477bf3be24",
+  "baseline_synthetic_fixture": {
+    "exit": 0,
+    "machine_gate": "PASS",
+    "failures": [],
+    "report": "/tmp/manabi-cycle1-verify-pohw0n9r"
+  },
+  "empty_record": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "C1-JPN-G1-F01-Q01: hidden-answer record ID/answer/input digest differs"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-duf_bh6g"
+  },
+  "blank_rationale": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "C1-JPN-G1-F01-Q01: hidden-answer record ID/answer/input digest differs"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-tg2kk2bm"
+  },
+  "number_rationale": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "C1-JPN-G1-F01-Q01: hidden-answer record ID/answer/input digest differs"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-9n8u7wy1"
+  },
+  "wrong_digest": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "C1-JPN-G1-F01-Q01: hidden-answer record ID/answer/input digest differs"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-akyayucs"
+  },
+  "empty_explanation": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "C1-JPN-G1-F01-Q01: empty/non-string explanation"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-1utatyxg"
+  },
+  "numeric_matches_flag": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "Hidden-answer solve mismatch: C1-JPN-G1-F01-Q01"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-_2vlpzao"
+  },
+  "csv_bool_as_number": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "JSON/CSV full-field values or types differ"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-fpi0k8da"
+  },
+  "before_bool_as_number": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "Field change table before/after mismatch"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-tmfxwdbb"
+  },
+  "missing_author_logs": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "Expected exactly the five named subject change logs; old-definition scan unavailable"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-3v4e4x9k"
+  },
+  "wrong_named_author_log": {
+    "exit": 1,
+    "machine_gate": "FAIL",
+    "failures": [
+      "Expected exactly the five named subject change logs; old-definition scan unavailable"
+    ],
+    "report": "/tmp/manabi-cycle1-verify-76unqd7p"
+  },
+  "direct_exact_json": {
+    "nested_bool_int_distinct": true,
+    "null_absent_distinct": true,
+    "empty_null_distinct": true
+  },
+  "csv_negative_cases": {
+    "duplicate_header": {
+      "rejected": true,
+      "error": "CSV headers must be nonempty and unique"
+    },
+    "empty_header": {
+      "rejected": true,
+      "error": "CSV headers must be nonempty and unique"
+    },
+    "short_row": {
+      "rejected": true,
+      "error": "CSV row column count differs from header"
+    },
+    "long_row": {
+      "rejected": true,
+      "error": "CSV row column count differs from header"
+    }
+  }
+}

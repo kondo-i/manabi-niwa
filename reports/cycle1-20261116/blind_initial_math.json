@@ -1,0 +1,482 @@
+[
+  {
+    "id": "C1-MAT-G1-F01-Q01",
+    "chosen_answer": "-5",
+    "rationale": "(-8)+3=-5。11は両数の絶対値の和、5は8−3または和の絶対値なら正しいが、指定された符号付きの和ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q02",
+    "chosen_answer": "5",
+    "rationale": "12+(−7)=12−7=5。−5は(−12)+7、19は12+7なら正しいが、設問の符号ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q03",
+    "chosen_answer": "-9",
+    "rationale": "(−14)+5=−9。9は14−5または和の絶対値、19は14+5なら正しいが、指定された和ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q04",
+    "chosen_answer": "-6",
+    "rationale": "9+(−15)=9−15=−6。6は15−9または和の絶対値、24は9+15なら正しいが、指定された和ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q05",
+    "chosen_answer": "11",
+    "rationale": "17+(−6)=17−6=11。−11は6−17、23は17+6なら正しいが、指定された符号ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q01",
+    "chosen_answer": "7",
+    "rationale": "定数項を移項すると3x=21、よってx=7。選択肢の21は3xの値であってxではない。11は定数項の符号を変えた式3x−6=27の解なら正しいが、設問の式には適合しない。係数が0でないため解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q02",
+    "chosen_answer": "5",
+    "rationale": "定数項を移項すると4x=20、よってx=5。選択肢の20は4xの値であってxではない。1は定数項の符号を変えた式4x+8=12の解なら正しいが、設問の式には適合しない。係数が0でないため解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q03",
+    "chosen_answer": "-3",
+    "rationale": "定数項を移項すると5x=-15、よってx=-3。選択肢の-15は5xの値であってxではない。1は定数項の符号を変えた式5x−10=−5の解なら正しいが、設問の式には適合しない。係数が0でないため解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q04",
+    "chosen_answer": "4",
+    "rationale": "定数項を移項すると2x=8、よってx=4。選択肢の8は2xの値であってxではない。-2は定数項の符号を変えた式2x+6=2の解なら正しいが、設問の式には適合しない。係数が0でないため解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q05",
+    "chosen_answer": "-5",
+    "rationale": "定数項を移項すると6x=-30、よってx=-5。選択肢の-30は6xの値であってxではない。-1は定数項の符号を変えた式6x−12=−18の解なら正しいが、設問の式には適合しない。係数が0でないため解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q01",
+    "chosen_answer": "6",
+    "rationale": "反比例ではxyが一定なのでxy=2×18=36、求めるy=36/6=6。54は同じ初期値から比例関係を仮定した場合、14は傾き−1の一次関数を仮定した場合の値なら正しい。どちらも設問の反比例という条件に反する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q02",
+    "chosen_answer": "8",
+    "rationale": "反比例ではxyが一定なのでxy=3×16=48、求めるy=48/6=8。32は同じ初期値から比例関係を仮定した場合、13は傾き−1の一次関数を仮定した場合の値なら正しい。どちらも設問の反比例という条件に反する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q03",
+    "chosen_answer": "5",
+    "rationale": "反比例ではxyが一定なのでxy=4×15=60、求めるy=60/12=5。45は同じ初期値から比例関係を仮定した場合、7は傾き−1の一次関数を仮定した場合の値なら正しい。どちらも設問の反比例という条件に反する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q04",
+    "chosen_answer": "12",
+    "rationale": "反比例ではxyが一定なのでxy=5×24=120、求めるy=120/10=12。48は同じ初期値から比例関係を仮定した場合、19は傾き−1の一次関数を仮定した場合の値なら正しい。どちらも設問の反比例という条件に反する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q05",
+    "chosen_answer": "8",
+    "rationale": "反比例ではxyが一定なのでxy=6×20=120、求めるy=120/15=8。50は同じ初期値から比例関係を仮定した場合、11は傾き−1の一次関数を仮定した場合の値なら正しい。どちらも設問の反比例という条件に反する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q01",
+    "chosen_answer": "84 cm³",
+    "rationale": "底面積は6×4÷2=12 cm²、体積は底面積×底面間の垂直距離なので12×7=84 cm³。12 cm³は底面間距離が1 cmの場合、168 cm³は底面間距離が14 cmの場合なら成立するが、明記された7 cmでは成立しない。斜めの三角柱でも垂直距離が示されているため条件は十分。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q02",
+    "chosen_answer": "120 cm³",
+    "rationale": "底面積は8×5÷2=20 cm²、体積は底面積×底面間の垂直距離なので20×6=120 cm³。20 cm³は底面間距離が1 cmの場合、240 cm³は底面間距離が12 cmの場合なら成立するが、明記された6 cmでは成立しない。斜めの三角柱でも垂直距離が示されているため条件は十分。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q03",
+    "chosen_answer": "189 cm³",
+    "rationale": "底面積は7×6÷2=21 cm²、体積は底面積×底面間の垂直距離なので21×9=189 cm³。21 cm³は底面間距離が1 cmの場合、378 cm³は底面間距離が18 cmの場合なら成立するが、明記された9 cmでは成立しない。斜めの三角柱でも垂直距離が示されているため条件は十分。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q04",
+    "chosen_answer": "144 cm³",
+    "rationale": "底面積は9×4÷2=18 cm²、体積は底面積×底面間の垂直距離なので18×8=144 cm³。18 cm³は底面間距離が1 cmの場合、288 cm³は底面間距離が16 cmの場合なら成立するが、明記された8 cmでは成立しない。斜めの三角柱でも垂直距離が示されているため条件は十分。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q05",
+    "chosen_answer": "175 cm³",
+    "rationale": "底面積は10×7÷2=35 cm²、体積は底面積×底面間の垂直距離なので35×5=175 cm³。35 cm³は底面間距離が1 cmの場合、350 cm³は底面間距離が10 cmの場合なら成立するが、明記された5 cmでは成立しない。斜めの三角柱でも垂直距離が示されているため条件は十分。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q01",
+    "chosen_answer": "2",
+    "rationale": "二式を加えると3x=6、よってx=2。これを代入するとy=5で両式が成立する。他の選択肢5はyの値、7はx+yの値を問うなら正しいが、xの値という指定では正解にならない。二式は独立で解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q02",
+    "chosen_answer": "4",
+    "rationale": "二式を加えると3x=12、よってx=4。これを代入するとy=1で両式が成立する。他の選択肢1はyの値、5はx+yの値を問うなら正しいが、xの値という指定では正解にならない。二式は独立で解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q03",
+    "chosen_answer": "-3",
+    "rationale": "二式を加えると3x=-9、よってx=-3。これを代入するとy=2で両式が成立する。他の選択肢2はyの値、-1はx+yの値を問うなら正しいが、xの値という指定では正解にならない。二式は独立で解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q04",
+    "chosen_answer": "6",
+    "rationale": "二式を加えると3x=18、よってx=6。これを代入するとy=-2で両式が成立する。他の選択肢-2はyの値、4はx+yの値を問うなら正しいが、xの値という指定では正解にならない。二式は独立で解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q05",
+    "chosen_answer": "-2",
+    "rationale": "二式を加えると3x=-6、よってx=-2。これを代入するとy=-5で両式が成立する。他の選択肢-5はyの値、-7はx+yの値を問うなら正しいが、xの値という指定では正解にならない。二式は独立で解は一意。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q01",
+    "chosen_answer": "2",
+    "rationale": "変化の割合はyの増加量÷xの増加量で、(11−(5))/(4−(1))=6/3=2。6はyの増加量だけを問う場合、1/2はxの増加量÷yの増加量を問う場合なら正しいが、設問の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q02",
+    "chosen_answer": "-3/2",
+    "rationale": "変化の割合はyの増加量÷xの増加量で、(1−(7))/(2−(-2))=-6/4=-3/2。-6はyの増加量だけを問う場合、-2/3はxの増加量÷yの増加量を問う場合なら正しいが、設問の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q03",
+    "chosen_answer": "3",
+    "rationale": "変化の割合はyの増加量÷xの増加量で、(12−(-3))/(5−(0))=15/5=3。15はyの増加量だけを問う場合、1/3はxの増加量÷yの増加量を問う場合なら正しいが、設問の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q04",
+    "chosen_answer": "2/3",
+    "rationale": "変化の割合はyの増加量÷xの増加量で、(0−(-4))/(3−(-3))=4/6=2/3。4はyの増加量だけを問う場合、3/2はxの増加量÷yの増加量を問う場合なら正しいが、設問の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q05",
+    "chosen_answer": "-2",
+    "rationale": "変化の割合はyの増加量÷xの増加量で、(1−(9))/(6−(2))=-8/4=-2。-8はyの増加量だけを問う場合、-1/2はxの増加量÷yの増加量を問う場合なら正しいが、設問の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q01",
+    "chosen_answer": "1/12",
+    "rationale": "公平かつ独立な色付きさいころなので36個の順序付き結果が等確率。和が4になるのは3通りで、確率は3/36=1/12。1/18は和が4かつ赤と青の目が異なる同時事象なら2/36として正しいが、和が4という条件だけでは(2,2)も含む。1/11は2～12の11個の和ラベル自体を等確率に選ぶ別の試行なら正しいが、二つのさいころの和は等確率ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q02",
+    "chosen_answer": "1/9",
+    "rationale": "公平かつ独立な色付きさいころなので36個の順序付き結果が等確率。和が5になるのは4通りで、確率は4/36=1/9。1/18は和が5かつ赤の目が青より小さい同時事象なら2/36として正しいが、設問は赤の目が大きい二通りも含む。1/11は2～12の11個の和ラベル自体を等確率に選ぶ別の試行なら正しいが、二つのさいころの和は等確率ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q03",
+    "chosen_answer": "5/36",
+    "rationale": "公平かつ独立な色付きさいころなので36個の順序付き結果が等確率。和が6になるのは5通りで、確率は5/36=5/36。1/12は和が6かつ赤の目が3以下の同時事象なら3/36として正しいが、設問は赤の目が4、5の場合も含む。1/11は2～12の11個の和ラベル自体を等確率に選ぶ別の試行なら正しいが、二つのさいころの和は等確率ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q04",
+    "chosen_answer": "1/6",
+    "rationale": "公平かつ独立な色付きさいころなので36個の順序付き結果が等確率。和が7になるのは6通りで、確率は6/36=1/6。1/12は和が7かつ赤の目が青より小さい同時事象なら3/36として正しいが、設問は逆順の三通りも含む。1/11は2～12の11個の和ラベル自体を等確率に選ぶ別の試行なら正しいが、二つのさいころの和は等確率ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q05",
+    "chosen_answer": "5/36",
+    "rationale": "公平かつ独立な色付きさいころなので36個の順序付き結果が等確率。和が8になるのは5通りで、確率は5/36=5/36。1/12は和が8かつ赤の目が青の目以下の同時事象なら3/36として正しいが、設問は逆順の二通りも含む。1/11は2～12の11個の和ラベル自体を等確率に選ぶ別の試行なら正しいが、二つのさいころの和は等確率ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q01",
+    "chosen_answer": "12",
+    "rationale": "指定の分け方で第一四分位数は(3+5)/2=4、第三四分位数は(14+18)/2=16。四分位範囲は16−4=12。17/2は全体の中央値、20は最大値−最小値の範囲を問うなら正しいが、四分位範囲ではない。四分位数の定義も設問中に明記され、方式による曖昧さはない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q02",
+    "chosen_answer": "11",
+    "rationale": "指定の分け方で第一四分位数は(4+8)/2=6、第三四分位数は(15+19)/2=17。四分位範囲は17−6=11。10は全体の中央値、22は最大値−最小値の範囲を問うなら正しいが、四分位範囲ではない。四分位数の定義も設問中に明記され、方式による曖昧さはない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q03",
+    "chosen_answer": "31/2",
+    "rationale": "指定の分け方で第一四分位数は(2+6)/2=4、第三四分位数は(17+22)/2=39/2。四分位範囲は39/2−4=31/2。21/2は全体の中央値、25は最大値−最小値の範囲を問うなら正しいが、四分位範囲ではない。四分位数の定義も設問中に明記され、方式による曖昧さはない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q04",
+    "chosen_answer": "13",
+    "rationale": "指定の分け方で第一四分位数は(5+9)/2=7、第三四分位数は(18+22)/2=20。四分位範囲は20−7=13。14は全体の中央値、25は最大値−最小値の範囲を問うなら正しいが、四分位範囲ではない。四分位数の定義も設問中に明記され、方式による曖昧さはない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q05",
+    "chosen_answer": "27/2",
+    "rationale": "指定の分け方で第一四分位数は(6+10)/2=8、第三四分位数は(19+24)/2=43/2。四分位範囲は43/2−8=27/2。13は全体の中央値、27は最大値−最小値の範囲を問うなら正しいが、四分位範囲ではない。四分位数の定義も設問中に明記され、方式による曖昧さはない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q01",
+    "chosen_answer": "2",
+    "rationale": "12=4×3なので√12=2√3。3は1より大きい平方数を因数にもたず、正の整数という条件でk=2と一意に決まる。他の選択肢3はm、4は取り出す平方因数k²の値なら正しいが、どちらも問われたkではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q02",
+    "chosen_answer": "3",
+    "rationale": "45=9×5なので√45=3√5。5は1より大きい平方数を因数にもたず、正の整数という条件でk=3と一意に決まる。他の選択肢5はm、9は取り出す平方因数k²の値なら正しいが、どちらも問われたkではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q03",
+    "chosen_answer": "4",
+    "rationale": "112=16×7なので√112=4√7。7は1より大きい平方数を因数にもたず、正の整数という条件でk=4と一意に決まる。他の選択肢7はm、16は取り出す平方因数k²の値なら正しいが、どちらも問われたkではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q04",
+    "chosen_answer": "5",
+    "rationale": "75=25×3なので√75=5√3。3は1より大きい平方数を因数にもたず、正の整数という条件でk=5と一意に決まる。他の選択肢3はm、25は取り出す平方因数k²の値なら正しいが、どちらも問われたkではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q05",
+    "chosen_answer": "6",
+    "rationale": "252=36×7なので√252=6√7。7は1より大きい平方数を因数にもたず、正の整数という条件でk=6と一意に決まる。他の選択肢7はm、36は取り出す平方因数k²の値なら正しいが、どちらも問われたkではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q01",
+    "chosen_answer": "2",
+    "rationale": "因数分解すると(x+5)(x−2)=0で、二つの実数解は-5と2。大小比較により大きい方は2。-5は小さい方の解を問う場合、-3は二解の和を問う場合なら正しいが、設問の「大きい方」ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q02",
+    "chosen_answer": "7",
+    "rationale": "因数分解すると(x−3)(x−7)=0で、二つの実数解は3と7。大小比較により大きい方は7。3は小さい方の解を問う場合、10は二解の和を問う場合なら正しいが、設問の「大きい方」ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q03",
+    "chosen_answer": "-1",
+    "rationale": "因数分解すると(x+8)(x+1)=0で、二つの実数解は-8と-1。大小比較により大きい方は-1。-8は小さい方の解を問う場合、-9は二解の和を問う場合なら正しいが、設問の「大きい方」ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q04",
+    "chosen_answer": "9",
+    "rationale": "因数分解すると(x−4)(x−9)=0で、二つの実数解は4と9。大小比較により大きい方は9。4は小さい方の解を問う場合、13は二解の和を問う場合なら正しいが、設問の「大きい方」ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q05",
+    "chosen_answer": "6",
+    "rationale": "因数分解すると(x+4)(x−6)=0で、二つの実数解は-4と6。大小比較により大きい方は6。-4は小さい方の解を問う場合、2は二解の和を問う場合なら正しいが、設問の「大きい方」ではどちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q01",
+    "chosen_answer": "10",
+    "rationale": "yの値はそれぞれ2と32なので、変化の割合は(32−(2))/(4−(1))=30/3=10。30はyの増加量を問う場合なら正しい。6は係数2×xの増加量=2×3で、関数がy=2xならyの増加量として正しいが、指定された二次関数の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q02",
+    "chosen_answer": "-15",
+    "rationale": "yの値はそれぞれ48と3なので、変化の割合は(3−(48))/(-1−(-4))=-45/3=-15。-45はyの増加量を問う場合なら正しい。9は係数3×xの増加量=3×3で、関数がy=3xならyの増加量として正しいが、指定された二次関数の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q03",
+    "chosen_answer": "3",
+    "rationale": "yの値はそれぞれ4と25なので、変化の割合は(25−(4))/(5−(-2))=21/7=3。21はyの増加量を問う場合なら正しい。7は係数1×xの増加量=1×7で、関数がy=1xならyの増加量として正しいが、指定された二次関数の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q04",
+    "chosen_answer": "-12",
+    "rationale": "yの値はそれぞれ-2と-50なので、変化の割合は(-50−(-2))/(5−(1))=-48/4=-12。-48はyの増加量を問う場合なら正しい。-8は係数-2×xの増加量=-2×4で、関数がy=-2xならyの増加量として正しいが、指定された二次関数の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q05",
+    "chosen_answer": "-4",
+    "rationale": "yの値はそれぞれ36と16なので、変化の割合は(16−(36))/(2−(-3))=-20/5=-4。-20はyの増加量を問う場合なら正しい。20は係数4×xの増加量=4×5で、関数がy=4xならyの増加量として正しいが、指定された二次関数の変化の割合ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q01",
+    "chosen_answer": "144 cm²",
+    "rationale": "三平方の定理から他方の辺の長さの二乗は13²−5²=169−25=144 cm²。64 cm²は二つの既知の長さの差の二乗を問う場合、194 cm²は13 cmと5 cmを直角を挟む二辺とする別の直角三角形の斜辺の二乗なら正しいが、設問は13 cmが斜辺であると明記しており、どちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q02",
+    "chosen_answer": "225 cm²",
+    "rationale": "三平方の定理から他方の辺の長さの二乗は17²−8²=289−64=225 cm²。81 cm²は二つの既知の長さの差の二乗を問う場合、353 cm²は17 cmと8 cmを直角を挟む二辺とする別の直角三角形の斜辺の二乗なら正しいが、設問は17 cmが斜辺であると明記しており、どちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q03",
+    "chosen_answer": "576 cm²",
+    "rationale": "三平方の定理から他方の辺の長さの二乗は25²−7²=625−49=576 cm²。324 cm²は二つの既知の長さの差の二乗を問う場合、674 cm²は25 cmと7 cmを直角を挟む二辺とする別の直角三角形の斜辺の二乗なら正しいが、設問は25 cmが斜辺であると明記しており、どちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q04",
+    "chosen_answer": "441 cm²",
+    "rationale": "三平方の定理から他方の辺の長さの二乗は29²−20²=841−400=441 cm²。81 cm²は二つの既知の長さの差の二乗を問う場合、1241 cm²は29 cmと20 cmを直角を挟む二辺とする別の直角三角形の斜辺の二乗なら正しいが、設問は29 cmが斜辺であると明記しており、どちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q05",
+    "chosen_answer": "1225 cm²",
+    "rationale": "三平方の定理から他方の辺の長さの二乗は37²−12²=1369−144=1225 cm²。625 cm²は二つの既知の長さの差の二乗を問う場合、1513 cm²は37 cmと12 cmを直角を挟む二辺とする別の直角三角形の斜辺の二乗なら正しいが、設問は37 cmが斜辺であると明記しており、どちらも除かれる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  }
+]

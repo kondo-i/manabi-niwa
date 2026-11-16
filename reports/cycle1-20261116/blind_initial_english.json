@@ -1,0 +1,484 @@
+[
+  {
+    "id": "C1-ENG-G1-F01-Q01",
+    "chosen_answer": "Is",
+    "rationale": "Ken は三人称単数で、同級生であるかをたずねる be 動詞の疑問文なので Is を使う。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F01-Q02",
+    "chosen_answer": "Does your sister walk to school?",
+    "rationale": "一般動詞 walk の習慣をたずね、主語 your sister は三人称単数なので Does＋主語＋原形になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F01-Q03",
+    "chosen_answer": "Do",
+    "rationale": "主語 they の一般動詞 like の疑問文なので Do を使い、応答の they do とも一致する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F01-Q04",
+    "chosen_answer": "Is",
+    "rationale": "Rina が今家にいるかをたずねる文で、単数主語の be 動詞は Is になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F01-Q05",
+    "chosen_answer": "Are we next?",
+    "rationale": "we に対応する be 動詞は are で、疑問文では主語の前に置く。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F02-Q01",
+    "chosen_answer": "泳ぐ力があること。",
+    "rationale": "泳げることを紹介する場面の can は能力を表す。予定や義務は述べていない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F02-Q02",
+    "chosen_answer": "自分が使う許可を求める。",
+    "rationale": "持ち主に Can I use ...? と聞いているため、話し手自身の使用許可を求める発言である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F02-Q03",
+    "chosen_answer": "友達にドアを開けてもらう。",
+    "rationale": "荷物で両手がふさがった場面の Can you ... please? はドアを開ける依頼になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F02-Q04",
+    "chosen_answer": "荷物を運ぶ機能がある。",
+    "rationale": "説明書の can carry はロボットの能力・機能を示し、運搬の完了や進行は示さない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F02-Q05",
+    "chosen_answer": "今はこの部屋を使ってよい。",
+    "rationale": "図書館員が解錠して伝える You can use ... は使用の許可を表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F03-Q01",
+    "chosen_answer": "made",
+    "rationale": "yesterday の完了した過去の出来事なので make の過去形 made を使う。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F03-Q02",
+    "chosen_answer": "see",
+    "rationale": "過去の疑問文は Did＋主語＋動詞の原形で、see が入る。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F03-Q03",
+    "chosen_answer": "watch",
+    "rationale": "did not の後は動詞の原形になるため watch が入る。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F03-Q04",
+    "chosen_answer": "did",
+    "rationale": "Did you go ...? に対する肯定の短い答えは Yes, I did. になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F03-Q05",
+    "chosen_answer": "Taro studied English last Saturday.",
+    "rationale": "last Saturday に行った行為を述べるため study の過去形 studied を使う。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F04-Q01",
+    "chosen_answer": "are running",
+    "rationale": "今進行中の動作なので be＋動詞の ing 形を使い、Two dogs は複数なので are になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F04-Q02",
+    "chosen_answer": "Is Misaki reading a book now?",
+    "rationale": "単数主語 Misaki の現在進行形の疑問文は Is＋主語＋reading になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F04-Q03",
+    "chosen_answer": "am not watching",
+    "rationale": "I の現在進行形の否定文は am not＋動詞の ing 形で作る。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F04-Q04",
+    "chosen_answer": "am cooking",
+    "rationale": "I に対応する am と cooking で今進行中の調理を表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G1-F04-Q05",
+    "chosen_answer": "We are waiting for our friend now.",
+    "rationale": "複数主語 we に are waiting を続け、今友達を待っている動作を表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q01",
+    "chosen_answer": "must not",
+    "rationale": "博物館の規則による禁止なので must not を使う。have to は義務、do not have to は不必要である。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q02",
+    "chosen_answer": "明日、鉛筆を持参する必要はない。",
+    "rationale": "do not have to は持参義務がないことを表す。持参の禁止でも義務でもない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q03",
+    "chosen_answer": "このコースではヘルメットの着用が必要だ。",
+    "rationale": "安全規則としての must wear は着用義務を表す。禁止や不要という意味にはならない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q04",
+    "chosen_answer": "練習の後に部屋を掃除しなければならない。",
+    "rationale": "規則の have to clean は練習後の掃除を義務づける。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "chosen_answer": "have to",
+    "rationale": "提出の必要・義務を表す have to が日本語と合う。must not と do not have to は意味が異なる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F02-Q01",
+    "chosen_answer": "駅まで走る必要はなかった。",
+    "rationale": "did not have to run は過去の不必要を表す。禁止・不可能や実際に走ったかどうかは断定しない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F02-Q02",
+    "chosen_answer": "夕食を作る必要はなかったが、作った。",
+    "rationale": "did not have to が必要のなさを、but she did が実際に作ったことをそれぞれ明示する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F02-Q03",
+    "chosen_answer": "実際に制服を着たかどうか。",
+    "rationale": "Yesterday により時は昨日、did not have to により着用義務なしと分かるが、実際の着用は決まらない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F02-Q04",
+    "chosen_answer": "トムにはその行事を手伝う必要がなかった。",
+    "rationale": "did not have to help が示すのは手伝う必要のなさだけで、手伝ったかどうかは分からない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F02-Q05",
+    "chosen_answer": "I did not have to bring my lunch yesterday.",
+    "rationale": "did not have to が昨日の持参義務のなさを表し、実際の持参有無を確定しない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q01",
+    "chosen_answer": "to borrow",
+    "rationale": "図書館へ行った目的は to＋動詞の原形で表し、to borrow some books になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "chosen_answer": "新鮮な空気を入れること。",
+    "rationale": "to get some fresh air は窓を開けた目的である新鮮な空気の取り入れを表す。他の二択の学習・調査は述べていない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [
+      "軽微な訳の範囲差：get some fresh air は「新鮮な空気を吸う／取り入れる」を表し、「空気を入れる」は室内へ入れるという解釈を補う。窓を開ける場面では自然で、他の二択も正解になるわけではない。正答選択の確信は高い。"
+    ]
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q03",
+    "chosen_answer": "to catch",
+    "rationale": "早起きの目的は to catch the train と不定詞で表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q04",
+    "chosen_answer": "ヒロは来訪者と話すために英語を勉強する。",
+    "rationale": "studies English が行為で、to talk with visitors がその目的になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q05",
+    "chosen_answer": "I need this box to make a toy.",
+    "rationale": "箱を必要とする目的は to make a toy と to＋動詞の原形で表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "chosen_answer": "彩のクラスの生徒全員。",
+    "rationale": "比較範囲は of all the students in her class と明示され、学校全員や女子だけには広げたり狭めたりできない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "chosen_answer": "今示している三つのかばん。",
+    "rationale": "of these three bags が比較対象を現在示す三つに限定している。所有物全体や店内全体は述べていない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q03",
+    "chosen_answer": "一年の月の中では、二月の日数が最も少ない。",
+    "rationale": "month of the year の比較は一年の各月の長さで、日の長さや季節の長さの比較ではない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q04",
+    "chosen_answer": "今示した四曲の中で、私はこの曲が一番好きだ。",
+    "rationale": "Of these four songs が四曲という範囲、I like が話し手の好みを表す。他者全体の人気や全世界の曲には拡張できない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q05",
+    "chosen_answer": "This is the oldest of all my books.",
+    "rationale": "私の所有する本の範囲は all my books であり、our や their では所有者が変わる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q01",
+    "chosen_answer": "for",
+    "rationale": "現在まで継続する居住期間 three years には for を使う。since は通常開始時点を導く。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q02",
+    "chosen_answer": "found",
+    "rationale": "yesterday の終了した出来事を標準的な英語で述べるので過去形 found を使う。現在完了の二択は合わない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q03",
+    "chosen_answer": "二〇二一年から今までここに住んでいる。",
+    "rationale": "今の住まいの紹介という文脈で have lived と since 2021 は二〇二一年から現在までの継続を表す。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q04",
+    "chosen_answer": "これまでに京都を訪れたことがあるか。",
+    "rationale": "Have you ever visited ...? は現在までの訪問経験の有無をたずねる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q05",
+    "chosen_answer": "鍵をなくし、その結果、今ドアを開けられない。",
+    "rationale": "has lost が鍵をなくした現在への結果を、so 以下が現在ドアを開けられない結果を明示する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q01",
+    "chosen_answer": "written",
+    "rationale": "手紙が書かれる受け身の関係なので過去分詞 written が letter を後ろから修飾する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q02",
+    "chosen_answer": "made",
+    "rationale": "自転車が作られる受け身の関係なので過去分詞 made が bicycle を修飾する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q03",
+    "chosen_answer": "その物語。",
+    "rationale": "written by Yumi は story を修飾し、夕美が書いた対象はその物語と分かる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "chosen_answer": "話し手の兄弟が撮影した。",
+    "rationale": "写真についての taken by my brother は、兄弟を撮影の行為者として示す。写された人物や保管者は示していない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q05",
+    "chosen_answer": "花が私にくれたかばんは青い。",
+    "rationale": "given to me by Hana は花を贈り手、私を受け手とし、主節がかばんの青色を述べる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q01",
+    "chosen_answer": "who",
+    "rationale": "先行詞 friend は人で、後続節の主語となる関係代名詞 who が適する。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q02",
+    "chosen_answer": "takes",
+    "rationale": "関係節の主語 that は単数の a camera を受け、現在の機能を説明する一般動詞は takes になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "chosen_answer": "恵美。",
+    "rationale": "Emi wrote の主語 Emi がこの本の作者として明示されている。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q04",
+    "chosen_answer": "話し手の兄弟である少年。",
+    "rationale": "who helped us が boy を説明し、その少年が my brother だと述べている。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q05",
+    "chosen_answer": "that",
+    "rationale": "目的格の関係代名詞 that は省略でき、This is the picture I painted. でも同じ作者と絵の関係を保つ。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F04-Q01",
+    "chosen_answer": "where the station is",
+    "rationale": "know の目的語になる間接疑問は where＋主語＋動詞の語順で、単数 station には is を使う。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F04-Q02",
+    "chosen_answer": "when the game starts",
+    "rationale": "間接疑問は when＋主語＋動詞で、単数主語 the game の現在形は starts になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F04-Q03",
+    "chosen_answer": "why she is crying",
+    "rationale": "間接疑問は why＋主語＋動詞の語順で、進行形には is crying が必要になる。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F04-Q04",
+    "chosen_answer": "I know how he comes to school.",
+    "rationale": "間接疑問の中は how＋he＋comes の語順となり、普段の通学に現在形を使う。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  },
+  {
+    "id": "C1-ENG-G3-F04-Q05",
+    "chosen_answer": "where they went",
+    "rationale": "過去の間接疑問は where＋主語＋過去形で、yesterday とも一致する。did と went を重ねたり疑問文の倒置を使ったりしない。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": []
+  }
+]

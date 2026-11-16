@@ -1,0 +1,939 @@
+[
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "field": "prompt",
+    "before": "英文の内容を保つ日本語を選びなさい。\nAya is the tallest of all the students in her class.",
+    "after": "次の英文で、最上級の比較の範囲として明示されている集団を選びなさい。\nAya is the tallest of all the students in her class.",
+    "reason": "旧和訳の「女子の中で最長身」は原文の弱い帰結として真になりうるため、範囲として明示された集団の同一性を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "field": "choices",
+    "before": [
+      "彩はクラスの生徒全員の中で最も背が高い。",
+      "彩はクラスの女子生徒の中で最も背が高い。",
+      "彩は学校の生徒全員の中で最も背が高い。"
+    ],
+    "after": [
+      "彩のクラスの生徒全員。",
+      "彩のクラスの女子全員。",
+      "彩の学校の生徒全員。"
+    ],
+    "reason": "旧和訳の「女子の中で最長身」は原文の弱い帰結として真になりうるため、範囲として明示された集団の同一性を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "field": "correct_answer",
+    "before": "彩はクラスの生徒全員の中で最も背が高い。",
+    "after": "彩のクラスの生徒全員。",
+    "reason": "旧和訳の「女子の中で最長身」は原文の弱い帰結として真になりうるため、範囲として明示された集団の同一性を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "field": "explanation",
+    "before": "of all the students in her classは、彩のクラスの生徒全員を比較の範囲にしている。女子生徒だけに比較の範囲を狭めてはいない。学校全体に比較の範囲を広げてはいない。最上級の後で、誰と誰を比べているかを囲んで確かめよう。",
+    "after": "of all the students in her classは、彩のクラスの生徒全員を比較の範囲にしている。女子だけを表す語句はなく、比較の範囲を女子に狭めてはいない。学校全体を表す語句はなく、比較の範囲を学校に広げてはいない。最上級の後で、誰と誰を比べているかを囲んで確かめよう。",
+    "reason": "旧和訳の「女子の中で最長身」は原文の弱い帰結として真になりうるため、範囲として明示された集団の同一性を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "all_students_as_girls_only",
+        "reason": "女子生徒だけに比較の範囲を狭めてはいない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "class_as_whole_school",
+        "reason": "学校全体に比較の範囲を広げてはいない。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "all_students_as_girls_only",
+        "reason": "女子だけを表す語句はなく、比較の範囲を女子に狭めてはいない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "class_as_whole_school",
+        "reason": "学校全体を表す語句はなく、比較の範囲を学校に広げてはいない。"
+      }
+    ],
+    "reason": "旧和訳の「女子の中で最長身」は原文の弱い帰結として真になりうるため、範囲として明示された集団の同一性を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q01",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "彩はクラスの生徒全員の中で最も背が高い。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "彩がクラスの女子でも最長身なら女子限定の文も真かを試した。",
+          "result": "女子生徒だけに比較の範囲を狭めてはいない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "彩が実際に学校でも最長身である状況を試した。",
+          "result": "学校全体に比較の範囲を広げてはいない。"
+        }
+      ],
+      "c": "女子で最長身という弱い帰結はありうるが、設問は原文の比較範囲を保つ和訳を選ぶ。",
+      "d": "女子だけへの限定や学校全体への拡大は、たまたま真でも原文の情報範囲を保たない。",
+      "e": "全員という語は原文のallに対応し、正答側だけの根拠のない限定語ではない。",
+      "f": "解説で「彩はクラスの女子生徒の中で最も背が高い。」を退ける理由は女子生徒だけに比較の範囲を狭めてはいない。「彩は学校の生徒全員の中で最も背が高い。」を退ける理由は学校全体に比較の範囲を広げてはいない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "一つの誤答は女子の部分集合なら事実として成り立つことがある。設問を「内容を保つ日本語」に限定し、論理的に導ける文一般を問わない。"
+      ],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "彩のクラスの生徒全員。",
+        "method": "作者が正答を知った状態で、of以下の名詞句の範囲を解き直した。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "彩がクラス最長身なら女子でも最長身になりうるという旧選択肢の弱い帰結を見つけた。",
+          "result": "真になりうる和訳文の選択をやめ、of以下が明示する比較集団を直接選ぶ問いに修正した。女子の集団は原文の指定範囲ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "彩が学校でも最長身である状況を試した。",
+          "result": "学校での順位は両立しうるが、明示された比較の集団はher classなので学校全体は選べない。"
+        }
+      ],
+      "c": "女子はクラスの生徒の部分集合だが、問うのは導ける順位でなくof句が指定する集団の同一性である。",
+      "d": "in her classをin her schoolに替えない限り学校全体にはならず、all the studentsをthe girlsに替えない限り女子だけにはならない。",
+      "e": "of句を自力で読み、classとall studentsの範囲を組み合わせる技能を問う。正答の日本語を問いに記載していない。",
+      "f": "解説は女子への縮小と学校への拡大をそれぞれ原文の語句から退ける。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "旧和訳の「女子の中で最長身」は原文の弱い帰結として真になりうるため、範囲として明示された集団の同一性を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q03",
+    "field": "choices",
+    "before": [
+      "その物語。",
+      "その物語の書き手。",
+      "その物語の読者。"
+    ],
+    "after": [
+      "その物語。",
+      "その書き手。",
+      "その読者。"
+    ],
+    "reason": "選択肢の内容を保ちながら語句の長さを5/6/5字に近づけ、正答だけが短い外形の手がかりを弱めた。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "その物語。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "夕美が作中の書き手という登場人物を書く場合を試した。",
+          "result": "書き手は夕美自身であり、夕美が書き手という人を執筆したのではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "夕美が読者の人物像を文章で書く場合を試した。",
+          "result": "読者という語は原文になく、夕美が読者を書いたことも述べていない。"
+        }
+      ],
+      "c": "物語・書き手・読者はいずれも文章の同分野だが、修飾される対象と動作主を分けた。",
+      "d": "登場人物や読者像は追加すれば執筆対象になるが、原文のwrittenが修飾する名詞はThe storyである。",
+      "e": "書いた対象を名詞と修飾句の関係から読む設問であり、正答を日本語で先出ししていない。",
+      "f": "解説で「その物語の書き手。」を退ける理由は書き手は夕美自身であり、夕美が書き手という人を執筆したのではない。「その物語の読者。」を退ける理由は読者という語は原文になく、夕美が読者を書いたことも述べていない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "その物語。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "夕美が作中の書き手という登場人物を書く場合を試した。",
+          "result": "書き手は夕美自身であり、夕美が書き手という人を執筆したのではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "夕美が読者の人物像を文章で書く場合を試した。",
+          "result": "読者という語は原文になく、夕美が読者を書いたことも述べていない。"
+        }
+      ],
+      "c": "物語・書き手・読者はいずれも文章の同分野だが、修飾される対象と動作主を分けた。",
+      "d": "登場人物や読者像は追加すれば執筆対象になるが、原文のwrittenが修飾する名詞はThe storyである。",
+      "e": "書いた対象を名詞と修飾句の関係から読む設問であり、正答を日本語で先出ししていない。",
+      "f": "解説は、書き手を作品そのものと取り違える読みと、未記載の読者を対象にする読みを別々に退けている。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "選択肢の内容を保ちながら語句の長さを5/6/5字に近づけ、正答だけが短い外形の手がかりを弱めた。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "field": "prompt",
+    "before": "次の英文の内容を保つ日本語を選びなさい。\nThe photo taken by my brother is on the desk.",
+    "after": "次の英文のtaken by my brotherという語句は、兄弟のどの役割を示していますか。\nThe photo taken by my brother is on the desk.",
+    "reason": "brotherを兄と断定していた訳を兄弟に修正。自撮りで撮影者・被写体の両文が真になりうるため、taken byが示す役割を直接問う形式に変更。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "field": "choices",
+    "before": [
+      "兄が撮った写真が机の上にある。",
+      "兄を撮った写真が机の上にある。",
+      "兄の机を撮った写真がここにある。"
+    ],
+    "after": [
+      "話し手の兄弟が撮影した。",
+      "話し手の兄弟が写された。",
+      "話し手の兄弟が保管した。"
+    ],
+    "reason": "brotherを兄と断定していた訳を兄弟に修正。自撮りで撮影者・被写体の両文が真になりうるため、taken byが示す役割を直接問う形式に変更。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "field": "correct_answer",
+    "before": "兄が撮った写真が机の上にある。",
+    "after": "話し手の兄弟が撮影した。",
+    "reason": "brotherを兄と断定していた訳を兄弟に修正。自撮りで撮影者・被写体の両文が真になりうるため、taken byが示す役割を直接問う形式に変更。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "field": "explanation",
+    "before": "taken by my brotherは兄が写真を撮ったことを示し、on the deskは写真のある場所を示す。by my brotherの兄は撮影した側であり、撮影された対象とは述べていない。机は写真の置かれた場所であって、兄の所有物や被写体とは述べていない。byの後の撮影者と、主文の写真の場所を分けて確かめよう。",
+    "after": "taken by my brotherではby以下が撮影の動作主を示し、話し手の兄弟が撮影したことを表す。by my brotherは動作主を示すので、写真に写された側の情報を表す語句ではない。takenは撮影されたという意味で、保管した行為はこの語句に述べられていない。過去分詞の表す動作と、byの後の動作主を確かめよう。",
+    "reason": "brotherを兄と断定していた訳を兄弟に修正。自撮りで撮影者・被写体の両文が真になりうるため、taken byが示す役割を直接問う形式に変更。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "photographer_as_photo_subject",
+        "reason": "by my brotherの兄は撮影した側であり、撮影された対象とは述べていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "location_as_owned_photo_subject",
+        "reason": "机は写真の置かれた場所であって、兄の所有物や被写体とは述べていない。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "photographer_as_photo_subject",
+        "reason": "by my brotherは動作主を示すので、写真に写された側の情報を表す語句ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "taking_as_storage",
+        "reason": "takenは撮影されたという意味で、保管した行為はこの語句に述べられていない。"
+      }
+    ],
+    "reason": "brotherを兄と断定していた訳を兄弟に修正。自撮りで撮影者・被写体の両文が真になりうるため、taken byが示す役割を直接問う形式に変更。"
+  },
+  {
+    "id": "C1-ENG-G3-F02-Q04",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "兄が撮った写真が机の上にある。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "兄が自撮りをした写真なら兄を撮ったとも言えるか試した。",
+          "result": "by my brotherの兄は撮影した側であり、撮影された対象とは述べていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "兄の机を撮影して机上に置いた場合を試した。",
+          "result": "机は写真の置かれた場所であって、兄の所有物や被写体とは述べていない。"
+        }
+      ],
+      "c": "撮影者・被写体・置き場所は別の役割であり、同じ内容の言い換えにはならない。",
+      "d": "自撮りや机の写真でもありうるが、英文だけでその被写体や机の所有者を付け加えることはできない。",
+      "e": "兄と机の語を同分野の選択肢に保ち、写真の役割関係を読む設問にした。",
+      "f": "解説で「兄を撮った写真が机の上にある。」を退ける理由はby my brotherの兄は撮影した側であり、撮影された対象とは述べていない。「兄の机を撮った写真がここにある。」を退ける理由は机は写真の置かれた場所であって、兄の所有物や被写体とは述べていない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "自撮りなど追加条件下で誤答文自体が真になる場合はあるが、「原文の内容を保つ日本語」の条件では役割の追加を認めない。"
+      ],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "話し手の兄弟が撮影した。",
+        "method": "作者が正答を知った状態で、takenの動作とbyの動作主を解き直した。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "兄弟の自撮り写真なら撮影した側と写された側が両方真になる状況を見つけた。",
+          "result": "写真全体の真偽でなくtaken byという語句が示す文法上の役割を直接問う形に修正した。byが示すのは撮影の動作主である。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "撮影者が写真を机に保管する場合を試した。",
+          "result": "保管は別の行為であり、taken byという語句が表す撮影の役割にはならない。"
+        }
+      ],
+      "c": "my brotherは兄か弟かを区別しないため、旧訳の「兄」を「兄弟」に修正した。撮影者と被写体と保管者は同義ではない。",
+      "d": "by my brotherをof my brotherに替えると被写体を示せるが現文とは別構造。takenをkeptなどに替えない限り保管にはならない。",
+      "e": "問う語句の範囲をtaken by my brotherに明示し、置き場所のon the deskは撮影者を変えない。",
+      "f": "解説はbyが動作主を示すことから被写体の読みを退け、takenが撮影であることから保管の読みを退ける。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "brotherを兄と断定していた訳を兄弟に修正。自撮りで撮影者・被写体の両文が真になりうるため、taken byが示す役割を直接問う形式に変更。"
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "field": "prompt",
+    "before": "次の英文の内容に合う文を選びなさい。\nThis is the book that Emi wrote.",
+    "after": "次の英文で、この本を書いたと明示されている人を選びなさい。\nThis is the book that Emi wrote.",
+    "reason": "旧誤答「恵美がこの本を読んだ」は作者も読者であれば同時に真になりうるため、関係節が書き手として明示する人を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "field": "choices",
+    "before": [
+      "恵美がこの本を書いた。",
+      "恵美がこの本を読んだ。",
+      "この本が恵美について書いた。"
+    ],
+    "after": [
+      "恵美。",
+      "話し手。",
+      "恵美の友人。"
+    ],
+    "reason": "旧誤答「恵美がこの本を読んだ」は作者も読者であれば同時に真になりうるため、関係節が書き手として明示する人を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "field": "correct_answer",
+    "before": "恵美がこの本を書いた。",
+    "after": "恵美。",
+    "reason": "旧誤答「恵美がこの本を読んだ」は作者も読者であれば同時に真になりうるため、関係節が書き手として明示する人を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "field": "explanation",
+    "before": "that Emi wroteではEmiが書き手で、thatが指すthe bookが書かれた対象である。wroteは書いたという意味であり、読んだとは述べていない。書いた主語はEmiであり、本が恵美について書いたという役割にはならない。関係代名詞の後ろにある主語と、欠けている目的語を確かめよう。",
+    "after": "that Emi wroteではEmiがwroteの主語であり、恵美がこの本を書いたことを表す。関係節の主語はEmiであり、話し手が書いたとは述べていない。恵美の友人という人物は原文に登場せず、書き手として示されていない。関係代名詞の後ろにある主語と、欠けている目的語を確かめよう。",
+    "reason": "旧誤答「恵美がこの本を読んだ」は作者も読者であれば同時に真になりうるため、関係節が書き手として明示する人を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "write_as_read",
+        "reason": "wroteは書いたという意味であり、読んだとは述べていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "relative_object_as_subject",
+        "reason": "書いた主語はEmiであり、本が恵美について書いたという役割にはならない。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "speaker_as_relative_subject",
+        "reason": "関係節の主語はEmiであり、話し手が書いたとは述べていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "added_person_as_relative_subject",
+        "reason": "恵美の友人という人物は原文に登場せず、書き手として示されていない。"
+      }
+    ],
+    "reason": "旧誤答「恵美がこの本を読んだ」は作者も読者であれば同時に真になりうるため、関係節が書き手として明示する人を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G3-F03-Q03",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "恵美がこの本を書いた。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "作者が自分の本も読んだ場合を試した。",
+          "result": "wroteは書いたという意味であり、読んだとは述べていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "恵美についての自伝なら第三の選択肢が言い換えになるか試した。",
+          "result": "書いた主語はEmiであり、本が恵美について書いたという役割にはならない。"
+        }
+      ],
+      "c": "読む行為は書く行為と同義ではなく、the bookはwroteの目的語に当たる。",
+      "d": "作者の読書や自伝の内容は追加情報で、関係節の主語Emiと目的語bookの関係を変えない。",
+      "e": "英文の行為者と対象を読む設問であり、正答の和文は問題文に示していない。",
+      "f": "解説で「恵美がこの本を読んだ。」を退ける理由はwroteは書いたという意味であり、読んだとは述べていない。「この本が恵美について書いた。」を退ける理由は書いた主語はEmiであり、本が恵美について書いたという役割にはならない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "恵美。",
+        "method": "作者が正答を知った状態でEmiがwroteの主語であることを解き直した。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "話し手も共著者なら話し手が書いたとも真になる状況を試した。",
+          "result": "問うのは実際の全著者ではなく、関係節で書き手として明示されている人なのでEmiのみを選ぶ。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "恵美の友人が代筆した事情を追加した。",
+          "result": "友人は原文に書かれておらず、関係節が明示する主語Emiの代わりにはならない。"
+        }
+      ],
+      "c": "主語Emiは話し手や友人と同義ではなく、同一人物とする指示もない。著者が読者を兼ねるという旧選択肢の意味の重なりを除いた。",
+      "d": "話し手を作者として明示するなら関係節の主語Iが必要で、友人ならEmiの友人を示す別の主語が必要になる。",
+      "e": "英文のEmiが書き手であることは読み取れるが、設問側に作者の日本語名を先に置いていない。",
+      "f": "解説は関係節の実際の主語Emiを根拠に、話し手と友人という未記載の書き手をそれぞれ退ける。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "旧誤答「恵美がこの本を読んだ」は作者も読者であれば同時に真になりうるため、関係節が書き手として明示する人を直接問う形に修正。"
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "field": "prompt",
+    "before": "次の英文で、窓を開けた目的として述べていることを選びなさい。\nMika opened the window to get some fresh air.",
+    "after": "次の英文で、美香がドアを閉めた目的として述べていることを選びなさい。\nMika closed the door to keep the room warm.",
+    "reason": "別コンテキスト解答で、旧get some fresh airの和訳「新鮮な空気を入れる」は室内へ入れる動作を補うという範囲ずれが指摘された。目的句の行為と対象が完全に一致するkeep the room warmと「部屋を暖かく保つ」に題材ごと置き換え、同familyの図書借用・列車・英語学習・玩具制作とは重ならない目的にした。"
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "field": "choices",
+    "before": [
+      "新鮮な空気を入れること。",
+      "窓の開け方を習うこと。",
+      "新鮮な空気を調べること。"
+    ],
+    "after": [
+      "部屋を暖かく保つこと。",
+      "部屋を静かに保つこと。",
+      "部屋を明るく保つこと。"
+    ],
+    "reason": "別コンテキスト解答で、旧get some fresh airの和訳「新鮮な空気を入れる」は室内へ入れる動作を補うという範囲ずれが指摘された。目的句の行為と対象が完全に一致するkeep the room warmと「部屋を暖かく保つ」に題材ごと置き換え、同familyの図書借用・列車・英語学習・玩具制作とは重ならない目的にした。"
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "field": "correct_answer",
+    "before": "新鮮な空気を入れること。",
+    "after": "部屋を暖かく保つこと。",
+    "reason": "別コンテキスト解答で、旧get some fresh airの和訳「新鮮な空気を入れる」は室内へ入れる動作を補うという範囲ずれが指摘された。目的句の行為と対象が完全に一致するkeep the room warmと「部屋を暖かく保つ」に題材ごと置き換え、同familyの図書借用・列車・英語学習・玩具制作とは重ならない目的にした。"
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "field": "explanation",
+    "before": "to get some fresh airが窓を開けた目的を表す。窓の開け方を習うという内容は英文に書かれていない。空気について調査するという内容はget some fresh airの意味ではない。行為の後のto不定詞が何を目的として加えているか確かめよう。",
+    "after": "to keep the room warmが、ドアを閉めた目的である部屋を暖かく保つことを表す。warmは温度が暖かいことを示し、静かさを表す語ではない。warmは温度が暖かいことを示し、明るさを表す語ではない。行為を表す部分と、to以下が加える目的を分けて確かめよう。",
+    "reason": "別コンテキスト解答で、旧get some fresh airの和訳「新鮮な空気を入れる」は室内へ入れる動作を補うという範囲ずれが指摘された。目的句の行為と対象が完全に一致するkeep the room warmと「部屋を暖かく保つ」に題材ごと置き換え、同familyの図書借用・列車・英語学習・玩具制作とは重ならない目的にした。"
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "purpose_as_learning_method",
+        "reason": "窓の開け方を習うという内容は英文に書かれていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "getting_air_as_studying_air",
+        "reason": "空気について調査するという内容はget some fresh airの意味ではない。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "warmth_as_quietness",
+        "reason": "warmは温度が暖かいことを示し、静かさを表す語ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "warmth_as_brightness",
+        "reason": "warmは温度が暖かいことを示し、明るさを表す語ではない。"
+      }
+    ],
+    "reason": "別コンテキスト解答で、旧get some fresh airの和訳「新鮮な空気を入れる」は室内へ入れる動作を補うという範囲ずれが指摘された。目的句の行為と対象が完全に一致するkeep the room warmと「部屋を暖かく保つ」に題材ごと置き換え、同familyの図書借用・列車・英語学習・玩具制作とは重ならない目的にした。"
+  },
+  {
+    "id": "C1-ENG-G2-F03-Q02",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "新鮮な空気を入れること。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "窓の操作を練習する授業中という事情を加えた。",
+          "result": "窓の開け方を習うという内容は英文に書かれていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "空気調査のため換気をする実験場面を加えた。",
+          "result": "空気について調査するという内容はget some fresh airの意味ではない。"
+        }
+      ],
+      "c": "空気を得ることと空気を調べることは別の行為で、上位語と下位語の同時正解ではない。",
+      "d": "追加の学習や調査の目的は両立しうるが、英文が述べたto get some fresh airの意味には含まれない。",
+      "e": "英文から目的を読み取る技能であり、設問に目的の日本語を先に示していない。",
+      "f": "解説で「窓の開け方を習うこと。」を退ける理由は窓の開け方を習うという内容は英文に書かれていない。「新鮮な空気を調べること。」を退ける理由は空気について調査するという内容はget some fresh airの意味ではない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "部屋を暖かく保つこと。",
+        "method": "作者が正答を知った状態で、closedの行為とto keepの目的、warmの対象範囲を解き直した。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "騒音を防ぐためにもドアを閉める状況なら、静かに保つ目的も実際にはあると試した。",
+          "result": "複数の目的がありうるが、英文が目的として述べるのはwarmという温度の状態であり、quietの静かさは明示されていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "ドアを閉めると照明がつく装置があり、部屋を明るく保つ目的もある状況を試した。",
+          "result": "その装置や明るさは追加条件であり、to keep the room warmが述べる目的には含まれない。"
+        }
+      ],
+      "c": "暖かさ・静かさ・明るさは同じ部屋の状態を表すが、それぞれ温度・音・光の異なる性質であり、上位語・下位語・同義語の競合ではない。",
+      "d": "keep the room quietなら静かに、keep the room brightなら明るくとなるが、提示のwarmをそのまま当てて両誤答の意味にすることはできない。",
+      "e": "日本語の問いは閉めた行為だけを示し、目的の暖かさは先出ししていない。英文のto以下を読めば目的を解けることは意図した技能である。",
+      "f": "解説はto keepの目的関係を明示し、warmが温度を表す根拠から静かさ・明るさの各誤答を別々に退ける。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。別コンテキスト解答者の範囲ずれの懸念を受けて修正し、作者が再点検した。Claudeの内容監査ではない。"
+    },
+    "reason": "別コンテキスト解答で、旧get some fresh airの和訳「新鮮な空気を入れる」は室内へ入れる動作を補うという範囲ずれが指摘された。目的句の行為と対象が完全に一致するkeep the room warmと「部屋を暖かく保つ」に題材ごと置き換え、同familyの図書借用・列車・英語学習・玩具制作とは重ならない目的にした。"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "choices",
+    "before": [
+      "今示している三つのかばん。",
+      "店に置いてある全てのかばん。",
+      "話し手が持っている全てのかばん。"
+    ],
+    "after": [
+      "今示している三つのかばん全て。",
+      "店に置いてある全てのかばん。",
+      "話し手が持っている全てのかばん。"
+    ],
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "correct_answer",
+    "before": "今示している三つのかばん。",
+    "after": "今示している三つのかばん全て。",
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "今示している三つのかばん。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "店に三つしかかばんがない場合を試した。",
+          "result": "店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "話し手の所有かばんがちょうどこの三つという場合を試した。",
+          "result": "話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。"
+        }
+      ],
+      "c": "三つの集合が店や所有物とたまたま一致しても、文が定める範囲はthese three bagsである。",
+      "d": "店や所有という条件は追加しないと成立せず、これらの場所や所有者は英文から決まらない。",
+      "e": "対象を英文の語句から読む。選択肢の「全て」は範囲拡大という誤概念に対応し、絶対語一般を誤答の印にする意図ではない。",
+      "f": "解説で「店に置いてある全てのかばん。」を退ける理由は店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。「話し手が持っている全てのかばん。」を退ける理由は話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "今示している三つのかばん全て。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "店に三つしかかばんがない場合を試した。",
+          "result": "店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "話し手の所有かばんがちょうどこの三つという場合を試した。",
+          "result": "話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。"
+        }
+      ],
+      "c": "三つの集合が店や所有物とたまたま一致しても、文が定める範囲はthese three bagsである。",
+      "d": "店や所有という条件は追加しないと成立せず、これらの場所や所有者は英文から決まらない。",
+      "e": "全てを三択すべてに置いて、限定語の有無を正答の手がかりにしない。比較範囲は英文のthese three bagsから判断する。",
+      "f": "解説で「店に置いてある全てのかばん。」を退ける理由は店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。「話し手が持っている全てのかばん。」を退ける理由は話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q02",
+    "field": "prompt",
+    "before": "「昨日、この鍵を見つけました」と、終わった過去の出来事を伝えます。標準的な英文の空所を選びなさい。\nI (   ) this key yesterday.",
+    "after": "「昨日、この鍵を見つけました」と、終わった過去の出来事を伝えます。これに合う標準的な英文はどれか。",
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q02",
+    "field": "choices",
+    "before": [
+      "found",
+      "have found",
+      "have been finding"
+    ],
+    "after": [
+      "I found this key yesterday.",
+      "I have found this key yesterday.",
+      "I have been finding this key yesterday."
+    ],
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q02",
+    "field": "correct_answer",
+    "before": "found",
+    "after": "I found this key yesterday.",
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G3-F01-Q02",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "found",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "米語でjustと単純過去を使う例を代用できるか試した。",
+          "result": "have foundという現在完了を、特定の過去の時点yesterdayとこの形で結びつけない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "昨日から何度も同じ鍵を見つけている状況を試した。",
+          "result": "have been findingは現在まで続く動作の形で、一度の発見を昨日の出来事として述べる条件に合わない。"
+        }
+      ],
+      "c": "foundと現在完了の二つの形は発見という行為を同じにし、時点と相の条件だけを変えている。",
+      "d": "justを含む地域差の例ではなくyesterdayを明示した標準的な文で、反復も「一度の昨日の発見」という指定とは違う。",
+      "e": "yesterdayが活用選択の根拠になる意図された文法問題。正答のfoundは本文に示していない。",
+      "f": "解説で「have found」を退ける理由はhave foundという現在完了を、特定の過去の時点yesterdayとこの形で結びつけない。「have been finding」を退ける理由はhave been findingは現在まで続く動作の形で、一度の発見を昨日の出来事として述べる条件に合わない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "I found this key yesterday.",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "米語でjustと単純過去を使う例を代用できるか試した。",
+          "result": "have foundという現在完了を、特定の過去の時点yesterdayとこの形で結びつけない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "昨日から何度も同じ鍵を見つけている状況を試した。",
+          "result": "have been findingは現在まで続く動作の形で、一度の発見を昨日の出来事として述べる条件に合わない。"
+        }
+      ],
+      "c": "foundと現在完了の二つの形は発見という行為を同じにし、時点と相の条件だけを変えている。",
+      "d": "justを含む地域差の例ではなくyesterdayを明示した標準的な文で、反復も「一度の昨日の発見」という指定とは違う。",
+      "e": "三択を全文の同じ文型で示し、単語対複語という表示型の違いを除いた。語数の差は時制の形によって残るが、このfamilyの別問には現在完了が正答のものもあり、最短が常に正答とはしない。",
+      "f": "解説で「have found」を退ける理由はhave foundという現在完了を、特定の過去の時点yesterdayとこの形で結びつけない。「have been finding」を退ける理由はhave been findingは現在まで続く動作の形で、一度の発見を昨日の出来事として述べる条件に合わない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "最終の正答隠し自己点検・機械候補を受けた連動修正（Claude判定ではない）"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "choices",
+    "before": [
+      "今示している三つのかばん全て。",
+      "店に置いてある全てのかばん。",
+      "話し手が持っている全てのかばん。"
+    ],
+    "after": [
+      "この三つのかばん全て。",
+      "店に置いてある全てのかばん。",
+      "話し手が持っている全てのかばん。"
+    ],
+    "reason": "最終正答隠し再解答で見つかった0％別解またはtheseの範囲差を修正（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "correct_answer",
+    "before": "今示している三つのかばん全て。",
+    "after": "この三つのかばん全て。",
+    "reason": "最終正答隠し再解答で見つかった0％別解またはtheseの範囲差を修正（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "explanation",
+    "before": "of these three bagsが、今示している三つのかばんを比較の対象としている。店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。theseが指す対象と、of以下の範囲を確かめよう。",
+    "after": "of these three bagsが、この三つのかばんを比較の対象としている。店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。theseが指す対象と、of以下の範囲を確かめよう。",
+    "reason": "最終正答隠し再解答で見つかった0％別解またはtheseの範囲差を修正（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F04-Q02",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "今示している三つのかばん全て。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "店に三つしかかばんがない場合を試した。",
+          "result": "店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "話し手の所有かばんがちょうどこの三つという場合を試した。",
+          "result": "話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。"
+        }
+      ],
+      "c": "三つの集合が店や所有物とたまたま一致しても、文が定める範囲はthese three bagsである。",
+      "d": "店や所有という条件は追加しないと成立せず、これらの場所や所有者は英文から決まらない。",
+      "e": "全てを三択すべてに置いて、限定語の有無を正答の手がかりにしない。比較範囲は英文のthese three bagsから判断する。",
+      "f": "解説で「店に置いてある全てのかばん。」を退ける理由は店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。「話し手が持っている全てのかばん。」を退ける理由は話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "この三つのかばん全て。",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "店に三つしかかばんがない場合を試した。",
+          "result": "店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "話し手の所有かばんがちょうどこの三つという場合を試した。",
+          "result": "話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。"
+        }
+      ],
+      "c": "三つの集合が店や所有物とたまたま一致しても、文が定める範囲はthese three bagsである。",
+      "d": "theseを物理的に見せている場合に限定しない。「この三つ」と訳し、店や所有という条件は文に追加しない。",
+      "e": "全てを三択すべてに置いて、限定語の有無を正答の手がかりにしない。比較範囲は英文のthese three bagsから判断する。",
+      "f": "解説で「店に置いてある全てのかばん。」を退ける理由は店の商品全体を示す語句はなく、比較範囲を店全体には広げられない。「話し手が持っている全てのかばん。」を退ける理由は話し手の持ち物全体を示す語句はなく、所有しているかばんを比べる文ではない。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "reason": "最終正答隠し再解答で見つかった0％別解またはtheseの範囲差を修正（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "field": "prompt",
+    "before": "「金曜日までにこの用紙を提出する必要があります」という意味が近くなるように、空所を選びなさい。\nYou (   ) hand in this form by Friday.",
+    "after": "提出の案内に次の二文があります。\nYou have to hand in the form by Friday. You do not have to print it.\n二文が示す提出と印刷の必要性として、適切なものはどれか。",
+    "reason": "最終候補文脈確認で見つかった同じ知識の逆引きを、複数対象の必要性を読む問題へ再作成（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "field": "choices",
+    "before": [
+      "have to",
+      "do not have to",
+      "must not"
+    ],
+    "after": [
+      "金曜日までの提出は必要だが、印刷する必要はない。",
+      "金曜日までの提出は不要だが、印刷する必要がある。",
+      "金曜日までの提出は必要だが、印刷してはいけない。"
+    ],
+    "reason": "最終候補文脈確認で見つかった同じ知識の逆引きを、複数対象の必要性を読む問題へ再作成（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "field": "correct_answer",
+    "before": "have to",
+    "after": "金曜日までの提出は必要だが、印刷する必要はない。",
+    "reason": "最終候補文脈確認で見つかった同じ知識の逆引きを、複数対象の必要性を読む問題へ再作成（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "field": "explanation",
+    "before": "have toは提出する必要があるという義務を表し、指定の意味に合う。do not have toでは提出する必要がないという意味になる。must notでは提出してはいけないという禁止になる。肯定のmustも義務を表すが、不要や禁止の表現と区別しよう。",
+    "after": "最初の文は金曜日までの提出を義務とし、次の文は印刷を不要としている。提出と印刷の必要性を逆にした説明は、二つの動作への肯定・否定の対応を取り違えている。印刷が不要ということは印刷の禁止ではないため、印刷してはいけないとは読めない。次は動作ごとに義務・不要・禁止を分けて確かめよう。",
+    "reason": "最終候補文脈確認で見つかった同じ知識の逆引きを、複数対象の必要性を読む問題へ再作成（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "field": "misconceptions",
+    "before": [
+      {
+        "choice_index": 1,
+        "tag": "required_as_optional",
+        "reason": "do not have toでは提出する必要がないという意味になる。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "required_as_forbidden",
+        "reason": "must notでは提出してはいけないという禁止になる。"
+      }
+    ],
+    "after": [
+      {
+        "choice_index": 1,
+        "tag": "obligation_targets_swapped",
+        "reason": "have toは提出に、do not have toは印刷に対応するため、その必要性を入れ替えてはいけない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "unnecessary_printing_as_prohibited",
+        "reason": "印刷する必要がないことは、印刷してはいけないという禁止を意味しない。"
+      }
+    ],
+    "reason": "最終候補文脈確認で見つかった同じ知識の逆引きを、複数対象の必要性を読む問題へ再作成（ChatGPT自己点検）"
+  },
+  {
+    "id": "C1-ENG-G2-F01-Q05",
+    "field": "self_audit",
+    "before": {
+      "a": {
+        "solved_answer": "have to",
+        "method": "作者が正答を知った状態で文脈・文法から解き直した自己点検。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "金曜日までなら提出してもしなくてもよい規則を試した。",
+          "result": "do not have toでは提出する必要がないという意味になる。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "個人情報の都合で提出禁止という規則を試した。",
+          "result": "must notでは提出してはいけないという禁止になる。"
+        }
+      ],
+      "c": "have toと肯定のmustはこの義務場面で置換できるため、肯定のmustは別の選択肢に置いていない。",
+      "d": "任意と禁止のどちらも、提出の必要を明示する日本語の条件に合わない。",
+      "e": "by Fridayは期限を指定するだけで、予定時刻や提出済みの事実は追加していない。",
+      "f": "解説で「do not have to」を退ける理由はdo not have toでは提出する必要がないという意味になる。「must not」を退ける理由はmust notでは提出してはいけないという禁止になる。正答の根拠と次に見る箇所も記載。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPTによる敵対的自己点検。Claudeの内容監査ではない。"
+    },
+    "after": {
+      "a": {
+        "solved_answer": "金曜日までの提出は必要だが、印刷する必要はない。",
+        "method": "登録正答既知の制作担当が二つの動作の必要性を解き直した。盲検ではない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "提出は任意で印刷のみ必要な別の案内を考えた。",
+          "result": "提示文の肯定は提出、否定は印刷に付いており、その別案内とは対応が逆になる。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "印刷を禁止する別の学校規則が併存する状況を考えた。",
+          "result": "本問が問うのは提示二文が示す必要性であり、別の規則は追加できず、不要から禁止を導けない。"
+        }
+      ],
+      "c": "必要性の対象を入れ替える誤答と、印刷を禁止する誤答を区別した。正答の上下位概念として両立する選択肢はない。",
+      "d": "提出と印刷は同じ用紙に関わるが別の行為なので、同じ必要性を一括して適用しない。",
+      "e": "英文から動作ごとの条件を読み取る意図された技能。先行問題の単純な和訳から穴埋めへという逆引きは除去した。",
+      "f": "第2文は動作の入替え、第3文は不要と禁止の混同を退け、最終文は動作別に確認する練習を示す。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT制作者の自己点検。have toの単純逆引きという意味重複候補を受けて再作成。Claude監査ではない。"
+    },
+    "reason": "最終候補文脈確認で見つかった同じ知識の逆引きを、複数対象の必要性を読む問題へ再作成（ChatGPT自己点検）"
+  }
+]

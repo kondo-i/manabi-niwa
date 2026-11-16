@@ -1,0 +1,542 @@
+[
+  {
+    "id": "C1-SCI-G1-F01-Q01",
+    "chosen_answer": "2 g/cm³",
+    "rationale": "固体の体積は50−20=30 cm³なので、密度は60÷30=2 g/cm³。3は沈める前の水20 cm³、1.2は沈めた後の全体50 cm³を分母にした値で、物体の体積ではない。3が密度なら物体20 cm³、1.2なら50 cm³である必要があり、指定された前後差30 cm³と両立しない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "e34fc0bb21fdf556065f3a94bd11a8629b8c05e27199aa49e877834bc2daf27f"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q02",
+    "chosen_answer": "4 g/cm³",
+    "rationale": "固体の体積は48−30=18 cm³、密度は72÷18=4 g/cm³。2.4になるには固体30 cm³、1.5になるには48 cm³が必要で、それぞれ沈める前・後の読みを固体体積と誤認した場合の値。完全に沈め、溶解・吸水・気泡・出入りがない条件から前後差18 cm³を使う。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a224b6cbdf596251fc6bfbca8eece1e6a076aedd7de69e07e862b50ad4b8b44d"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q03",
+    "chosen_answer": "1.5 g/cm³",
+    "rationale": "固体の体積は60−24=36 cm³、密度は54÷36=1.5 g/cm³。2.25には固体24 cm³、0.9には60 cm³が必要だが、それらは水の前・後の読みそのもので、前後差36 cm³とは異なる。明示された沈め方等の条件で別解を除ける。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "9e6819597bb31df17debd0429e770e070bfd4b2cbce3c9e9257ae820ba856f0a"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q04",
+    "chosen_answer": "4.5 g/cm³",
+    "rationale": "固体の体積は60−40=20 cm³、密度は90÷20=4.5 g/cm³。1.5には固体60 cm³、2.25には40 cm³が必要だが、その二つは水の後・前の読み。水の出入り等がないので物体体積は差20 cm³に定まる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "afd4cf6041e269789e4a3f3af352a00c9c3df57a63367097a5984060eed49a3c"
+  },
+  {
+    "id": "C1-SCI-G1-F01-Q05",
+    "chosen_answer": "2.5 g/cm³",
+    "rationale": "固体の体積は30−12=18 cm³、密度は45÷18=2.5 g/cm³。1.5には固体30 cm³、3.75には12 cm³が必要で、後・前の水の読みをそのまま使う場合に限る。前後差18 cm³を使う条件が明示されている。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "fbc174f031f4cd2edd06e279aeb944cb13b68de955ce0f5bef5a4acbe90f1573"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q01",
+    "chosen_answer": "20 %",
+    "rationale": "水溶液全体は4+16=20 gなので、溶質の質量割合は4÷20×100=20 %。25 %は水だけを分母とした4÷16、80 %は水の質量割合16÷20で、問われている溶質の質量パーセント濃度とは異なる。全溶解・出入りなしの条件で20 gに定まる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "03ad6a8c3cbfaba1879758a005396b0240a7b16ea55933aaaafdcaeeaa519a9b"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q02",
+    "chosen_answer": "36 %",
+    "rationale": "水溶液全体は9+16=25 g、9÷25×100=36 %。56.25 %は溶媒16 gを分母にした比、0.36は百分率にする前の無次元割合であり、0.36 %ではない。0.36 %が濃度なら全25 g中のXは0.09 gとなり、提示9 gと矛盾する。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "afec9e47ccf5eb465c1a7f622ee62520a919eb1169b9ce3f4b5704291b91f7b1"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q03",
+    "chosen_answer": "37.5 %",
+    "rationale": "水溶液全体は15+25=40 g、15÷40×100=37.5 %。60 %は水25 gを分母とした比、62.5 %は水25 gの水溶液全体に占める割合である。溶質Xの濃度を尋ねているので両者は別解にならない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "e9fbd5b9606805a934cf720d414b619c21cbe437c2b1cc5b3dcb2dd51463f6cd"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q04",
+    "chosen_answer": "60 %",
+    "rationale": "水溶液全体は30+20=50 g、30÷50×100=60 %。150 %は水のみを分母とした30÷20×100であり、全体に占める割合ではない。0.6は百分率換算前の割合で、0.6 %なら全50 g中のXは0.3 gとなり提示量と矛盾する。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "d836379a7f0ab45f3ecc6c73cde4692095338b316eb97a0bd79a3a8c217b8ab6"
+  },
+  {
+    "id": "C1-SCI-G1-F02-Q05",
+    "chosen_answer": "60 %",
+    "rationale": "水溶液全体は6+4=10 g、6÷10×100=60 %。150 %は溶媒だけに対する質量比6÷4×100である。0.6は百分率換算前の割合で、0.6 %なら全10 g中のXは0.06 gとなり、提示6 gと両立しない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "e0f3d81def92c5df67ccaff5a805a1c3f6af05a11738379741379edd84186f32"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q01",
+    "chosen_answer": "75 g",
+    "rationale": "60℃で溶けているXは80×150÷100=120 g、20℃で溶けていられるXは30×150÷100=45 gなので、析出量は120−45=75 g。45 gは冷却後も溶ける量、50 gは水100 gで同じ冷却をした場合の析出量。水150 g・水の損失なし・無水結晶の条件で除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a3ecbf6ba6a0029a5a2b32432e4370e5153a5a34e12feabd3e5b1e344659bf00"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q02",
+    "chosen_answer": "20 g",
+    "rationale": "60℃で28 g、20℃で8 gまで溶けるため、析出量は28−8=20 g。8 gは残る溶質量、50 gは水100 gに対する析出量である。水は40 gと明示され、蒸発等もないのでどちらも別解にならない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "104ce1d81cecfaaa18fecca25b93211c2306826f3524a07dffc275e1c6572298"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q03",
+    "chosen_answer": "100 g",
+    "rationale": "60℃で90×2=180 g、20℃で40×2=80 gまで溶け、差100 gが析出する。80 gは溶けたまま残る量、50 gは水100 gの場合の析出量。水200 gが維持される条件から区別できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "32ac5dfd57bb06356f087f6de5c0aafc4f16d19616710df78d8cdcd8c961fdbf"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q04",
+    "chosen_answer": "5 g",
+    "rationale": "水25 gなので、60℃の溶質は60×0.25=15 g、20℃で残る溶質は40×0.25=10 g。析出量は5 g。10 gは残存溶質、20 gは水100 gを使った場合の析出量で、水25 gと無蒸発等の条件により除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "59d5e88c38df631026e77c2a2044ded0f1f41567159b5df38b97140ad361d6d0"
+  },
+  {
+    "id": "C1-SCI-G1-F03-Q05",
+    "chosen_answer": "30 g",
+    "rationale": "60℃で75×0.6=45 g、20℃で25×0.6=15 gまで溶けるので30 g析出する。15 gは冷却後の残存溶質、50 gは水100 gでの析出量。水60 gと指定され、結晶に水が入らないので水量の補正による別解もない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "c66c97a3f656e4827f180b4fbd0cf563e1df139417da7121a8c7c8e426c4955f"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q01",
+    "chosen_answer": "4 cm",
+    "rationale": "伸びは力に比例するので2×2÷1=4 cm。14 cmはばね全長を問う場合の値で、伸びとは区別されている。1 cmは力に反比例する場合の値だが、比例すると明示されているため除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a5f1c59ab17ae4b6b474f2990c75190cdd0759e0843bdb22c0bfd265c250a319"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q02",
+    "chosen_answer": "7.5 cm",
+    "rationale": "伸びは3×5÷2=7.5 cm。15.5 cmは自然長8 cmを加えた全長、1.2 cmは伸びが力に反比例する場合の値3×2÷5である。問う量と比例条件が明示され、他の選択肢は正答にならない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "229f1becce8d7af7b22a57fa3354323193fadaae698932c908a29f59ef45d166"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q03",
+    "chosen_answer": "0.75 cm",
+    "rationale": "伸びは1.5×0.25÷0.5=0.75 cm。12.75 cmは自然長を加えた全長、3 cmは伸びが力に反比例する場合の値である。自然長からの伸びと比例関係の指定で除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "c8dc0ebdbc23aa75091769c5941f28e75c87f9fbe6991fd814f8bcf6db15ddb5"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q04",
+    "chosen_answer": "12.5 cm",
+    "rationale": "伸びは2.5×5÷1=12.5 cm。18.5 cmは全長を問う場合、0.5 cmは伸びが力に反比例する場合の値になる。設問は伸びを問い、弾性範囲での比例を明示している。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "7a0db3f9882beb7414cad294e83f7fe4f001b2aca6168585c62d903f0025226b"
+  },
+  {
+    "id": "C1-SCI-G1-F04-Q05",
+    "chosen_answer": "2 cm",
+    "rationale": "伸びは4×1÷2=2 cm。17 cmは自然長15 cmを足した全長、8 cmは力に反比例する場合の値。伸びを問い、伸びと力の比例を指定しているので別解はない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "e0e205b68d1b64e454f050c591d524d477c8fb1528d26444273b75a7bfc1aae3"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q01",
+    "chosen_answer": "0.5 A",
+    "rationale": "オームの法則I=V/Rより6÷12=0.5 A。抵抗12 Ωのまま2 Aにするには24 V、72 Aには864 Vが必要で、提示6 Vと両立しない。温度一定・オームの法則成立の指定から抵抗変化による別解もない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "ee906fc7f7479e3c89bcfd3d029764402093b1bda8605c2f7b57f651b06a0962"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q02",
+    "chosen_answer": "0.4 A",
+    "rationale": "I=4÷10=0.4 A。抵抗10 Ωのまま2.5 Aなら25 V、40 Aなら400 Vが必要だが、実際は4 Vである。法則成立と温度一定の条件で他の選択肢を除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "4ef2c8f9296cd53dd22e5ab191ae9353fa80e6a96a6a064282a161bb9ccd53bf"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q03",
+    "chosen_answer": "0.8 A",
+    "rationale": "I=12÷15=0.8 A。抵抗15 Ωで1.25 Aなら18.75 V、180 Aなら2700 Vが必要となり、指定12 Vに合わない。オームの法則成立と一定温度の条件下で一意に求まる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "cc9eb35da6eaeb7ca4ba1b8e0e0c0ffb8497046fcdfc62b39326562dbd82cee5"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q04",
+    "chosen_answer": "1.25 A",
+    "rationale": "I=5÷4=1.25 A。抵抗4 Ωで0.8 Aになる電圧は3.2 V、20 Aになる電圧は80 Vで、いずれも提示5 Vとは異なる。抵抗値と法則が明示されているため別解にならない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "ab5f398f42d777d90caae326263f390e0d77d2bf0495ed3bfeb26be8772a6028"
+  },
+  {
+    "id": "C1-SCI-G2-F01-Q05",
+    "chosen_answer": "2.5 A",
+    "rationale": "I=10÷4=2.5 A。抵抗4 Ωで0.4 Aなら1.6 V、40 Aなら160 Vが必要で、指定10 Vでは成り立たない。温度一定で抵抗が保たれる条件も示されている。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "3031692262660208699db8639d996bc3ac19c6172897b946163d91fa08594764"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q01",
+    "chosen_answer": "60 J",
+    "rationale": "電力は6×0.5=3 W、電力量は3×20=60 J。3 Jになるのは同じ電力で1 s、120 Jになるのは40 s使った場合である。使用時間20 sと電圧・電流一定の条件から除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "1b8712ab9b692e76bc8965a3291b266d4b398f5c1de969b4ca696bdb48f86f1b"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q02",
+    "chosen_answer": "480 J",
+    "rationale": "電力は6×2=12 W、電力量は12×40=480 J。同じ電力なら240 Jは20 s、12 Jは1 sの場合の値であり、指定40 sではない。時間内に消費した電力量をJで求めるため480 Jとなる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "409d38517be3dbda78a8118686c56d5db5712ee7d1c371f881d8ddde934b5605"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q03",
+    "chosen_answer": "120 J",
+    "rationale": "電力は6×0.4=2.4 W、電力量は2.4×50=120 J。300 Jは同じ電力で125 s、2.4 Jは1 s使った場合の値である。50 s一定条件と両立しない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "3e5c6cde5c8d56160b56a9f9d005f63aa21f90f7f727d0d1f6dd72693ab10184"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q04",
+    "chosen_answer": "900 J",
+    "rationale": "電力は10×1.5=15 W、電力量は15×60=900 J。600 Jなら同じ電力で40 s、15 Jなら1 sである。指定60 sおよび一定の電圧・電流により区別できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a3ba32130e3335d2542bc5304870c79ef6e4e9ccf7de6f528450c5bd7308c715"
+  },
+  {
+    "id": "C1-SCI-G2-F02-Q05",
+    "chosen_answer": "288 J",
+    "rationale": "電力は12×0.8=9.6 W、電力量は9.6×30=288 J。360 Jなら同じ電力で37.5 s、9.6 Jなら1 sとなり、指定30 sではない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "67f603ac951c3e4ba9ad22e816a59f43201133659ca54289ba273f4efa67a392"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q01",
+    "chosen_answer": "2.5 g",
+    "rationale": "結び付く酸素は2÷4=0.5 g、酸化銅は2+0.5=2.5 g。0.5 gは酸素だけの質量。10 gは銅:酸素=1:4なら成り立つが、指定比は4:1である。完全反応・単一生成物・損失なしの条件で一意になる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "2fe64e8890c00ed62e7e4bd0c662a9e46253899a68122d2445886a04feab54e4"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q02",
+    "chosen_answer": "5 g",
+    "rationale": "銅4 gには酸素1 gが結び付き、酸化銅は5 gとなる。1 gは酸素の質量だけ。3 gにするには正しい生成量5 gから2 gの損失等が必要だが、損失なしと明示され、銅質量より小さい生成量にもできない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "bbff85698c24c0fe3ca5798281a7f9652b8e4a53d4d18f04b4e79b1f67e3e751"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q03",
+    "chosen_answer": "7.5 g",
+    "rationale": "酸素は6÷4=1.5 gで、酸化銅の質量は6+1.5=7.5 g。1.5 gは酸素のみ。30 gになるのは酸素24 gを結び付ける銅:酸素=1:4の場合だが、4:1指定に反する。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "76053fd6e31b2f93efcd990c189940e5fad9a49610d6031f4d02fb4f8ad28548"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q04",
+    "chosen_answer": "10 g",
+    "rationale": "酸素は8÷4=2 g、生成物は8+2=10 g。2 gは結び付く酸素だけ。6 gとなるには正しい生成量10 gから4 gの損失等が必要だが、そのような損失は明示的に除かれている。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "56a3301e9daf879207e2c919f97def4d7cbadd84803d9b67ee4840685b07eb4c"
+  },
+  {
+    "id": "C1-SCI-G2-F03-Q05",
+    "chosen_answer": "12.5 g",
+    "rationale": "結び付く酸素は10÷4=2.5 g、酸化銅は10+2.5=12.5 g。2.5 gは酸素だけの質量。50 gは銅:酸素=1:4なら成り立つが、設問の4:1と異なる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "de0f1eec74790492b33bfe6a4979243fafc18003ef924e03eb304d2cc401065d"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q01",
+    "chosen_answer": "60 %",
+    "rationale": "湿度は10.38÷17.3×100=60 %。40 %は飽和まで不足する割合を問う場合の値で、湿度ではない。0.6 %なら水蒸気は1 m³中0.1038 gが必要となり、提示10.38 gと異なる。割合0.6を百分率にする必要がある。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "3f05a784cee61adadef5472acec22995ccdaad2c1fbaa6d9f55383e5b7a80c4b"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q02",
+    "chosen_answer": "40 %",
+    "rationale": "湿度は3.76÷9.4×100=40 %。60 %は飽和に足りない割合。0.4 %なら水蒸気は0.0376 g/m³となり、提示3.76 g/m³と合わない。提示値をそのまま用いる指定により一意になる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "31c170606e66d8428c747ac1f0525c496f04e21a5634cac90860371dcfd58cd1"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q03",
+    "chosen_answer": "75 %",
+    "rationale": "湿度は9.6÷12.8×100=75 %。25 %は飽和まで不足する割合である。0.75 %なら水蒸気は0.096 g/m³である必要があり、提示9.6 g/m³と一致しない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a952b94f2358e9d23234d5a781ab072b26805a46016dc8c548af3a1dd732c3dd"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q04",
+    "chosen_answer": "25 %",
+    "rationale": "湿度は5.775÷23.1×100=25 %。75 %は飽和まで不足する割合を表す。0.25 %なら水蒸気0.05775 g/m³が必要で、提示5.775 g/m³ではない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "94f506e4cb82d69ae488f5d4614908af7c0f572434176e8d3e328d5a4a0aaf5c"
+  },
+  {
+    "id": "C1-SCI-G2-F04-Q05",
+    "chosen_answer": "80 %",
+    "rationale": "湿度は24.32÷30.4×100=80 %。20 %は飽和まで不足する割合。0.8 %なら水蒸気は0.2432 g/m³となる必要があり、提示24.32 g/m³と両立しない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "4460f8c9ba59eaa871ef3dc1f65dcde0de35b42caae66a8fdf1e3a62913b3d3f"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q01",
+    "chosen_answer": "3.25 m/s",
+    "rationale": "総距離8+18=26 mを総時間2+6=8 sで割り、26÷8=3.25 m/s。13 m/sは総距離を最初の区間の2 sだけで割った値で、全時間を含めない。3.5 m/sは区間平均4と3の単純平均で、同じ時間ずつ進めば成立するが、時間2 sと6 sは異なる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "ca150a49db62d78066def624399298a8d2760984791041d58b01de23057e402c"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q02",
+    "chosen_answer": "3.6 m/s",
+    "rationale": "総距離15+21=36 m、総時間3+7=10 sより3.6 m/s。12 m/sは最初の3 sだけを総時間とした値。4 m/sは区間平均5と3の単純平均で、両区間が同じ時間の場合なら成立するが、3 sと7 sの指定に反する。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "b16234aeee508eb51f31e57b182ad04df9f1837b7993fa796efdf3dc2ff8607f"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q03",
+    "chosen_answer": "6 m/s",
+    "rationale": "総距離24+6=30 m、総時間3+2=5 sなので6 m/s。10 m/sは総距離を最初の3 sのみで割った値。5.5 m/sは区間平均8と3の単純平均で、区間時間が同じ場合の方法だが、本問では3 sと2 sで異なる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "1478e7b49a12a5604ed8f8a2e8a46a2b66dd3353f80a37d1f6758cb9a35cd1c6"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q04",
+    "chosen_answer": "4.25 m/s",
+    "rationale": "総距離10+24=34 m、総時間2+6=8 sなので4.25 m/s。4.5 m/sは区間平均5と4の単純平均で、時間が等しい区間の場合なら使えるが本問の2 sと6 sでは使えない。17 m/sは総距離を最初の2 sのみで割った値。停止時間なしの指定で追加時間もない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "87233ccaad9ba760c65f5939dd5a17424a1fe9772bcd2dfc92da2bdb8f4cce68"
+  },
+  {
+    "id": "C1-SCI-G3-F01-Q05",
+    "chosen_answer": "4.2 m/s",
+    "rationale": "総距離20+1=21 m、総時間4+1=5 sより4.2 m/s。5.25 m/sは最初の4 sだけを総時間とした値。3 m/sは区間平均5と1の単純平均で、二つの区間時間が等しい場合なら成立するが、本問は4 sと1 sである。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a41f32245aa6c421bc77a6f10261e416c1f1f0a4522a46ec9b6fb4b7e033a766"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q01",
+    "chosen_answer": "5 W",
+    "rationale": "引く力の仕事は10×4=40 J、平均の仕事率は40÷8=5 W。同じ仕事で40 Wなら所要時間1 s、20 Wなら2 sでなければならず、指定8 sと違う。進行方向と力の向きが等しく、他の力の仕事を含めないので仕事量も定まる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "ca9846bdd568fcd8610e092c21f9182b25744c47f55b040b7e13a783177f8a66"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q02",
+    "chosen_answer": "30 W",
+    "rationale": "引く力の仕事は12×10=120 J、平均の仕事率は120÷4=30 W。4.8 Wなら同じ仕事に25 s、120 Wなら1 sかかる場合の値だが、指定は4 sである。他の力の有無はこの引く力自体の仕事率を変えない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "cc9ab1c316da6d9b816afcf0e1398c4596a127ca26325bbdf3cad2d475447426"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q03",
+    "chosen_answer": "30 W",
+    "rationale": "引く力の仕事は15×6=90 J、平均の仕事率は90÷3=30 W。同じ仕事が90 Wになるのは1 s、7.5 Wになるのは12 sで行われる場合。3 sと明示されているため別解にならない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "9156415b14edd85a23acf33406a4d083329edcb9f6ac417c9022eefe50ce1a89"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q04",
+    "chosen_answer": "4 W",
+    "rationale": "引く力の仕事は8×3=24 J、平均の仕事率は24÷6=4 W。同じ仕事で16 Wなら1.5 s、24 Wなら1 sで行う必要がある。実際の時間は6 sであり、力と移動の向きも一致している。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "c434774b8e2577aa2456fcc3a91c19277bad2abafacd155ef4d195a891920ffb"
+  },
+  {
+    "id": "C1-SCI-G3-F02-Q05",
+    "chosen_answer": "9.6 W",
+    "rationale": "引く力の仕事は6×8=48 J、平均の仕事率は48÷5=9.6 W。3.75 Wなら同じ仕事に12.8 s、48 Wなら1 sの場合の値で、指定5 sとは異なる。平均値を問うので途中の速さの変化は影響しない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "54c44b75624cb106947574f1324e5e7d3fa1dfdacb9a0785eedeb7c06b1a1b5f"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q01",
+    "chosen_answer": "25 J",
+    "rationale": "初めは静止し、位置エネルギーは2×10×1.25=25 J。摩擦・空気抵抗・回転を除くなめらかな斜面で、基準面では位置エネルギー0 Jなので運動エネルギー25 Jとなる。同じ質量と重力なら16 Jには初期高さ0.8 m、2.5 Jには0.125 mが必要で、指定1.25 mに合わない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a5948ef390fceae2070dd8cf5542598a7e6b4618d84020ae038a1732d8891a00"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q02",
+    "chosen_answer": "7.5 J",
+    "rationale": "初期位置エネルギーは1.5×10×0.5=7.5 J。静止から出発し、損失と回転のない条件で基準面での運動エネルギーになる。0.75 Jなら同じ質量・重力で初期高さ0.05 m、30 Jなら2 mが必要で、指定0.5 mと異なる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "d7567b36c67629fab5feea814e2b2fb8ddb35626fd82ff0832c2370d60ab7b17"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q03",
+    "chosen_answer": "10 J",
+    "rationale": "初期位置エネルギー0.4×10×2.5=10 Jが、基準面で運動エネルギーに移る。同じ質量・重力で1.6 Jなら高さ0.4 m、1 Jなら高さ0.25 mである必要があり、指定2.5 mとは違う。初速・摩擦・空気抵抗・回転による補正も明示条件で除かれている。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "555030e09f305d0f87e75bb8a3ba11ebbbd19626bd4e53c6254cf5c16925abb3"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q04",
+    "chosen_answer": "3.2 J",
+    "rationale": "初期位置エネルギーは0.8×10×0.4=3.2 J。静止から滑り、指定された損失等のない条件で基準面で全て運動エネルギーとなる。0.32 Jなら同じ質量・重力で高さ0.04 m、20 Jなら2.5 mが必要で、指定0.4 mではない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "25403ec4dadae305838e66ce9621da7f970d41826ea3de7f40eaf63b4cbb56f4"
+  },
+  {
+    "id": "C1-SCI-G3-F03-Q05",
+    "chosen_answer": "48 J",
+    "rationale": "初期位置エネルギーは3×10×1.6=48 Jで、基準面の位置エネルギーは0 J、初速もなく摩擦・空気抵抗・回転を除いているため運動エネルギー48 J。同じ質量・重力で4.8 Jなら初期高さ0.16 m、18.75 Jなら0.625 mが必要となり、指定1.6 mに合わない。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "d707641182fe99fd97c8ef11447b509059a4c6e7192ea4469590c236cb782980"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q01",
+    "chosen_answer": "30 mL",
+    "rationale": "濃度がそれぞれ一定なら必要な体積比は12/10で一定。塩酸25 mLには12×25÷10=30 mL必要。12 mLは塩酸10 mL、4.8 mLは塩酸4 mLを過不足なく中和する場合の量で、指定25 mLと異なる。濃度変更と過剰添加は明示条件で除かれる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "cf584ca67d7291aeb2a1b13eabdc89330d16e072a31000a029f9d4905c869a59"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q02",
+    "chosen_answer": "6 mL",
+    "rationale": "濃度がそれぞれ一定なので必要量は塩酸体積に比例し、15×8÷20=6 mL。15 mLは塩酸20 mL、37.5 mLは塩酸50 mLを過不足なく中和する量。今回の塩酸8 mL・同濃度・過不足なしの条件で他の値を除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "a5b3abd131e4902a8f216483e30d1dc0dc3f5c4474da41ac162d9cf31c09aedb"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q03",
+    "chosen_answer": "36 mL",
+    "rationale": "塩酸が15 mLから30 mLへ2倍なので、同じ濃度の水酸化ナトリウム水溶液も18×2=36 mL必要。9 mLなら塩酸7.5 mL、18 mLなら塩酸15 mLを過不足なく中和する値で、指定30 mLには不足する。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "832e0b3f7481e705c2e4aa1d09cac524a7724bcb6e9a7e172d9bc9fe52446226"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q04",
+    "chosen_answer": "25 mL",
+    "rationale": "同濃度の塩酸20 mLに必要な量は10×20÷8=25 mL。4 mLは同じ濃度の塩酸3.2 mL、10 mLは塩酸8 mLを過不足なく中和する場合の値であり、20 mLの塩酸には不足する。濃度を変えない条件から比は一定。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "64d5f31cf1f1b8bec459fdc0a0569273850c53e3f1e4f496c3bec7509f06e2cb"
+  },
+  {
+    "id": "C1-SCI-G3-F04-Q05",
+    "chosen_answer": "8 mL",
+    "rationale": "同濃度での必要体積は塩酸体積に比例するので、20×10÷25=8 mL。50 mLは塩酸62.5 mL、20 mLは塩酸25 mLを過不足なく中和する量で、今回の10 mLにはアルカリが余る。同濃度と過不足なしの指定で除外できる。 確信度は高い。",
+    "other_correct_options": [],
+    "missing_conditions": [],
+    "concerns": [],
+    "input_sha256": "7193d8eb4a74e8f7494b2500a78b1d9b8d93e50e8bb29976ada3fdf4d4539f6a"
+  }
+]

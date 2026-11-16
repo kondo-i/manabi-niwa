@@ -1,0 +1,5542 @@
+[
+  {
+    "id": "C1-MAT-G1-F01-Q01",
+    "subject": "math",
+    "grade": 1,
+    "unit": "正負の数：異符号の加法",
+    "skill": "異符号の和の符号と絶対値を決める",
+    "family_id": "C1-MAT-G1-F01",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "(-8) + (3) を計算した値はどれか。",
+    "choices": [
+      "-5",
+      "11",
+      "5"
+    ],
+    "answer": 0,
+    "correct_answer": "-5",
+    "explanation": "異符号の和は、絶対値の大きい数の符号を付けて、二つの絶対値の差を求める。絶対値を足した値は、異符号で打ち消し合う分を引いていない。正答と符号が逆の値は、絶対値の小さい数の符号を選んでいる。次は数直線で初めの数からもう一方の数だけ移動し、着く位置を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_absolute_values",
+        "reason": "|-8|+|3|=11だが、異符号なので絶対値の和を使わない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "sign_of_smaller_magnitude",
+        "reason": "絶対値の大きい-8の符号に反する5を選んでいる。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": -8,
+      "b": 3
+    },
+    "formula": "a+b",
+    "oracle": {
+      "kind": "signed_sum",
+      "inputs": {
+        "a": -8,
+        "b": 3
+      },
+      "expected": -5
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「1章 正負の数／2節 加法と減法」、教科書参照ページ29～40",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-5",
+        "method": "数直線で-8を出発点に3だけ移動すると-5。逆に-5-(3)=-8で確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "両方の加数を正にすれば11が和になると試した。",
+          "result": "実際の加数は-8と3で異符号のため、その状況ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの加数の符号を同時に反転すれば5になると試した。",
+          "result": "設問に示す符号の変更は認められない。"
+        }
+      ],
+      "c": "数値-5,11,5は互いに異なり、同値表記・上位下位概念による重なりはない。",
+      "d": "誤答の計算を元の加数に当てると、絶対値の加算と符号の反転という別の操作になる。",
+      "e": "選択肢なしでも加法により計算できるのが意図した技能。正答数値の直接記載はない。",
+      "f": "解説第2文が絶対値の和、第3文が符号の取り違えを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q02",
+    "subject": "math",
+    "grade": 1,
+    "unit": "正負の数：異符号の加法",
+    "skill": "異符号の和の符号と絶対値を決める",
+    "family_id": "C1-MAT-G1-F01",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "(12) + (-7) を計算した値はどれか。",
+    "choices": [
+      "5",
+      "19",
+      "-5"
+    ],
+    "answer": 0,
+    "correct_answer": "5",
+    "explanation": "異符号の和は、絶対値の大きい数の符号を付けて、二つの絶対値の差を求める。絶対値を足した値は、異符号で打ち消し合う分を引いていない。正答と符号が逆の値は、絶対値の小さい数の符号を選んでいる。次は数直線で初めの数からもう一方の数だけ移動し、着く位置を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_absolute_values",
+        "reason": "|12|+|-7|=19だが、異符号なので絶対値の和を使わない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "sign_of_smaller_magnitude",
+        "reason": "絶対値の大きい12の符号に反する-5を選んでいる。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 12,
+      "b": -7
+    },
+    "formula": "a+b",
+    "oracle": {
+      "kind": "signed_sum",
+      "inputs": {
+        "a": 12,
+        "b": -7
+      },
+      "expected": 5
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「1章 正負の数／2節 加法と減法」、教科書参照ページ29～40",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "5",
+        "method": "数直線で12を出発点に-7だけ移動すると5。逆に5-(-7)=12で確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "両方の加数を正にすれば19が和になると試した。",
+          "result": "実際の加数は12と-7で異符号のため、その状況ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの加数の符号を同時に反転すれば-5になると試した。",
+          "result": "設問に示す符号の変更は認められない。"
+        }
+      ],
+      "c": "数値5,19,-5は互いに異なり、同値表記・上位下位概念による重なりはない。",
+      "d": "誤答の計算を元の加数に当てると、絶対値の加算と符号の反転という別の操作になる。",
+      "e": "選択肢なしでも加法により計算できるのが意図した技能。正答数値の直接記載はない。",
+      "f": "解説第2文が絶対値の和、第3文が符号の取り違えを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q03",
+    "subject": "math",
+    "grade": 1,
+    "unit": "正負の数：異符号の加法",
+    "skill": "異符号の和の符号と絶対値を決める",
+    "family_id": "C1-MAT-G1-F01",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "(-14) + (5) を計算した値はどれか。",
+    "choices": [
+      "-9",
+      "19",
+      "9"
+    ],
+    "answer": 0,
+    "correct_answer": "-9",
+    "explanation": "異符号の和は、絶対値の大きい数の符号を付けて、二つの絶対値の差を求める。絶対値を足した値は、異符号で打ち消し合う分を引いていない。正答と符号が逆の値は、絶対値の小さい数の符号を選んでいる。次は数直線で初めの数からもう一方の数だけ移動し、着く位置を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_absolute_values",
+        "reason": "|-14|+|5|=19だが、異符号なので絶対値の和を使わない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "sign_of_smaller_magnitude",
+        "reason": "絶対値の大きい-14の符号に反する9を選んでいる。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": -14,
+      "b": 5
+    },
+    "formula": "a+b",
+    "oracle": {
+      "kind": "signed_sum",
+      "inputs": {
+        "a": -14,
+        "b": 5
+      },
+      "expected": -9
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「1章 正負の数／2節 加法と減法」、教科書参照ページ29～40",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-9",
+        "method": "数直線で-14を出発点に5だけ移動すると-9。逆に-9-(5)=-14で確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "両方の加数を正にすれば19が和になると試した。",
+          "result": "実際の加数は-14と5で異符号のため、その状況ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの加数の符号を同時に反転すれば9になると試した。",
+          "result": "設問に示す符号の変更は認められない。"
+        }
+      ],
+      "c": "数値-9,19,9は互いに異なり、同値表記・上位下位概念による重なりはない。",
+      "d": "誤答の計算を元の加数に当てると、絶対値の加算と符号の反転という別の操作になる。",
+      "e": "選択肢なしでも加法により計算できるのが意図した技能。正答数値の直接記載はない。",
+      "f": "解説第2文が絶対値の和、第3文が符号の取り違えを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q04",
+    "subject": "math",
+    "grade": 1,
+    "unit": "正負の数：異符号の加法",
+    "skill": "異符号の和の符号と絶対値を決める",
+    "family_id": "C1-MAT-G1-F01",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "(9) + (-15) を計算した値はどれか。",
+    "choices": [
+      "-6",
+      "24",
+      "6"
+    ],
+    "answer": 0,
+    "correct_answer": "-6",
+    "explanation": "異符号の和は、絶対値の大きい数の符号を付けて、二つの絶対値の差を求める。絶対値を足した値は、異符号で打ち消し合う分を引いていない。正答と符号が逆の値は、絶対値の小さい数の符号を選んでいる。次は数直線で初めの数からもう一方の数だけ移動し、着く位置を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_absolute_values",
+        "reason": "|9|+|-15|=24だが、異符号なので絶対値の和を使わない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "sign_of_smaller_magnitude",
+        "reason": "絶対値の大きい-15の符号に反する6を選んでいる。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 9,
+      "b": -15
+    },
+    "formula": "a+b",
+    "oracle": {
+      "kind": "signed_sum",
+      "inputs": {
+        "a": 9,
+        "b": -15
+      },
+      "expected": -6
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「1章 正負の数／2節 加法と減法」、教科書参照ページ29～40",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-6",
+        "method": "数直線で9を出発点に-15だけ移動すると-6。逆に-6-(-15)=9で確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "両方の加数を正にすれば24が和になると試した。",
+          "result": "実際の加数は9と-15で異符号のため、その状況ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの加数の符号を同時に反転すれば6になると試した。",
+          "result": "設問に示す符号の変更は認められない。"
+        }
+      ],
+      "c": "数値-6,24,6は互いに異なり、同値表記・上位下位概念による重なりはない。",
+      "d": "誤答の計算を元の加数に当てると、絶対値の加算と符号の反転という別の操作になる。",
+      "e": "選択肢なしでも加法により計算できるのが意図した技能。正答数値の直接記載はない。",
+      "f": "解説第2文が絶対値の和、第3文が符号の取り違えを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F01-Q05",
+    "subject": "math",
+    "grade": 1,
+    "unit": "正負の数：異符号の加法",
+    "skill": "異符号の和の符号と絶対値を決める",
+    "family_id": "C1-MAT-G1-F01",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "(17) + (-6) を計算した値はどれか。",
+    "choices": [
+      "11",
+      "23",
+      "-11"
+    ],
+    "answer": 0,
+    "correct_answer": "11",
+    "explanation": "異符号の和は、絶対値の大きい数の符号を付けて、二つの絶対値の差を求める。絶対値を足した値は、異符号で打ち消し合う分を引いていない。正答と符号が逆の値は、絶対値の小さい数の符号を選んでいる。次は数直線で初めの数からもう一方の数だけ移動し、着く位置を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_absolute_values",
+        "reason": "|17|+|-6|=23だが、異符号なので絶対値の和を使わない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "sign_of_smaller_magnitude",
+        "reason": "絶対値の大きい17の符号に反する-11を選んでいる。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 17,
+      "b": -6
+    },
+    "formula": "a+b",
+    "oracle": {
+      "kind": "signed_sum",
+      "inputs": {
+        "a": 17,
+        "b": -6
+      },
+      "expected": 11
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「1章 正負の数／2節 加法と減法」、教科書参照ページ29～40",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "11",
+        "method": "数直線で17を出発点に-6だけ移動すると11。逆に11-(-6)=17で確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "両方の加数を正にすれば23が和になると試した。",
+          "result": "実際の加数は17と-6で異符号のため、その状況ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "二つの加数の符号を同時に反転すれば-11になると試した。",
+          "result": "設問に示す符号の変更は認められない。"
+        }
+      ],
+      "c": "数値11,23,-11は互いに異なり、同値表記・上位下位概念による重なりはない。",
+      "d": "誤答の計算を元の加数に当てると、絶対値の加算と符号の反転という別の操作になる。",
+      "e": "選択肢なしでも加法により計算できるのが意図した技能。正答数値の直接記載はない。",
+      "f": "解説第2文が絶対値の和、第3文が符号の取り違えを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q01",
+    "subject": "math",
+    "grade": 1,
+    "unit": "一次方程式：移項と除法",
+    "skill": "ax+b=cを等式の性質で解く",
+    "family_id": "C1-MAT-G1-F02",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "方程式 3x + 6 = 27 の解xはどれか。",
+    "choices": [
+      "7",
+      "11",
+      "21"
+    ],
+    "answer": 0,
+    "correct_answer": "7",
+    "explanation": "両辺から定数項を引いてから、残ったxの係数で割るとこの解になる。定数項を同じ符号のまま右辺に加えた値は、両辺に同じ操作をしていない。移項した右辺をそのまま解とした値は、xの係数で割る操作が抜けている。次は求めた値を元の左辺のxに代入し、右辺と等しくなるか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "same_sign_transposition",
+        "reason": "(27+(6))/3=11は移項の符号を逆にしていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_coefficient",
+        "reason": "27-(6)=21で止め、係数3で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 3,
+      "b": 6,
+      "c": 27
+    },
+    "formula": "(c-b)/a",
+    "oracle": {
+      "kind": "linear_equation",
+      "inputs": {
+        "a": 3,
+        "b": 6,
+        "c": 27
+      },
+      "expected": 7
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「3章 方程式／1節 方程式とその解き方」、教科書参照ページ91～102",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "7",
+        "method": "x=7を代入し、3×(7)+(6)=27を確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "定数項を-6に変えた式なら11は解になり得る。",
+          "result": "元の定数項は6で、符号を反転した別の式ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を1に変えれば21は解になり得る。",
+          "result": "元の係数は3で1ではない。"
+        }
+      ],
+      "c": "三つとも整数表示で、7,11,21は異なる。解の言い換えや同値分数はない。",
+      "d": "誤答を代入した左辺は順に39と69で、右辺27と異なる。",
+      "e": "問いの方程式から解を計算できるのが意図。答え自体を指す形容詞や選択肢の語尾はない。",
+      "f": "解説は移項符号の誤りと係数で割らない誤りを別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q02",
+    "subject": "math",
+    "grade": 1,
+    "unit": "一次方程式：移項と除法",
+    "skill": "ax+b=cを等式の性質で解く",
+    "family_id": "C1-MAT-G1-F02",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "方程式 4x - 8 = 12 の解xはどれか。",
+    "choices": [
+      "5",
+      "1",
+      "20"
+    ],
+    "answer": 0,
+    "correct_answer": "5",
+    "explanation": "両辺から定数項を引いてから、残ったxの係数で割るとこの解になる。定数項を同じ符号のまま右辺に加えた値は、両辺に同じ操作をしていない。移項した右辺をそのまま解とした値は、xの係数で割る操作が抜けている。次は求めた値を元の左辺のxに代入し、右辺と等しくなるか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "same_sign_transposition",
+        "reason": "(12+(-8))/4=1は移項の符号を逆にしていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_coefficient",
+        "reason": "12-(-8)=20で止め、係数4で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 4,
+      "b": -8,
+      "c": 12
+    },
+    "formula": "(c-b)/a",
+    "oracle": {
+      "kind": "linear_equation",
+      "inputs": {
+        "a": 4,
+        "b": -8,
+        "c": 12
+      },
+      "expected": 5
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「3章 方程式／1節 方程式とその解き方」、教科書参照ページ91～102",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "5",
+        "method": "x=5を代入し、4×(5)+(-8)=12を確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "定数項を8に変えた式なら1は解になり得る。",
+          "result": "元の定数項は-8で、符号を反転した別の式ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を1に変えれば20は解になり得る。",
+          "result": "元の係数は4で1ではない。"
+        }
+      ],
+      "c": "三つとも整数表示で、5,1,20は異なる。解の言い換えや同値分数はない。",
+      "d": "誤答を代入した左辺は順に-4と72で、右辺12と異なる。",
+      "e": "問いの方程式から解を計算できるのが意図。答え自体を指す形容詞や選択肢の語尾はない。",
+      "f": "解説は移項符号の誤りと係数で割らない誤りを別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q03",
+    "subject": "math",
+    "grade": 1,
+    "unit": "一次方程式：移項と除法",
+    "skill": "ax+b=cを等式の性質で解く",
+    "family_id": "C1-MAT-G1-F02",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "方程式 5x + 10 = -5 の解xはどれか。",
+    "choices": [
+      "-3",
+      "1",
+      "-15"
+    ],
+    "answer": 0,
+    "correct_answer": "-3",
+    "explanation": "両辺から定数項を引いてから、残ったxの係数で割るとこの解になる。定数項を同じ符号のまま右辺に加えた値は、両辺に同じ操作をしていない。移項した右辺をそのまま解とした値は、xの係数で割る操作が抜けている。次は求めた値を元の左辺のxに代入し、右辺と等しくなるか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "same_sign_transposition",
+        "reason": "(-5+(10))/5=1は移項の符号を逆にしていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_coefficient",
+        "reason": "-5-(10)=-15で止め、係数5で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 5,
+      "b": 10,
+      "c": -5
+    },
+    "formula": "(c-b)/a",
+    "oracle": {
+      "kind": "linear_equation",
+      "inputs": {
+        "a": 5,
+        "b": 10,
+        "c": -5
+      },
+      "expected": -3
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「3章 方程式／1節 方程式とその解き方」、教科書参照ページ91～102",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-3",
+        "method": "x=-3を代入し、5×(-3)+(10)=-5を確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "定数項を-10に変えた式なら1は解になり得る。",
+          "result": "元の定数項は10で、符号を反転した別の式ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を1に変えれば-15は解になり得る。",
+          "result": "元の係数は5で1ではない。"
+        }
+      ],
+      "c": "三つとも整数表示で、-3,1,-15は異なる。解の言い換えや同値分数はない。",
+      "d": "誤答を代入した左辺は順に15と-65で、右辺-5と異なる。",
+      "e": "問いの方程式から解を計算できるのが意図。答え自体を指す形容詞や選択肢の語尾はない。",
+      "f": "解説は移項符号の誤りと係数で割らない誤りを別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q04",
+    "subject": "math",
+    "grade": 1,
+    "unit": "一次方程式：移項と除法",
+    "skill": "ax+b=cを等式の性質で解く",
+    "family_id": "C1-MAT-G1-F02",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "方程式 2x - 6 = 2 の解xはどれか。",
+    "choices": [
+      "4",
+      "-2",
+      "8"
+    ],
+    "answer": 0,
+    "correct_answer": "4",
+    "explanation": "両辺から定数項を引いてから、残ったxの係数で割るとこの解になる。定数項を同じ符号のまま右辺に加えた値は、両辺に同じ操作をしていない。移項した右辺をそのまま解とした値は、xの係数で割る操作が抜けている。次は求めた値を元の左辺のxに代入し、右辺と等しくなるか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "same_sign_transposition",
+        "reason": "(2+(-6))/2=-2は移項の符号を逆にしていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_coefficient",
+        "reason": "2-(-6)=8で止め、係数2で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 2,
+      "b": -6,
+      "c": 2
+    },
+    "formula": "(c-b)/a",
+    "oracle": {
+      "kind": "linear_equation",
+      "inputs": {
+        "a": 2,
+        "b": -6,
+        "c": 2
+      },
+      "expected": 4
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「3章 方程式／1節 方程式とその解き方」、教科書参照ページ91～102",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "4",
+        "method": "x=4を代入し、2×(4)+(-6)=2を確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "定数項を6に変えた式なら-2は解になり得る。",
+          "result": "元の定数項は-6で、符号を反転した別の式ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を1に変えれば8は解になり得る。",
+          "result": "元の係数は2で1ではない。"
+        }
+      ],
+      "c": "三つとも整数表示で、4,-2,8は異なる。解の言い換えや同値分数はない。",
+      "d": "誤答を代入した左辺は順に-10と10で、右辺2と異なる。",
+      "e": "問いの方程式から解を計算できるのが意図。答え自体を指す形容詞や選択肢の語尾はない。",
+      "f": "解説は移項符号の誤りと係数で割らない誤りを別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F02-Q05",
+    "subject": "math",
+    "grade": 1,
+    "unit": "一次方程式：移項と除法",
+    "skill": "ax+b=cを等式の性質で解く",
+    "family_id": "C1-MAT-G1-F02",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "方程式 6x + 12 = -18 の解xはどれか。",
+    "choices": [
+      "-5",
+      "-1",
+      "-30"
+    ],
+    "answer": 0,
+    "correct_answer": "-5",
+    "explanation": "両辺から定数項を引いてから、残ったxの係数で割るとこの解になる。定数項を同じ符号のまま右辺に加えた値は、両辺に同じ操作をしていない。移項した右辺をそのまま解とした値は、xの係数で割る操作が抜けている。次は求めた値を元の左辺のxに代入し、右辺と等しくなるか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "same_sign_transposition",
+        "reason": "(-18+(12))/6=-1は移項の符号を逆にしていない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_coefficient",
+        "reason": "-18-(12)=-30で止め、係数6で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 6,
+      "b": 12,
+      "c": -18
+    },
+    "formula": "(c-b)/a",
+    "oracle": {
+      "kind": "linear_equation",
+      "inputs": {
+        "a": 6,
+        "b": 12,
+        "c": -18
+      },
+      "expected": -5
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「3章 方程式／1節 方程式とその解き方」、教科書参照ページ91～102",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-5",
+        "method": "x=-5を代入し、6×(-5)+(12)=-18を確認。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "定数項を-12に変えた式なら-1は解になり得る。",
+          "result": "元の定数項は12で、符号を反転した別の式ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を1に変えれば-30は解になり得る。",
+          "result": "元の係数は6で1ではない。"
+        }
+      ],
+      "c": "三つとも整数表示で、-5,-1,-30は異なる。解の言い換えや同値分数はない。",
+      "d": "誤答を代入した左辺は順に6と-168で、右辺-18と異なる。",
+      "e": "問いの方程式から解を計算できるのが意図。答え自体を指す形容詞や選択肢の語尾はない。",
+      "f": "解説は移項符号の誤りと係数で割らない誤りを別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q01",
+    "subject": "math",
+    "grade": 1,
+    "unit": "反比例：対応する値",
+    "skill": "反比例ではxyが一定であることを用いる",
+    "family_id": "C1-MAT-G1-F03",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "yはxに反比例し、x=2のときy=18である。x=6のときのyの値はどれか。",
+    "choices": [
+      "6",
+      "54",
+      "14"
+    ],
+    "answer": 0,
+    "correct_answer": "6",
+    "explanation": "反比例ではxとyの積が一定なので、初めの組の積を新しいxで割る。yもxと同じ倍率で増やした値は、比例の関係を使っている。xの増加分をyから引いた値は、積ではなく和が一定の関係にしている。次は初めの組と求めた組のそれぞれでxとyを掛け、積が等しいか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_direct_proportion",
+        "reason": "18×6/2=54は比例として求めた値。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "assume_constant_sum",
+        "reason": "2+18-6=14はx+y一定として求めた値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 2,
+      "y1": 18,
+      "x2": 6
+    },
+    "formula": "x1*y1/x2",
+    "oracle": {
+      "kind": "inverse_proportion",
+      "inputs": {
+        "x1": 2,
+        "y1": 18,
+        "x2": 6
+      },
+      "expected": 6
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「4章 比例と反比例／3節 反比例の性質と調べ方」、教科書参照ページ139～148",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "6",
+        "method": "積は36。6×(6)=36で元の組と一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "yがxに比例する別の関係なら54になる。",
+          "result": "設問は反比例を明示し、その関係は除外される。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "x+y=20という関係なら14になる。",
+          "result": "この値では新しい積は84で、元の積36とは異なる。"
+        }
+      ],
+      "c": "整数6,54,14は互いに異なる。比例と反比例を同義とは扱っていない。",
+      "d": "誤答を積の条件に入れると324および84となり、元の積36を保たない。",
+      "e": "選択肢を隠しても積の一定性から求められる。正答に使う関係以外の余分なヒントは入れていない。",
+      "f": "第2文が倍率の取り違え、第3文が和の一定性との混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q02",
+    "subject": "math",
+    "grade": 1,
+    "unit": "反比例：対応する値",
+    "skill": "反比例ではxyが一定であることを用いる",
+    "family_id": "C1-MAT-G1-F03",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "yはxに反比例し、x=3のときy=16である。x=6のときのyの値はどれか。",
+    "choices": [
+      "8",
+      "32",
+      "13"
+    ],
+    "answer": 0,
+    "correct_answer": "8",
+    "explanation": "反比例ではxとyの積が一定なので、初めの組の積を新しいxで割る。yもxと同じ倍率で増やした値は、比例の関係を使っている。xの増加分をyから引いた値は、積ではなく和が一定の関係にしている。次は初めの組と求めた組のそれぞれでxとyを掛け、積が等しいか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_direct_proportion",
+        "reason": "16×6/3=32は比例として求めた値。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "assume_constant_sum",
+        "reason": "3+16-6=13はx+y一定として求めた値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 3,
+      "y1": 16,
+      "x2": 6
+    },
+    "formula": "x1*y1/x2",
+    "oracle": {
+      "kind": "inverse_proportion",
+      "inputs": {
+        "x1": 3,
+        "y1": 16,
+        "x2": 6
+      },
+      "expected": 8
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「4章 比例と反比例／3節 反比例の性質と調べ方」、教科書参照ページ139～148",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "8",
+        "method": "積は48。6×(8)=48で元の組と一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "yがxに比例する別の関係なら32になる。",
+          "result": "設問は反比例を明示し、その関係は除外される。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "x+y=19という関係なら13になる。",
+          "result": "この値では新しい積は78で、元の積48とは異なる。"
+        }
+      ],
+      "c": "整数8,32,13は互いに異なる。比例と反比例を同義とは扱っていない。",
+      "d": "誤答を積の条件に入れると192および78となり、元の積48を保たない。",
+      "e": "選択肢を隠しても積の一定性から求められる。正答に使う関係以外の余分なヒントは入れていない。",
+      "f": "第2文が倍率の取り違え、第3文が和の一定性との混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q03",
+    "subject": "math",
+    "grade": 1,
+    "unit": "反比例：対応する値",
+    "skill": "反比例ではxyが一定であることを用いる",
+    "family_id": "C1-MAT-G1-F03",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "yはxに反比例し、x=4のときy=15である。x=12のときのyの値はどれか。",
+    "choices": [
+      "5",
+      "45",
+      "7"
+    ],
+    "answer": 0,
+    "correct_answer": "5",
+    "explanation": "反比例ではxとyの積が一定なので、初めの組の積を新しいxで割る。yもxと同じ倍率で増やした値は、比例の関係を使っている。xの増加分をyから引いた値は、積ではなく和が一定の関係にしている。次は初めの組と求めた組のそれぞれでxとyを掛け、積が等しいか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_direct_proportion",
+        "reason": "15×12/4=45は比例として求めた値。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "assume_constant_sum",
+        "reason": "4+15-12=7はx+y一定として求めた値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 4,
+      "y1": 15,
+      "x2": 12
+    },
+    "formula": "x1*y1/x2",
+    "oracle": {
+      "kind": "inverse_proportion",
+      "inputs": {
+        "x1": 4,
+        "y1": 15,
+        "x2": 12
+      },
+      "expected": 5
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「4章 比例と反比例／3節 反比例の性質と調べ方」、教科書参照ページ139～148",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "5",
+        "method": "積は60。12×(5)=60で元の組と一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "yがxに比例する別の関係なら45になる。",
+          "result": "設問は反比例を明示し、その関係は除外される。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "x+y=19という関係なら7になる。",
+          "result": "この値では新しい積は84で、元の積60とは異なる。"
+        }
+      ],
+      "c": "整数5,45,7は互いに異なる。比例と反比例を同義とは扱っていない。",
+      "d": "誤答を積の条件に入れると540および84となり、元の積60を保たない。",
+      "e": "選択肢を隠しても積の一定性から求められる。正答に使う関係以外の余分なヒントは入れていない。",
+      "f": "第2文が倍率の取り違え、第3文が和の一定性との混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q04",
+    "subject": "math",
+    "grade": 1,
+    "unit": "反比例：対応する値",
+    "skill": "反比例ではxyが一定であることを用いる",
+    "family_id": "C1-MAT-G1-F03",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "yはxに反比例し、x=5のときy=24である。x=10のときのyの値はどれか。",
+    "choices": [
+      "12",
+      "48",
+      "19"
+    ],
+    "answer": 0,
+    "correct_answer": "12",
+    "explanation": "反比例ではxとyの積が一定なので、初めの組の積を新しいxで割る。yもxと同じ倍率で増やした値は、比例の関係を使っている。xの増加分をyから引いた値は、積ではなく和が一定の関係にしている。次は初めの組と求めた組のそれぞれでxとyを掛け、積が等しいか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_direct_proportion",
+        "reason": "24×10/5=48は比例として求めた値。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "assume_constant_sum",
+        "reason": "5+24-10=19はx+y一定として求めた値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 5,
+      "y1": 24,
+      "x2": 10
+    },
+    "formula": "x1*y1/x2",
+    "oracle": {
+      "kind": "inverse_proportion",
+      "inputs": {
+        "x1": 5,
+        "y1": 24,
+        "x2": 10
+      },
+      "expected": 12
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「4章 比例と反比例／3節 反比例の性質と調べ方」、教科書参照ページ139～148",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "12",
+        "method": "積は120。10×(12)=120で元の組と一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "yがxに比例する別の関係なら48になる。",
+          "result": "設問は反比例を明示し、その関係は除外される。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "x+y=29という関係なら19になる。",
+          "result": "この値では新しい積は190で、元の積120とは異なる。"
+        }
+      ],
+      "c": "整数12,48,19は互いに異なる。比例と反比例を同義とは扱っていない。",
+      "d": "誤答を積の条件に入れると480および190となり、元の積120を保たない。",
+      "e": "選択肢を隠しても積の一定性から求められる。正答に使う関係以外の余分なヒントは入れていない。",
+      "f": "第2文が倍率の取り違え、第3文が和の一定性との混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F03-Q05",
+    "subject": "math",
+    "grade": 1,
+    "unit": "反比例：対応する値",
+    "skill": "反比例ではxyが一定であることを用いる",
+    "family_id": "C1-MAT-G1-F03",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "yはxに反比例し、x=6のときy=20である。x=15のときのyの値はどれか。",
+    "choices": [
+      "8",
+      "50",
+      "11"
+    ],
+    "answer": 0,
+    "correct_answer": "8",
+    "explanation": "反比例ではxとyの積が一定なので、初めの組の積を新しいxで割る。yもxと同じ倍率で増やした値は、比例の関係を使っている。xの増加分をyから引いた値は、積ではなく和が一定の関係にしている。次は初めの組と求めた組のそれぞれでxとyを掛け、積が等しいか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_direct_proportion",
+        "reason": "20×15/6=50は比例として求めた値。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "assume_constant_sum",
+        "reason": "6+20-15=11はx+y一定として求めた値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 6,
+      "y1": 20,
+      "x2": 15
+    },
+    "formula": "x1*y1/x2",
+    "oracle": {
+      "kind": "inverse_proportion",
+      "inputs": {
+        "x1": 6,
+        "y1": 20,
+        "x2": 15
+      },
+      "expected": 8
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.2「4章 比例と反比例／3節 反比例の性質と調べ方」、教科書参照ページ139～148",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "8",
+        "method": "積は120。15×(8)=120で元の組と一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "yがxに比例する別の関係なら50になる。",
+          "result": "設問は反比例を明示し、その関係は除外される。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "x+y=26という関係なら11になる。",
+          "result": "この値では新しい積は165で、元の積120とは異なる。"
+        }
+      ],
+      "c": "整数8,50,11は互いに異なる。比例と反比例を同義とは扱っていない。",
+      "d": "誤答を積の条件に入れると750および165となり、元の積120を保たない。",
+      "e": "選択肢を隠しても積の一定性から求められる。正答に使う関係以外の余分なヒントは入れていない。",
+      "f": "第2文が倍率の取り違え、第3文が和の一定性との混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q01",
+    "subject": "math",
+    "grade": 1,
+    "unit": "空間図形：三角柱の体積",
+    "skill": "三角形の底面積と柱の高さを区別して体積を求める",
+    "family_id": "C1-MAT-G1-F04",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "三角柱の底面の三角形は、底辺が6 cm、その底辺に垂直な高さが4 cmである。平行な二つの底面の間の垂直な距離は7 cmである。この三角柱の体積はどれか。",
+    "choices": [
+      "84 cm³",
+      "168 cm³",
+      "12 cm³"
+    ],
+    "answer": 0,
+    "correct_answer": "84 cm³",
+    "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "omit_triangle_half",
+        "reason": "6×4×7=168で、三角形の面積にするための半分が抜ける。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "stop_at_base_area",
+        "reason": "底面積12 cm²だけを求め、柱の高さ7 cmを掛けていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "base": 6,
+      "height": 4,
+      "length": 7
+    },
+    "formula": "base*height*length/2",
+    "oracle": {
+      "kind": "triangular_prism_volume",
+      "inputs": {
+        "base": 6,
+        "height": 4,
+        "length": 7
+      },
+      "expected": 84
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.3「6章 空間図形／3節 立体の体積と表面積」、教科書参照ページ213～221",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "84 cm³",
+        "method": "同じ寸法の直方体の体積168 cm³を二等分し、84 cm³。単位もcm²×cm=cm³。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "底面を底辺6 cm、高さ4 cmの長方形に変えれば168 cm³になる。",
+          "result": "設問の底面は三角形なのでその立体ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "底面間距離を1 cmに変えれば体積の数値は12になる。",
+          "result": "実際の垂直距離は7 cmで1 cmではない。"
+        }
+      ],
+      "c": "全選択肢をcm³でそろえ、数値84,168,12は異なる。面積と体積は同義ではない。",
+      "d": "各誤答の数値は底面の形の誤り、または柱の高さの欠落による。正しい体積を別単位にしたものではない。",
+      "e": "数値と垂直条件だけから体積を計算できる。図の見た目による推測はなく、体積値の直接記載もない。",
+      "f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q02",
+    "subject": "math",
+    "grade": 1,
+    "unit": "空間図形：三角柱の体積",
+    "skill": "三角形の底面積と柱の高さを区別して体積を求める",
+    "family_id": "C1-MAT-G1-F04",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "三角柱の底面の三角形は、底辺が8 cm、その底辺に垂直な高さが5 cmである。平行な二つの底面の間の垂直な距離は6 cmである。この三角柱の体積はどれか。",
+    "choices": [
+      "120 cm³",
+      "240 cm³",
+      "20 cm³"
+    ],
+    "answer": 0,
+    "correct_answer": "120 cm³",
+    "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "omit_triangle_half",
+        "reason": "8×5×6=240で、三角形の面積にするための半分が抜ける。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "stop_at_base_area",
+        "reason": "底面積20 cm²だけを求め、柱の高さ6 cmを掛けていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "base": 8,
+      "height": 5,
+      "length": 6
+    },
+    "formula": "base*height*length/2",
+    "oracle": {
+      "kind": "triangular_prism_volume",
+      "inputs": {
+        "base": 8,
+        "height": 5,
+        "length": 6
+      },
+      "expected": 120
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.3「6章 空間図形／3節 立体の体積と表面積」、教科書参照ページ213～221",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "120 cm³",
+        "method": "同じ寸法の直方体の体積240 cm³を二等分し、120 cm³。単位もcm²×cm=cm³。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "底面を底辺8 cm、高さ5 cmの長方形に変えれば240 cm³になる。",
+          "result": "設問の底面は三角形なのでその立体ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "底面間距離を1 cmに変えれば体積の数値は20になる。",
+          "result": "実際の垂直距離は6 cmで1 cmではない。"
+        }
+      ],
+      "c": "全選択肢をcm³でそろえ、数値120,240,20は異なる。面積と体積は同義ではない。",
+      "d": "各誤答の数値は底面の形の誤り、または柱の高さの欠落による。正しい体積を別単位にしたものではない。",
+      "e": "数値と垂直条件だけから体積を計算できる。図の見た目による推測はなく、体積値の直接記載もない。",
+      "f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q03",
+    "subject": "math",
+    "grade": 1,
+    "unit": "空間図形：三角柱の体積",
+    "skill": "三角形の底面積と柱の高さを区別して体積を求める",
+    "family_id": "C1-MAT-G1-F04",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "三角柱の底面の三角形は、底辺が7 cm、その底辺に垂直な高さが6 cmである。平行な二つの底面の間の垂直な距離は9 cmである。この三角柱の体積はどれか。",
+    "choices": [
+      "189 cm³",
+      "378 cm³",
+      "21 cm³"
+    ],
+    "answer": 0,
+    "correct_answer": "189 cm³",
+    "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "omit_triangle_half",
+        "reason": "7×6×9=378で、三角形の面積にするための半分が抜ける。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "stop_at_base_area",
+        "reason": "底面積21 cm²だけを求め、柱の高さ9 cmを掛けていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "base": 7,
+      "height": 6,
+      "length": 9
+    },
+    "formula": "base*height*length/2",
+    "oracle": {
+      "kind": "triangular_prism_volume",
+      "inputs": {
+        "base": 7,
+        "height": 6,
+        "length": 9
+      },
+      "expected": 189
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.3「6章 空間図形／3節 立体の体積と表面積」、教科書参照ページ213～221",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "189 cm³",
+        "method": "同じ寸法の直方体の体積378 cm³を二等分し、189 cm³。単位もcm²×cm=cm³。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "底面を底辺7 cm、高さ6 cmの長方形に変えれば378 cm³になる。",
+          "result": "設問の底面は三角形なのでその立体ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "底面間距離を1 cmに変えれば体積の数値は21になる。",
+          "result": "実際の垂直距離は9 cmで1 cmではない。"
+        }
+      ],
+      "c": "全選択肢をcm³でそろえ、数値189,378,21は異なる。面積と体積は同義ではない。",
+      "d": "各誤答の数値は底面の形の誤り、または柱の高さの欠落による。正しい体積を別単位にしたものではない。",
+      "e": "数値と垂直条件だけから体積を計算できる。図の見た目による推測はなく、体積値の直接記載もない。",
+      "f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q04",
+    "subject": "math",
+    "grade": 1,
+    "unit": "空間図形：三角柱の体積",
+    "skill": "三角形の底面積と柱の高さを区別して体積を求める",
+    "family_id": "C1-MAT-G1-F04",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "三角柱の底面の三角形は、底辺が9 cm、その底辺に垂直な高さが4 cmである。平行な二つの底面の間の垂直な距離は8 cmである。この三角柱の体積はどれか。",
+    "choices": [
+      "144 cm³",
+      "288 cm³",
+      "18 cm³"
+    ],
+    "answer": 0,
+    "correct_answer": "144 cm³",
+    "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "omit_triangle_half",
+        "reason": "9×4×8=288で、三角形の面積にするための半分が抜ける。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "stop_at_base_area",
+        "reason": "底面積18 cm²だけを求め、柱の高さ8 cmを掛けていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "base": 9,
+      "height": 4,
+      "length": 8
+    },
+    "formula": "base*height*length/2",
+    "oracle": {
+      "kind": "triangular_prism_volume",
+      "inputs": {
+        "base": 9,
+        "height": 4,
+        "length": 8
+      },
+      "expected": 144
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.3「6章 空間図形／3節 立体の体積と表面積」、教科書参照ページ213～221",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "144 cm³",
+        "method": "同じ寸法の直方体の体積288 cm³を二等分し、144 cm³。単位もcm²×cm=cm³。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "底面を底辺9 cm、高さ4 cmの長方形に変えれば288 cm³になる。",
+          "result": "設問の底面は三角形なのでその立体ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "底面間距離を1 cmに変えれば体積の数値は18になる。",
+          "result": "実際の垂直距離は8 cmで1 cmではない。"
+        }
+      ],
+      "c": "全選択肢をcm³でそろえ、数値144,288,18は異なる。面積と体積は同義ではない。",
+      "d": "各誤答の数値は底面の形の誤り、または柱の高さの欠落による。正しい体積を別単位にしたものではない。",
+      "e": "数値と垂直条件だけから体積を計算できる。図の見た目による推測はなく、体積値の直接記載もない。",
+      "f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G1-F04-Q05",
+    "subject": "math",
+    "grade": 1,
+    "unit": "空間図形：三角柱の体積",
+    "skill": "三角形の底面積と柱の高さを区別して体積を求める",
+    "family_id": "C1-MAT-G1-F04",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "三角柱の底面の三角形は、底辺が10 cm、その底辺に垂直な高さが7 cmである。平行な二つの底面の間の垂直な距離は5 cmである。この三角柱の体積はどれか。",
+    "choices": [
+      "175 cm³",
+      "350 cm³",
+      "35 cm³"
+    ],
+    "answer": 0,
+    "correct_answer": "175 cm³",
+    "explanation": "底面の三角形の面積を底辺と高さの積の半分で求め、底面間の垂直距離を掛ける。三つの長さをそのまま掛けた値は、底面を長方形として扱っており、三角形の面積にする操作が抜けている。底面積の数値で止めた値は、底面間の距離を掛けておらず、体積を求めていない。次は同じ底辺と高さをもつ長方形の面積と比べ、三角形の底面積がその半分になることを確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "omit_triangle_half",
+        "reason": "10×7×5=350で、三角形の面積にするための半分が抜ける。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "stop_at_base_area",
+        "reason": "底面積35 cm²だけを求め、柱の高さ5 cmを掛けていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "base": 10,
+      "height": 7,
+      "length": 5
+    },
+    "formula": "base*height*length/2",
+    "oracle": {
+      "kind": "triangular_prism_volume",
+      "inputs": {
+        "base": 10,
+        "height": 7,
+        "length": 5
+      },
+      "expected": 175
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_1.pdf?20240508=",
+        "retrieval": "body_obtained",
+        "locator": "1年計画PDF p.3「6章 空間図形／3節 立体の体積と表面積」、教科書参照ページ213～221",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第1学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "175 cm³",
+        "method": "同じ寸法の直方体の体積350 cm³を二等分し、175 cm³。単位もcm²×cm=cm³。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "底面を底辺10 cm、高さ7 cmの長方形に変えれば350 cm³になる。",
+          "result": "設問の底面は三角形なのでその立体ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "底面間距離を1 cmに変えれば体積の数値は35になる。",
+          "result": "実際の垂直距離は5 cmで1 cmではない。"
+        }
+      ],
+      "c": "全選択肢をcm³でそろえ、数値175,350,35は異なる。面積と体積は同義ではない。",
+      "d": "各誤答の数値は底面の形の誤り、または柱の高さの欠落による。正しい体積を別単位にしたものではない。",
+      "e": "数値と垂直条件だけから体積を計算できる。図の見た目による推測はなく、体積値の直接記載もない。",
+      "f": "第2文で三角形の半分の欠落、第3文で柱の高さの欠落と量の違いを説明する。 初稿の「二つの三角柱で直方体」という確認方法は、底面が直角三角形でない場合を考えて撤回し、三角形と同じ底辺・高さの長方形との面積比較に直した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [
+        "図なしの言語条件から底面と柱の高さを読み分ける技能。図形の見取り図・展開図の技能はこのfamilyでは扱わない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q01",
+    "subject": "math",
+    "grade": 2,
+    "unit": "連立方程式：加減法",
+    "skill": "yを消去して連立方程式のxを求める",
+    "family_id": "C1-MAT-G2-F01",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "連立方程式 x + y = 7、2x - y = -1 を満たすxの値はどれか。",
+    "choices": [
+      "2",
+      "5",
+      "7"
+    ],
+    "answer": 0,
+    "correct_answer": "2",
+    "explanation": "二つの式を加えるとyの項が消えるので、残った式のxの係数で両辺を割る。yの値を選んだものは、二つの式を満たす組を求めても、問われたxと取り違えている。初めの式の右辺をそのままxとした値は、yの項を無視している。次は求めたxからyも計算し、同じ組を二つの式の両方に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "swap_x_and_y",
+        "reason": "選択した値5は解のy成分であり、x成分2ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "ignore_y_term",
+        "reason": "x+y=7でyの項を無視するとx=7になるが、連立する両式を満たさない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": -1,
+      "e": 7,
+      "f": -1
+    },
+    "formula": "(e*d-b*f)/(a*d-b*c)",
+    "oracle": {
+      "kind": "simultaneous_x",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": -1,
+        "e": 7,
+        "f": -1
+      },
+      "expected": 2
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「2章 連立方程式／1節 連立方程式とその解き方」、教科書参照ページ35～48",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "2",
+        "method": "両式を加えると3x=6なのでx=2。y=5を戻し、両式の左辺はそれぞれ7と-1。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いをyの値に変えれば5は正しい。",
+          "result": "元の問いはxの値を指定している。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "y=0であれば初めの式からx=7になる。",
+          "result": "実際には両式の解はy=5で0ではなく、yを消してよい条件ではない。"
+        }
+      ],
+      "c": "数値2,5,7はすべて異なり、xとyが一致する退化例を避けた。",
+      "d": "誤答候補をxとみなして初めの式でyを定めると、二つ目の式に一致しない。",
+      "e": "選択肢を隠しても加減法で解ける。xとyのどちらを問うかを設問で固定している。",
+      "f": "第2文が成分の取り違え、第3文が未知数の無視をそれぞれ退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q02",
+    "subject": "math",
+    "grade": 2,
+    "unit": "連立方程式：加減法",
+    "skill": "yを消去して連立方程式のxを求める",
+    "family_id": "C1-MAT-G2-F01",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "連立方程式 x + y = 5、2x - y = 7 を満たすxの値はどれか。",
+    "choices": [
+      "4",
+      "1",
+      "5"
+    ],
+    "answer": 0,
+    "correct_answer": "4",
+    "explanation": "二つの式を加えるとyの項が消えるので、残った式のxの係数で両辺を割る。yの値を選んだものは、二つの式を満たす組を求めても、問われたxと取り違えている。初めの式の右辺をそのままxとした値は、yの項を無視している。次は求めたxからyも計算し、同じ組を二つの式の両方に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "swap_x_and_y",
+        "reason": "選択した値1は解のy成分であり、x成分4ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "ignore_y_term",
+        "reason": "x+y=5でyの項を無視するとx=5になるが、連立する両式を満たさない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": -1,
+      "e": 5,
+      "f": 7
+    },
+    "formula": "(e*d-b*f)/(a*d-b*c)",
+    "oracle": {
+      "kind": "simultaneous_x",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": -1,
+        "e": 5,
+        "f": 7
+      },
+      "expected": 4
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「2章 連立方程式／1節 連立方程式とその解き方」、教科書参照ページ35～48",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "4",
+        "method": "両式を加えると3x=12なのでx=4。y=1を戻し、両式の左辺はそれぞれ5と7。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いをyの値に変えれば1は正しい。",
+          "result": "元の問いはxの値を指定している。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "y=0であれば初めの式からx=5になる。",
+          "result": "実際には両式の解はy=1で0ではなく、yを消してよい条件ではない。"
+        }
+      ],
+      "c": "数値4,1,5はすべて異なり、xとyが一致する退化例を避けた。",
+      "d": "誤答候補をxとみなして初めの式でyを定めると、二つ目の式に一致しない。",
+      "e": "選択肢を隠しても加減法で解ける。xとyのどちらを問うかを設問で固定している。",
+      "f": "第2文が成分の取り違え、第3文が未知数の無視をそれぞれ退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q03",
+    "subject": "math",
+    "grade": 2,
+    "unit": "連立方程式：加減法",
+    "skill": "yを消去して連立方程式のxを求める",
+    "family_id": "C1-MAT-G2-F01",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "連立方程式 x + y = -1、2x - y = -8 を満たすxの値はどれか。",
+    "choices": [
+      "-3",
+      "2",
+      "-1"
+    ],
+    "answer": 0,
+    "correct_answer": "-3",
+    "explanation": "二つの式を加えるとyの項が消えるので、残った式のxの係数で両辺を割る。yの値を選んだものは、二つの式を満たす組を求めても、問われたxと取り違えている。初めの式の右辺をそのままxとした値は、yの項を無視している。次は求めたxからyも計算し、同じ組を二つの式の両方に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "swap_x_and_y",
+        "reason": "選択した値2は解のy成分であり、x成分-3ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "ignore_y_term",
+        "reason": "x+y=-1でyの項を無視するとx=-1になるが、連立する両式を満たさない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": -1,
+      "e": -1,
+      "f": -8
+    },
+    "formula": "(e*d-b*f)/(a*d-b*c)",
+    "oracle": {
+      "kind": "simultaneous_x",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": -1,
+        "e": -1,
+        "f": -8
+      },
+      "expected": -3
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「2章 連立方程式／1節 連立方程式とその解き方」、教科書参照ページ35～48",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-3",
+        "method": "両式を加えると3x=-9なのでx=-3。y=2を戻し、両式の左辺はそれぞれ-1と-8。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いをyの値に変えれば2は正しい。",
+          "result": "元の問いはxの値を指定している。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "y=0であれば初めの式からx=-1になる。",
+          "result": "実際には両式の解はy=2で0ではなく、yを消してよい条件ではない。"
+        }
+      ],
+      "c": "数値-3,2,-1はすべて異なり、xとyが一致する退化例を避けた。",
+      "d": "誤答候補をxとみなして初めの式でyを定めると、二つ目の式に一致しない。",
+      "e": "選択肢を隠しても加減法で解ける。xとyのどちらを問うかを設問で固定している。",
+      "f": "第2文が成分の取り違え、第3文が未知数の無視をそれぞれ退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q04",
+    "subject": "math",
+    "grade": 2,
+    "unit": "連立方程式：加減法",
+    "skill": "yを消去して連立方程式のxを求める",
+    "family_id": "C1-MAT-G2-F01",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "連立方程式 x + y = 4、2x - y = 14 を満たすxの値はどれか。",
+    "choices": [
+      "6",
+      "-2",
+      "4"
+    ],
+    "answer": 0,
+    "correct_answer": "6",
+    "explanation": "二つの式を加えるとyの項が消えるので、残った式のxの係数で両辺を割る。yの値を選んだものは、二つの式を満たす組を求めても、問われたxと取り違えている。初めの式の右辺をそのままxとした値は、yの項を無視している。次は求めたxからyも計算し、同じ組を二つの式の両方に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "swap_x_and_y",
+        "reason": "選択した値-2は解のy成分であり、x成分6ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "ignore_y_term",
+        "reason": "x+y=4でyの項を無視するとx=4になるが、連立する両式を満たさない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": -1,
+      "e": 4,
+      "f": 14
+    },
+    "formula": "(e*d-b*f)/(a*d-b*c)",
+    "oracle": {
+      "kind": "simultaneous_x",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": -1,
+        "e": 4,
+        "f": 14
+      },
+      "expected": 6
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「2章 連立方程式／1節 連立方程式とその解き方」、教科書参照ページ35～48",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "6",
+        "method": "両式を加えると3x=18なのでx=6。y=-2を戻し、両式の左辺はそれぞれ4と14。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いをyの値に変えれば-2は正しい。",
+          "result": "元の問いはxの値を指定している。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "y=0であれば初めの式からx=4になる。",
+          "result": "実際には両式の解はy=-2で0ではなく、yを消してよい条件ではない。"
+        }
+      ],
+      "c": "数値6,-2,4はすべて異なり、xとyが一致する退化例を避けた。",
+      "d": "誤答候補をxとみなして初めの式でyを定めると、二つ目の式に一致しない。",
+      "e": "選択肢を隠しても加減法で解ける。xとyのどちらを問うかを設問で固定している。",
+      "f": "第2文が成分の取り違え、第3文が未知数の無視をそれぞれ退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F01-Q05",
+    "subject": "math",
+    "grade": 2,
+    "unit": "連立方程式：加減法",
+    "skill": "yを消去して連立方程式のxを求める",
+    "family_id": "C1-MAT-G2-F01",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "連立方程式 x + y = -7、2x - y = 1 を満たすxの値はどれか。",
+    "choices": [
+      "-2",
+      "-5",
+      "-7"
+    ],
+    "answer": 0,
+    "correct_answer": "-2",
+    "explanation": "二つの式を加えるとyの項が消えるので、残った式のxの係数で両辺を割る。yの値を選んだものは、二つの式を満たす組を求めても、問われたxと取り違えている。初めの式の右辺をそのままxとした値は、yの項を無視している。次は求めたxからyも計算し、同じ組を二つの式の両方に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "swap_x_and_y",
+        "reason": "選択した値-5は解のy成分であり、x成分-2ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "ignore_y_term",
+        "reason": "x+y=-7でyの項を無視するとx=-7になるが、連立する両式を満たさない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": -1,
+      "e": -7,
+      "f": 1
+    },
+    "formula": "(e*d-b*f)/(a*d-b*c)",
+    "oracle": {
+      "kind": "simultaneous_x",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": -1,
+        "e": -7,
+        "f": 1
+      },
+      "expected": -2
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「2章 連立方程式／1節 連立方程式とその解き方」、教科書参照ページ35～48",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-2",
+        "method": "両式を加えると3x=-6なのでx=-2。y=-5を戻し、両式の左辺はそれぞれ-7と1。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いをyの値に変えれば-5は正しい。",
+          "result": "元の問いはxの値を指定している。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "y=0であれば初めの式からx=-7になる。",
+          "result": "実際には両式の解はy=-5で0ではなく、yを消してよい条件ではない。"
+        }
+      ],
+      "c": "数値-2,-5,-7はすべて異なり、xとyが一致する退化例を避けた。",
+      "d": "誤答候補をxとみなして初めの式でyを定めると、二つ目の式に一致しない。",
+      "e": "選択肢を隠しても加減法で解ける。xとyのどちらを問うかを設問で固定している。",
+      "f": "第2文が成分の取り違え、第3文が未知数の無視をそれぞれ退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q01",
+    "subject": "math",
+    "grade": 2,
+    "unit": "一次関数：変化の割合",
+    "skill": "二点の変化量の比から変化の割合を求める",
+    "family_id": "C1-MAT-G2-F02",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "一次関数yについて、x=1のときy=5、x=4のときy=11である。xが1から4まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "2",
+      "6",
+      "1/2"
+    ],
+    "answer": 0,
+    "correct_answer": "2",
+    "explanation": "変化の割合は、この区間でのyの増加量をxの増加量で割って求める。yの増加量だけを答えた値は、xがどれだけ増えたかを考慮していない。逆数を答えた値は、xの増加量をyの増加量で割っている。次は二点のそれぞれの座標を先と後にそろえ、分子と分母を同じ向きに引いたか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_delta_y_only",
+        "reason": "yの増加量は6だが、xの増加量3で割る必要がある。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "invert_rate",
+        "reason": "3/(6)=1/2はxの増加量をyの増加量で割った比。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 1,
+      "y1": 5,
+      "x2": 4,
+      "y2": 11
+    },
+    "formula": "(y2-y1)/(x2-x1)",
+    "oracle": {
+      "kind": "affine_rate",
+      "inputs": {
+        "x1": 1,
+        "y1": 5,
+        "x2": 4,
+        "y2": 11
+      },
+      "expected": 2
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「3章 1次関数／2節 1次関数の性質と調べ方」、教科書参照ページ62～74",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "2",
+        "method": "二点を通る式の係数をmとし、3m=6からm=2。増加量の比とも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "xの増加量を1に変えれば、yの増加量6だけが変化率になる。",
+          "result": "実際のxの増加量は3で1ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xをyの一次関数として扱えば逆の比1/2になる。",
+          "result": "問うのはyの変化量をxの変化量で割る割合で、逆の関係ではない。"
+        }
+      ],
+      "c": "2,6,1/2を既約分数として比較し相異なることを確認。別表記の同値分数は置かない。",
+      "d": "正しい比にxの増加量3を掛けると6に戻るが、誤答二つではその関係を満たさない。",
+      "e": "二点から計算できるのは意図された出題。区間の両端と増加の向きを明記し、正答値の直接記載はない。",
+      "f": "第2文で割り忘れ、第3文で比の逆転を別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q02",
+    "subject": "math",
+    "grade": 2,
+    "unit": "一次関数：変化の割合",
+    "skill": "二点の変化量の比から変化の割合を求める",
+    "family_id": "C1-MAT-G2-F02",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "一次関数yについて、x=-2のときy=7、x=2のときy=1である。xが-2から2まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "-3/2",
+      "-6",
+      "-2/3"
+    ],
+    "answer": 0,
+    "correct_answer": "-3/2",
+    "explanation": "変化の割合は、この区間でのyの増加量をxの増加量で割って求める。yの増加量だけを答えた値は、xがどれだけ増えたかを考慮していない。逆数を答えた値は、xの増加量をyの増加量で割っている。次は二点のそれぞれの座標を先と後にそろえ、分子と分母を同じ向きに引いたか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_delta_y_only",
+        "reason": "yの増加量は-6だが、xの増加量4で割る必要がある。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "invert_rate",
+        "reason": "4/(-6)=-2/3はxの増加量をyの増加量で割った比。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": -2,
+      "y1": 7,
+      "x2": 2,
+      "y2": 1
+    },
+    "formula": "(y2-y1)/(x2-x1)",
+    "oracle": {
+      "kind": "affine_rate",
+      "inputs": {
+        "x1": -2,
+        "y1": 7,
+        "x2": 2,
+        "y2": 1
+      },
+      "expected": "-3/2"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「3章 1次関数／2節 1次関数の性質と調べ方」、教科書参照ページ62～74",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-3/2",
+        "method": "二点を通る式の係数をmとし、4m=-6からm=-3/2。増加量の比とも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "xの増加量を1に変えれば、yの増加量-6だけが変化率になる。",
+          "result": "実際のxの増加量は4で1ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xをyの一次関数として扱えば逆の比-2/3になる。",
+          "result": "問うのはyの変化量をxの変化量で割る割合で、逆の関係ではない。"
+        }
+      ],
+      "c": "-3/2,-6,-2/3を既約分数として比較し相異なることを確認。別表記の同値分数は置かない。",
+      "d": "正しい比にxの増加量4を掛けると-6に戻るが、誤答二つではその関係を満たさない。",
+      "e": "二点から計算できるのは意図された出題。区間の両端と増加の向きを明記し、正答値の直接記載はない。",
+      "f": "第2文で割り忘れ、第3文で比の逆転を別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q03",
+    "subject": "math",
+    "grade": 2,
+    "unit": "一次関数：変化の割合",
+    "skill": "二点の変化量の比から変化の割合を求める",
+    "family_id": "C1-MAT-G2-F02",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "一次関数yについて、x=0のときy=-3、x=5のときy=12である。xが0から5まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "3",
+      "15",
+      "1/3"
+    ],
+    "answer": 0,
+    "correct_answer": "3",
+    "explanation": "変化の割合は、この区間でのyの増加量をxの増加量で割って求める。yの増加量だけを答えた値は、xがどれだけ増えたかを考慮していない。逆数を答えた値は、xの増加量をyの増加量で割っている。次は二点のそれぞれの座標を先と後にそろえ、分子と分母を同じ向きに引いたか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_delta_y_only",
+        "reason": "yの増加量は15だが、xの増加量5で割る必要がある。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "invert_rate",
+        "reason": "5/(15)=1/3はxの増加量をyの増加量で割った比。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 0,
+      "y1": -3,
+      "x2": 5,
+      "y2": 12
+    },
+    "formula": "(y2-y1)/(x2-x1)",
+    "oracle": {
+      "kind": "affine_rate",
+      "inputs": {
+        "x1": 0,
+        "y1": -3,
+        "x2": 5,
+        "y2": 12
+      },
+      "expected": 3
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「3章 1次関数／2節 1次関数の性質と調べ方」、教科書参照ページ62～74",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "3",
+        "method": "二点を通る式の係数をmとし、5m=15からm=3。増加量の比とも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "xの増加量を1に変えれば、yの増加量15だけが変化率になる。",
+          "result": "実際のxの増加量は5で1ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xをyの一次関数として扱えば逆の比1/3になる。",
+          "result": "問うのはyの変化量をxの変化量で割る割合で、逆の関係ではない。"
+        }
+      ],
+      "c": "3,15,1/3を既約分数として比較し相異なることを確認。別表記の同値分数は置かない。",
+      "d": "正しい比にxの増加量5を掛けると15に戻るが、誤答二つではその関係を満たさない。",
+      "e": "二点から計算できるのは意図された出題。区間の両端と増加の向きを明記し、正答値の直接記載はない。",
+      "f": "第2文で割り忘れ、第3文で比の逆転を別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q04",
+    "subject": "math",
+    "grade": 2,
+    "unit": "一次関数：変化の割合",
+    "skill": "二点の変化量の比から変化の割合を求める",
+    "family_id": "C1-MAT-G2-F02",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "一次関数yについて、x=-3のときy=-4、x=3のときy=0である。xが-3から3まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "2/3",
+      "4",
+      "3/2"
+    ],
+    "answer": 0,
+    "correct_answer": "2/3",
+    "explanation": "変化の割合は、この区間でのyの増加量をxの増加量で割って求める。yの増加量だけを答えた値は、xがどれだけ増えたかを考慮していない。逆数を答えた値は、xの増加量をyの増加量で割っている。次は二点のそれぞれの座標を先と後にそろえ、分子と分母を同じ向きに引いたか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_delta_y_only",
+        "reason": "yの増加量は4だが、xの増加量6で割る必要がある。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "invert_rate",
+        "reason": "6/(4)=3/2はxの増加量をyの増加量で割った比。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": -3,
+      "y1": -4,
+      "x2": 3,
+      "y2": 0
+    },
+    "formula": "(y2-y1)/(x2-x1)",
+    "oracle": {
+      "kind": "affine_rate",
+      "inputs": {
+        "x1": -3,
+        "y1": -4,
+        "x2": 3,
+        "y2": 0
+      },
+      "expected": "2/3"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「3章 1次関数／2節 1次関数の性質と調べ方」、教科書参照ページ62～74",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "2/3",
+        "method": "二点を通る式の係数をmとし、6m=4からm=2/3。増加量の比とも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "xの増加量を1に変えれば、yの増加量4だけが変化率になる。",
+          "result": "実際のxの増加量は6で1ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xをyの一次関数として扱えば逆の比3/2になる。",
+          "result": "問うのはyの変化量をxの変化量で割る割合で、逆の関係ではない。"
+        }
+      ],
+      "c": "2/3,4,3/2を既約分数として比較し相異なることを確認。別表記の同値分数は置かない。",
+      "d": "正しい比にxの増加量6を掛けると4に戻るが、誤答二つではその関係を満たさない。",
+      "e": "二点から計算できるのは意図された出題。区間の両端と増加の向きを明記し、正答値の直接記載はない。",
+      "f": "第2文で割り忘れ、第3文で比の逆転を別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F02-Q05",
+    "subject": "math",
+    "grade": 2,
+    "unit": "一次関数：変化の割合",
+    "skill": "二点の変化量の比から変化の割合を求める",
+    "family_id": "C1-MAT-G2-F02",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "一次関数yについて、x=2のときy=9、x=6のときy=1である。xが2から6まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "-2",
+      "-8",
+      "-1/2"
+    ],
+    "answer": 0,
+    "correct_answer": "-2",
+    "explanation": "変化の割合は、この区間でのyの増加量をxの増加量で割って求める。yの増加量だけを答えた値は、xがどれだけ増えたかを考慮していない。逆数を答えた値は、xの増加量をyの増加量で割っている。次は二点のそれぞれの座標を先と後にそろえ、分子と分母を同じ向きに引いたか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_delta_y_only",
+        "reason": "yの増加量は-8だが、xの増加量4で割る必要がある。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "invert_rate",
+        "reason": "4/(-8)=-1/2はxの増加量をyの増加量で割った比。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "x1": 2,
+      "y1": 9,
+      "x2": 6,
+      "y2": 1
+    },
+    "formula": "(y2-y1)/(x2-x1)",
+    "oracle": {
+      "kind": "affine_rate",
+      "inputs": {
+        "x1": 2,
+        "y1": 9,
+        "x2": 6,
+        "y2": 1
+      },
+      "expected": -2
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「3章 1次関数／2節 1次関数の性質と調べ方」、教科書参照ページ62～74",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-2",
+        "method": "二点を通る式の係数をmとし、4m=-8からm=-2。増加量の比とも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "xの増加量を1に変えれば、yの増加量-8だけが変化率になる。",
+          "result": "実際のxの増加量は4で1ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xをyの一次関数として扱えば逆の比-1/2になる。",
+          "result": "問うのはyの変化量をxの変化量で割る割合で、逆の関係ではない。"
+        }
+      ],
+      "c": "-2,-8,-1/2を既約分数として比較し相異なることを確認。別表記の同値分数は置かない。",
+      "d": "正しい比にxの増加量4を掛けると-8に戻るが、誤答二つではその関係を満たさない。",
+      "e": "二点から計算できるのは意図された出題。区間の両端と増加の向きを明記し、正答値の直接記載はない。",
+      "f": "第2文で割り忘れ、第3文で比の逆転を別々に説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "正答と誤答には整数表示と分数表示が混在する。family全体で正答にも整数・分数を混在させたが、見た目の消去の程度はClaude確認対象。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q01",
+    "subject": "math",
+    "grade": 2,
+    "unit": "確率：二つのさいころ",
+    "skill": "区別できる二つのさいころの順序つき場合を数える",
+    "family_id": "C1-MAT-G2-F03",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "赤と青の、1から6までの目が出るさいころを一つずつ同時に投げる。どちらも各目の出る確率は等しく、二つの結果は互いに独立である。出た目の和が4になる確率はどれか。",
+    "choices": [
+      "1/12",
+      "1/18",
+      "1/11"
+    ],
+    "answer": 0,
+    "correct_answer": "1/12",
+    "explanation": "赤の目と青の目を区別した組を同じ重みで並べ、和が指定された値になる組の割合を求める。異なる目の並び順をまとめて数えた値は、赤と青を入れ替えてできる別の組を数え落としている。取り得る和の種類を同じ重みとした値は、和によって対応する目の組の数が違うことを無視している。次は赤の目ごとに青の目を書き並べ、指定された和になる組に印を付けて確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "merge_dice_order",
+        "reason": "赤青を区別しない2組だけを分子にして1/18とすると、順序の異なる組を落とす。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "equiprobable_sums",
+        "reason": "和が2から12まで11種類あることから1/11とする誤り。和の種類は同様に確からしくない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "target": 4
+    },
+    "formula": "count((r,b) in {1,...,6}² where r+b=target)/36",
+    "oracle": {
+      "kind": "two_dice_sum",
+      "inputs": {
+        "target": 4
+      },
+      "expected": "1/12"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「6章 確率／1節 確率」、教科書参照ページ161～172",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "1/12",
+        "method": "条件を満たす順序つき組は[(1, 3), (2, 2), (3, 1)]の3通り。全36通りのうち3通りなので1/12。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "赤青を区別しない組だけを同じ重みで選ぶ仕組みなら2組の数え方を使う余地がある。",
+          "result": "元の試行は独立な二つのさいころであり、色を入れ替えた組は別結果。分母を順序つきの36にしたまま分子だけまとめられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "和を2から12まで書いた11枚の札から一枚を等確率に引けば1/11になる。",
+          "result": "元の試行は和の札を引く仕組みでなく、目の組が等確率のさいころである。"
+        }
+      ],
+      "c": "既約分数1/12,1/18,1/11は相異なる。事象「和が4」と「和のどれか一種類」を同義扱いしていない。",
+      "d": "誤答を36倍しても必要な組数3にならず、片方は順序を欠落し、他方は等確率の対象を取り違える。",
+      "e": "指定の和と試行条件から場合の数を求める技能。確率値や有利な場合の数は問題文に書いていない。",
+      "f": "第2文は順序をまとめる誤り、第3文は和の種類の等確率という誤りを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q02",
+    "subject": "math",
+    "grade": 2,
+    "unit": "確率：二つのさいころ",
+    "skill": "区別できる二つのさいころの順序つき場合を数える",
+    "family_id": "C1-MAT-G2-F03",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "赤と青の、1から6までの目が出るさいころを一つずつ同時に投げる。どちらも各目の出る確率は等しく、二つの結果は互いに独立である。出た目の和が5になる確率はどれか。",
+    "choices": [
+      "1/9",
+      "1/18",
+      "1/11"
+    ],
+    "answer": 0,
+    "correct_answer": "1/9",
+    "explanation": "赤の目と青の目を区別した組を同じ重みで並べ、和が指定された値になる組の割合を求める。異なる目の並び順をまとめて数えた値は、赤と青を入れ替えてできる別の組を数え落としている。取り得る和の種類を同じ重みとした値は、和によって対応する目の組の数が違うことを無視している。次は赤の目ごとに青の目を書き並べ、指定された和になる組に印を付けて確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "merge_dice_order",
+        "reason": "赤青を区別しない2組だけを分子にして1/18とすると、順序の異なる組を落とす。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "equiprobable_sums",
+        "reason": "和が2から12まで11種類あることから1/11とする誤り。和の種類は同様に確からしくない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "target": 5
+    },
+    "formula": "count((r,b) in {1,...,6}² where r+b=target)/36",
+    "oracle": {
+      "kind": "two_dice_sum",
+      "inputs": {
+        "target": 5
+      },
+      "expected": "1/9"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「6章 確率／1節 確率」、教科書参照ページ161～172",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "1/9",
+        "method": "条件を満たす順序つき組は[(1, 4), (2, 3), (3, 2), (4, 1)]の4通り。全36通りのうち4通りなので1/9。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "赤青を区別しない組だけを同じ重みで選ぶ仕組みなら2組の数え方を使う余地がある。",
+          "result": "元の試行は独立な二つのさいころであり、色を入れ替えた組は別結果。分母を順序つきの36にしたまま分子だけまとめられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "和を2から12まで書いた11枚の札から一枚を等確率に引けば1/11になる。",
+          "result": "元の試行は和の札を引く仕組みでなく、目の組が等確率のさいころである。"
+        }
+      ],
+      "c": "既約分数1/9,1/18,1/11は相異なる。事象「和が5」と「和のどれか一種類」を同義扱いしていない。",
+      "d": "誤答を36倍しても必要な組数4にならず、片方は順序を欠落し、他方は等確率の対象を取り違える。",
+      "e": "指定の和と試行条件から場合の数を求める技能。確率値や有利な場合の数は問題文に書いていない。",
+      "f": "第2文は順序をまとめる誤り、第3文は和の種類の等確率という誤りを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q03",
+    "subject": "math",
+    "grade": 2,
+    "unit": "確率：二つのさいころ",
+    "skill": "区別できる二つのさいころの順序つき場合を数える",
+    "family_id": "C1-MAT-G2-F03",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "赤と青の、1から6までの目が出るさいころを一つずつ同時に投げる。どちらも各目の出る確率は等しく、二つの結果は互いに独立である。出た目の和が6になる確率はどれか。",
+    "choices": [
+      "5/36",
+      "1/12",
+      "1/11"
+    ],
+    "answer": 0,
+    "correct_answer": "5/36",
+    "explanation": "赤の目と青の目を区別した組を同じ重みで並べ、和が指定された値になる組の割合を求める。異なる目の並び順をまとめて数えた値は、赤と青を入れ替えてできる別の組を数え落としている。取り得る和の種類を同じ重みとした値は、和によって対応する目の組の数が違うことを無視している。次は赤の目ごとに青の目を書き並べ、指定された和になる組に印を付けて確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "merge_dice_order",
+        "reason": "赤青を区別しない3組だけを分子にして1/12とすると、順序の異なる組を落とす。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "equiprobable_sums",
+        "reason": "和が2から12まで11種類あることから1/11とする誤り。和の種類は同様に確からしくない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "target": 6
+    },
+    "formula": "count((r,b) in {1,...,6}² where r+b=target)/36",
+    "oracle": {
+      "kind": "two_dice_sum",
+      "inputs": {
+        "target": 6
+      },
+      "expected": "5/36"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「6章 確率／1節 確率」、教科書参照ページ161～172",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "5/36",
+        "method": "条件を満たす順序つき組は[(1, 5), (2, 4), (3, 3), (4, 2), (5, 1)]の5通り。全36通りのうち5通りなので5/36。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "赤青を区別しない組だけを同じ重みで選ぶ仕組みなら3組の数え方を使う余地がある。",
+          "result": "元の試行は独立な二つのさいころであり、色を入れ替えた組は別結果。分母を順序つきの36にしたまま分子だけまとめられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "和を2から12まで書いた11枚の札から一枚を等確率に引けば1/11になる。",
+          "result": "元の試行は和の札を引く仕組みでなく、目の組が等確率のさいころである。"
+        }
+      ],
+      "c": "既約分数5/36,1/12,1/11は相異なる。事象「和が6」と「和のどれか一種類」を同義扱いしていない。",
+      "d": "誤答を36倍しても必要な組数5にならず、片方は順序を欠落し、他方は等確率の対象を取り違える。",
+      "e": "指定の和と試行条件から場合の数を求める技能。確率値や有利な場合の数は問題文に書いていない。",
+      "f": "第2文は順序をまとめる誤り、第3文は和の種類の等確率という誤りを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q04",
+    "subject": "math",
+    "grade": 2,
+    "unit": "確率：二つのさいころ",
+    "skill": "区別できる二つのさいころの順序つき場合を数える",
+    "family_id": "C1-MAT-G2-F03",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "赤と青の、1から6までの目が出るさいころを一つずつ同時に投げる。どちらも各目の出る確率は等しく、二つの結果は互いに独立である。出た目の和が7になる確率はどれか。",
+    "choices": [
+      "1/6",
+      "1/12",
+      "1/11"
+    ],
+    "answer": 0,
+    "correct_answer": "1/6",
+    "explanation": "赤の目と青の目を区別した組を同じ重みで並べ、和が指定された値になる組の割合を求める。異なる目の並び順をまとめて数えた値は、赤と青を入れ替えてできる別の組を数え落としている。取り得る和の種類を同じ重みとした値は、和によって対応する目の組の数が違うことを無視している。次は赤の目ごとに青の目を書き並べ、指定された和になる組に印を付けて確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "merge_dice_order",
+        "reason": "赤青を区別しない3組だけを分子にして1/12とすると、順序の異なる組を落とす。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "equiprobable_sums",
+        "reason": "和が2から12まで11種類あることから1/11とする誤り。和の種類は同様に確からしくない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "target": 7
+    },
+    "formula": "count((r,b) in {1,...,6}² where r+b=target)/36",
+    "oracle": {
+      "kind": "two_dice_sum",
+      "inputs": {
+        "target": 7
+      },
+      "expected": "1/6"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「6章 確率／1節 確率」、教科書参照ページ161～172",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "1/6",
+        "method": "条件を満たす順序つき組は[(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)]の6通り。全36通りのうち6通りなので1/6。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "赤青を区別しない組だけを同じ重みで選ぶ仕組みなら3組の数え方を使う余地がある。",
+          "result": "元の試行は独立な二つのさいころであり、色を入れ替えた組は別結果。分母を順序つきの36にしたまま分子だけまとめられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "和を2から12まで書いた11枚の札から一枚を等確率に引けば1/11になる。",
+          "result": "元の試行は和の札を引く仕組みでなく、目の組が等確率のさいころである。"
+        }
+      ],
+      "c": "既約分数1/6,1/12,1/11は相異なる。事象「和が7」と「和のどれか一種類」を同義扱いしていない。",
+      "d": "誤答を36倍しても必要な組数6にならず、片方は順序を欠落し、他方は等確率の対象を取り違える。",
+      "e": "指定の和と試行条件から場合の数を求める技能。確率値や有利な場合の数は問題文に書いていない。",
+      "f": "第2文は順序をまとめる誤り、第3文は和の種類の等確率という誤りを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F03-Q05",
+    "subject": "math",
+    "grade": 2,
+    "unit": "確率：二つのさいころ",
+    "skill": "区別できる二つのさいころの順序つき場合を数える",
+    "family_id": "C1-MAT-G2-F03",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "赤と青の、1から6までの目が出るさいころを一つずつ同時に投げる。どちらも各目の出る確率は等しく、二つの結果は互いに独立である。出た目の和が8になる確率はどれか。",
+    "choices": [
+      "5/36",
+      "1/12",
+      "1/11"
+    ],
+    "answer": 0,
+    "correct_answer": "5/36",
+    "explanation": "赤の目と青の目を区別した組を同じ重みで並べ、和が指定された値になる組の割合を求める。異なる目の並び順をまとめて数えた値は、赤と青を入れ替えてできる別の組を数え落としている。取り得る和の種類を同じ重みとした値は、和によって対応する目の組の数が違うことを無視している。次は赤の目ごとに青の目を書き並べ、指定された和になる組に印を付けて確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "merge_dice_order",
+        "reason": "赤青を区別しない3組だけを分子にして1/12とすると、順序の異なる組を落とす。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "equiprobable_sums",
+        "reason": "和が2から12まで11種類あることから1/11とする誤り。和の種類は同様に確からしくない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "target": 8
+    },
+    "formula": "count((r,b) in {1,...,6}² where r+b=target)/36",
+    "oracle": {
+      "kind": "two_dice_sum",
+      "inputs": {
+        "target": 8
+      },
+      "expected": "5/36"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.2「6章 確率／1節 確率」、教科書参照ページ161～172",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "5/36",
+        "method": "条件を満たす順序つき組は[(2, 6), (3, 5), (4, 4), (5, 3), (6, 2)]の5通り。全36通りのうち5通りなので5/36。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "赤青を区別しない組だけを同じ重みで選ぶ仕組みなら3組の数え方を使う余地がある。",
+          "result": "元の試行は独立な二つのさいころであり、色を入れ替えた組は別結果。分母を順序つきの36にしたまま分子だけまとめられない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "和を2から12まで書いた11枚の札から一枚を等確率に引けば1/11になる。",
+          "result": "元の試行は和の札を引く仕組みでなく、目の組が等確率のさいころである。"
+        }
+      ],
+      "c": "既約分数5/36,1/12,1/11は相異なる。事象「和が8」と「和のどれか一種類」を同義扱いしていない。",
+      "d": "誤答を36倍しても必要な組数5にならず、片方は順序を欠落し、他方は等確率の対象を取り違える。",
+      "e": "指定の和と試行条件から場合の数を求める技能。確率値や有利な場合の数は問題文に書いていない。",
+      "f": "第2文は順序をまとめる誤り、第3文は和の種類の等確率という誤りを退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "同一family内で対称な和による同じ確率値が出る。数値ドリルとして開示し、異なる概念問題数とは数えない。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q01",
+    "subject": "math",
+    "grade": 2,
+    "unit": "データの比較：四分位範囲",
+    "skill": "上下半分の中央値から四分位範囲を求める",
+    "family_id": "C1-MAT-G2-F04",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "データ 1、3、5、7、10、14、18、21 は小さい順に並んでいる。8個を下位4個と上位4個に分け、それぞれの中央値を第一四分位数、第三四分位数とする。このデータの四分位範囲はどれか。",
+    "choices": [
+      "12",
+      "20",
+      "17/2"
+    ],
+    "answer": 0,
+    "correct_answer": "12",
+    "explanation": "下位半分の中央値を第一四分位数、上位半分の中央値を第三四分位数として、後者から前者を引く。最大値から最小値を引いた値はデータ全体の範囲であり、中央付近の散らばりを表す四分位範囲ではない。全体の中央値を答えた値は分布の中心を示しており、四分位数の差になっていない。次は下位と上位の各半分で中央に並ぶ二つの値を囲み、それぞれの平均から四分位数を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_full_range",
+        "reason": "21-1=20は全体の範囲。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_median",
+        "reason": "(7+10)/2=17/2は全体の中央値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "data": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        14,
+        18,
+        21
+      ]
+    },
+    "formula": "(data[5]+data[6])/2-(data[1]+data[2])/2",
+    "oracle": {
+      "kind": "interquartile_range",
+      "inputs": {
+        "data": [
+          1,
+          3,
+          5,
+          7,
+          10,
+          14,
+          18,
+          21
+        ]
+      },
+      "expected": 12
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.3「7章 データの比較／1節 四分位範囲と箱ひげ図」、教科書参照ページ179～187",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "12",
+        "method": "下位中央3,5からQ1=4、上位中央14,18からQ3=16、差12。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いを「最大値と最小値の差」にすれば20になる。",
+          "result": "問いは四分位範囲で、全体の両端の差を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "問いを「中央値」にすれば17/2になる。",
+          "result": "中心の位置ではなく上下の四分位数の差を指定している。"
+        }
+      ],
+      "c": "統計量の役割が別で、値も12,20,17/2と互いに異なる。分数は既約に統一。",
+      "d": "誤答の定義を四分位範囲に当てると、全範囲または中央値となり、Q3-Q1の定義に一致しない。",
+      "e": "選択肢を隠しても定義どおりに計算できる。四分位数の取り方を明記したのは流儀の曖昧さを避けるため。",
+      "f": "第2文が全範囲と中央付近の散らばりを区別し、第3文が中心と散らばりを区別する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q02",
+    "subject": "math",
+    "grade": 2,
+    "unit": "データの比較：四分位範囲",
+    "skill": "上下半分の中央値から四分位範囲を求める",
+    "family_id": "C1-MAT-G2-F04",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "データ 2、4、8、9、11、15、19、24 は小さい順に並んでいる。8個を下位4個と上位4個に分け、それぞれの中央値を第一四分位数、第三四分位数とする。このデータの四分位範囲はどれか。",
+    "choices": [
+      "11",
+      "22",
+      "10"
+    ],
+    "answer": 0,
+    "correct_answer": "11",
+    "explanation": "下位半分の中央値を第一四分位数、上位半分の中央値を第三四分位数として、後者から前者を引く。最大値から最小値を引いた値はデータ全体の範囲であり、中央付近の散らばりを表す四分位範囲ではない。全体の中央値を答えた値は分布の中心を示しており、四分位数の差になっていない。次は下位と上位の各半分で中央に並ぶ二つの値を囲み、それぞれの平均から四分位数を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_full_range",
+        "reason": "24-2=22は全体の範囲。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_median",
+        "reason": "(9+11)/2=10は全体の中央値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "data": [
+        2,
+        4,
+        8,
+        9,
+        11,
+        15,
+        19,
+        24
+      ]
+    },
+    "formula": "(data[5]+data[6])/2-(data[1]+data[2])/2",
+    "oracle": {
+      "kind": "interquartile_range",
+      "inputs": {
+        "data": [
+          2,
+          4,
+          8,
+          9,
+          11,
+          15,
+          19,
+          24
+        ]
+      },
+      "expected": 11
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.3「7章 データの比較／1節 四分位範囲と箱ひげ図」、教科書参照ページ179～187",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "11",
+        "method": "下位中央4,8からQ1=6、上位中央15,19からQ3=17、差11。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いを「最大値と最小値の差」にすれば22になる。",
+          "result": "問いは四分位範囲で、全体の両端の差を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "問いを「中央値」にすれば10になる。",
+          "result": "中心の位置ではなく上下の四分位数の差を指定している。"
+        }
+      ],
+      "c": "統計量の役割が別で、値も11,22,10と互いに異なる。分数は既約に統一。",
+      "d": "誤答の定義を四分位範囲に当てると、全範囲または中央値となり、Q3-Q1の定義に一致しない。",
+      "e": "選択肢を隠しても定義どおりに計算できる。四分位数の取り方を明記したのは流儀の曖昧さを避けるため。",
+      "f": "第2文が全範囲と中央付近の散らばりを区別し、第3文が中心と散らばりを区別する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q03",
+    "subject": "math",
+    "grade": 2,
+    "unit": "データの比較：四分位範囲",
+    "skill": "上下半分の中央値から四分位範囲を求める",
+    "family_id": "C1-MAT-G2-F04",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "データ 0、2、6、8、13、17、22、25 は小さい順に並んでいる。8個を下位4個と上位4個に分け、それぞれの中央値を第一四分位数、第三四分位数とする。このデータの四分位範囲はどれか。",
+    "choices": [
+      "31/2",
+      "25",
+      "21/2"
+    ],
+    "answer": 0,
+    "correct_answer": "31/2",
+    "explanation": "下位半分の中央値を第一四分位数、上位半分の中央値を第三四分位数として、後者から前者を引く。最大値から最小値を引いた値はデータ全体の範囲であり、中央付近の散らばりを表す四分位範囲ではない。全体の中央値を答えた値は分布の中心を示しており、四分位数の差になっていない。次は下位と上位の各半分で中央に並ぶ二つの値を囲み、それぞれの平均から四分位数を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_full_range",
+        "reason": "25-0=25は全体の範囲。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_median",
+        "reason": "(8+13)/2=21/2は全体の中央値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "data": [
+        0,
+        2,
+        6,
+        8,
+        13,
+        17,
+        22,
+        25
+      ]
+    },
+    "formula": "(data[5]+data[6])/2-(data[1]+data[2])/2",
+    "oracle": {
+      "kind": "interquartile_range",
+      "inputs": {
+        "data": [
+          0,
+          2,
+          6,
+          8,
+          13,
+          17,
+          22,
+          25
+        ]
+      },
+      "expected": "31/2"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.3「7章 データの比較／1節 四分位範囲と箱ひげ図」、教科書参照ページ179～187",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "31/2",
+        "method": "下位中央2,6からQ1=4、上位中央17,22からQ3=39/2、差31/2。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いを「最大値と最小値の差」にすれば25になる。",
+          "result": "問いは四分位範囲で、全体の両端の差を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "問いを「中央値」にすれば21/2になる。",
+          "result": "中心の位置ではなく上下の四分位数の差を指定している。"
+        }
+      ],
+      "c": "統計量の役割が別で、値も31/2,25,21/2と互いに異なる。分数は既約に統一。",
+      "d": "誤答の定義を四分位範囲に当てると、全範囲または中央値となり、Q3-Q1の定義に一致しない。",
+      "e": "選択肢を隠しても定義どおりに計算できる。四分位数の取り方を明記したのは流儀の曖昧さを避けるため。",
+      "f": "第2文が全範囲と中央付近の散らばりを区別し、第3文が中心と散らばりを区別する。 初稿のfamilyでは正答が全て整数で、分数表示が常に誤答になる偏りがあったため、このデータの一値を変え、正答にも分数が現れるよう再計算した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q04",
+    "subject": "math",
+    "grade": 2,
+    "unit": "データの比較：四分位範囲",
+    "skill": "上下半分の中央値から四分位範囲を求める",
+    "family_id": "C1-MAT-G2-F04",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "データ 3、5、9、12、16、18、22、28 は小さい順に並んでいる。8個を下位4個と上位4個に分け、それぞれの中央値を第一四分位数、第三四分位数とする。このデータの四分位範囲はどれか。",
+    "choices": [
+      "13",
+      "25",
+      "14"
+    ],
+    "answer": 0,
+    "correct_answer": "13",
+    "explanation": "下位半分の中央値を第一四分位数、上位半分の中央値を第三四分位数として、後者から前者を引く。最大値から最小値を引いた値はデータ全体の範囲であり、中央付近の散らばりを表す四分位範囲ではない。全体の中央値を答えた値は分布の中心を示しており、四分位数の差になっていない。次は下位と上位の各半分で中央に並ぶ二つの値を囲み、それぞれの平均から四分位数を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_full_range",
+        "reason": "28-3=25は全体の範囲。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_median",
+        "reason": "(12+16)/2=14は全体の中央値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "data": [
+        3,
+        5,
+        9,
+        12,
+        16,
+        18,
+        22,
+        28
+      ]
+    },
+    "formula": "(data[5]+data[6])/2-(data[1]+data[2])/2",
+    "oracle": {
+      "kind": "interquartile_range",
+      "inputs": {
+        "data": [
+          3,
+          5,
+          9,
+          12,
+          16,
+          18,
+          22,
+          28
+        ]
+      },
+      "expected": 13
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.3「7章 データの比較／1節 四分位範囲と箱ひげ図」、教科書参照ページ179～187",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "13",
+        "method": "下位中央5,9からQ1=7、上位中央18,22からQ3=20、差13。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いを「最大値と最小値の差」にすれば25になる。",
+          "result": "問いは四分位範囲で、全体の両端の差を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "問いを「中央値」にすれば14になる。",
+          "result": "中心の位置ではなく上下の四分位数の差を指定している。"
+        }
+      ],
+      "c": "統計量の役割が別で、値も13,25,14と互いに異なる。分数は既約に統一。",
+      "d": "誤答の定義を四分位範囲に当てると、全範囲または中央値となり、Q3-Q1の定義に一致しない。",
+      "e": "選択肢を隠しても定義どおりに計算できる。四分位数の取り方を明記したのは流儀の曖昧さを避けるため。",
+      "f": "第2文が全範囲と中央付近の散らばりを区別し、第3文が中心と散らばりを区別する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G2-F04-Q05",
+    "subject": "math",
+    "grade": 2,
+    "unit": "データの比較：四分位範囲",
+    "skill": "上下半分の中央値から四分位範囲を求める",
+    "family_id": "C1-MAT-G2-F04",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "データ 4、6、10、11、15、19、24、31 は小さい順に並んでいる。8個を下位4個と上位4個に分け、それぞれの中央値を第一四分位数、第三四分位数とする。このデータの四分位範囲はどれか。",
+    "choices": [
+      "27/2",
+      "27",
+      "13"
+    ],
+    "answer": 0,
+    "correct_answer": "27/2",
+    "explanation": "下位半分の中央値を第一四分位数、上位半分の中央値を第三四分位数として、後者から前者を引く。最大値から最小値を引いた値はデータ全体の範囲であり、中央付近の散らばりを表す四分位範囲ではない。全体の中央値を答えた値は分布の中心を示しており、四分位数の差になっていない。次は下位と上位の各半分で中央に並ぶ二つの値を囲み、それぞれの平均から四分位数を確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_full_range",
+        "reason": "31-4=27は全体の範囲。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_median",
+        "reason": "(11+15)/2=13は全体の中央値。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "data": [
+        4,
+        6,
+        10,
+        11,
+        15,
+        19,
+        24,
+        31
+      ]
+    },
+    "formula": "(data[5]+data[6])/2-(data[1]+data[2])/2",
+    "oracle": {
+      "kind": "interquartile_range",
+      "inputs": {
+        "data": [
+          4,
+          6,
+          10,
+          11,
+          15,
+          19,
+          24,
+          31
+        ]
+      },
+      "expected": "27/2"
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_2_2.pdf?20250130=",
+        "retrieval": "body_obtained",
+        "locator": "2年計画PDF p.3「7章 データの比較／1節 四分位範囲と箱ひげ図」、教科書参照ページ179～187",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第2学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "27/2",
+        "method": "下位中央6,10からQ1=8、上位中央19,24からQ3=43/2、差27/2。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "問いを「最大値と最小値の差」にすれば27になる。",
+          "result": "問いは四分位範囲で、全体の両端の差を求めていない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "問いを「中央値」にすれば13になる。",
+          "result": "中心の位置ではなく上下の四分位数の差を指定している。"
+        }
+      ],
+      "c": "統計量の役割が別で、値も27/2,27,13と互いに異なる。分数は既約に統一。",
+      "d": "誤答の定義を四分位範囲に当てると、全範囲または中央値となり、Q3-Q1の定義に一致しない。",
+      "e": "選択肢を隠しても定義どおりに計算できる。四分位数の取り方を明記したのは流儀の曖昧さを避けるため。",
+      "f": "第2文が全範囲と中央付近の散らばりを区別し、第3文が中心と散らばりを区別する。 初稿のfamilyでは正答が全て整数で、分数表示が常に誤答になる偏りがあったため、このデータの一値を変え、正答にも分数が現れるよう再計算した。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q01",
+    "subject": "math",
+    "grade": 3,
+    "unit": "平方根：根号の外に出す係数",
+    "skill": "平方数の因数の平方根を係数として取り出す",
+    "family_id": "C1-MAT-G3-F01",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "√12をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+    "choices": [
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "correct_answer": "2",
+    "explanation": "根号の中の最大の平方数の因数を見つけ、その平方根を根号の外の係数にする。平方数の因数をそのまま係数にした値は、その因数の平方根を取っていない。根号の中に残る因数を係数にした値は、外に出す数と残す数を取り違えている。次は係数を二乗して根号の中の数に掛け、初めの根号の中の数に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "extract_square_without_root",
+        "reason": "12に含まれる最大の平方数4を、その平方根2にせず外へ出した。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "swap_coefficient_and_radicand",
+        "reason": "残る因数3を外の係数と取り違えた。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "n": 12
+    },
+    "formula": "k=max positive integer with k² dividing n",
+    "oracle": {
+      "kind": "radical_coefficient",
+      "inputs": {
+        "n": 12
+      },
+      "expected": 2
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「2章 平方根／2節 根号をふくむ式の計算」、教科書参照ページ51～62",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "2",
+        "method": "12=4×3。2²×3=12で、3は平方数の因数をもたない。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "根号の中の数を48に変えれば係数4になる。",
+          "result": "設問の根号の中は12で、その数ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を3として同じ√3を残せば表す数は√27になる。",
+          "result": "27は12と異なり、元の根号と等しくない。"
+        }
+      ],
+      "c": "正の係数2を求める条件なので負号の別解はなく、2,4,3は相異なる。",
+      "d": "誤答の係数を用いると残す数の条件を守ったまま元の平方根を表せない。平方数の因数の有無を含めて確認。",
+      "e": "根号の中の因数分解で求める技能。mの条件は既約表示の一意性に必要で、正答値の直接提示ではない。",
+      "f": "第2文で平方根を取る操作の欠落、第3文で係数と根号内の交換を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q02",
+    "subject": "math",
+    "grade": 3,
+    "unit": "平方根：根号の外に出す係数",
+    "skill": "平方数の因数の平方根を係数として取り出す",
+    "family_id": "C1-MAT-G3-F01",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "√45をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+    "choices": [
+      "3",
+      "9",
+      "5"
+    ],
+    "answer": 0,
+    "correct_answer": "3",
+    "explanation": "根号の中の最大の平方数の因数を見つけ、その平方根を根号の外の係数にする。平方数の因数をそのまま係数にした値は、その因数の平方根を取っていない。根号の中に残る因数を係数にした値は、外に出す数と残す数を取り違えている。次は係数を二乗して根号の中の数に掛け、初めの根号の中の数に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "extract_square_without_root",
+        "reason": "45に含まれる最大の平方数9を、その平方根3にせず外へ出した。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "swap_coefficient_and_radicand",
+        "reason": "残る因数5を外の係数と取り違えた。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "n": 45
+    },
+    "formula": "k=max positive integer with k² dividing n",
+    "oracle": {
+      "kind": "radical_coefficient",
+      "inputs": {
+        "n": 45
+      },
+      "expected": 3
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「2章 平方根／2節 根号をふくむ式の計算」、教科書参照ページ51～62",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "3",
+        "method": "45=9×5。3²×5=45で、5は平方数の因数をもたない。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "根号の中の数を405に変えれば係数9になる。",
+          "result": "設問の根号の中は45で、その数ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を5として同じ√5を残せば表す数は√125になる。",
+          "result": "125は45と異なり、元の根号と等しくない。"
+        }
+      ],
+      "c": "正の係数3を求める条件なので負号の別解はなく、3,9,5は相異なる。",
+      "d": "誤答の係数を用いると残す数の条件を守ったまま元の平方根を表せない。平方数の因数の有無を含めて確認。",
+      "e": "根号の中の因数分解で求める技能。mの条件は既約表示の一意性に必要で、正答値の直接提示ではない。",
+      "f": "第2文で平方根を取る操作の欠落、第3文で係数と根号内の交換を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q03",
+    "subject": "math",
+    "grade": 3,
+    "unit": "平方根：根号の外に出す係数",
+    "skill": "平方数の因数の平方根を係数として取り出す",
+    "family_id": "C1-MAT-G3-F01",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "√112をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+    "choices": [
+      "4",
+      "16",
+      "7"
+    ],
+    "answer": 0,
+    "correct_answer": "4",
+    "explanation": "根号の中の最大の平方数の因数を見つけ、その平方根を根号の外の係数にする。平方数の因数をそのまま係数にした値は、その因数の平方根を取っていない。根号の中に残る因数を係数にした値は、外に出す数と残す数を取り違えている。次は係数を二乗して根号の中の数に掛け、初めの根号の中の数に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "extract_square_without_root",
+        "reason": "112に含まれる最大の平方数16を、その平方根4にせず外へ出した。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "swap_coefficient_and_radicand",
+        "reason": "残る因数7を外の係数と取り違えた。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "n": 112
+    },
+    "formula": "k=max positive integer with k² dividing n",
+    "oracle": {
+      "kind": "radical_coefficient",
+      "inputs": {
+        "n": 112
+      },
+      "expected": 4
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「2章 平方根／2節 根号をふくむ式の計算」、教科書参照ページ51～62",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "4",
+        "method": "112=16×7。4²×7=112で、7は平方数の因数をもたない。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "根号の中の数を1792に変えれば係数16になる。",
+          "result": "設問の根号の中は112で、その数ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を7として同じ√7を残せば表す数は√343になる。",
+          "result": "343は112と異なり、元の根号と等しくない。"
+        }
+      ],
+      "c": "正の係数4を求める条件なので負号の別解はなく、4,16,7は相異なる。",
+      "d": "誤答の係数を用いると残す数の条件を守ったまま元の平方根を表せない。平方数の因数の有無を含めて確認。",
+      "e": "根号の中の因数分解で求める技能。mの条件は既約表示の一意性に必要で、正答値の直接提示ではない。",
+      "f": "第2文で平方根を取る操作の欠落、第3文で係数と根号内の交換を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q04",
+    "subject": "math",
+    "grade": 3,
+    "unit": "平方根：根号の外に出す係数",
+    "skill": "平方数の因数の平方根を係数として取り出す",
+    "family_id": "C1-MAT-G3-F01",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "√75をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+    "choices": [
+      "5",
+      "25",
+      "3"
+    ],
+    "answer": 0,
+    "correct_answer": "5",
+    "explanation": "根号の中の最大の平方数の因数を見つけ、その平方根を根号の外の係数にする。平方数の因数をそのまま係数にした値は、その因数の平方根を取っていない。根号の中に残る因数を係数にした値は、外に出す数と残す数を取り違えている。次は係数を二乗して根号の中の数に掛け、初めの根号の中の数に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "extract_square_without_root",
+        "reason": "75に含まれる最大の平方数25を、その平方根5にせず外へ出した。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "swap_coefficient_and_radicand",
+        "reason": "残る因数3を外の係数と取り違えた。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "n": 75
+    },
+    "formula": "k=max positive integer with k² dividing n",
+    "oracle": {
+      "kind": "radical_coefficient",
+      "inputs": {
+        "n": 75
+      },
+      "expected": 5
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「2章 平方根／2節 根号をふくむ式の計算」、教科書参照ページ51～62",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "5",
+        "method": "75=25×3。5²×3=75で、3は平方数の因数をもたない。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "根号の中の数を1875に変えれば係数25になる。",
+          "result": "設問の根号の中は75で、その数ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を3として同じ√3を残せば表す数は√27になる。",
+          "result": "27は75と異なり、元の根号と等しくない。"
+        }
+      ],
+      "c": "正の係数5を求める条件なので負号の別解はなく、5,25,3は相異なる。",
+      "d": "誤答の係数を用いると残す数の条件を守ったまま元の平方根を表せない。平方数の因数の有無を含めて確認。",
+      "e": "根号の中の因数分解で求める技能。mの条件は既約表示の一意性に必要で、正答値の直接提示ではない。",
+      "f": "第2文で平方根を取る操作の欠落、第3文で係数と根号内の交換を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F01-Q05",
+    "subject": "math",
+    "grade": 3,
+    "unit": "平方根：根号の外に出す係数",
+    "skill": "平方数の因数の平方根を係数として取り出す",
+    "family_id": "C1-MAT-G3-F01",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "√252をk√mと表す。ただしk、mは正の整数で、mは1より大きい平方数を因数にもたない。このときkの値はどれか。",
+    "choices": [
+      "6",
+      "36",
+      "7"
+    ],
+    "answer": 0,
+    "correct_answer": "6",
+    "explanation": "根号の中の最大の平方数の因数を見つけ、その平方根を根号の外の係数にする。平方数の因数をそのまま係数にした値は、その因数の平方根を取っていない。根号の中に残る因数を係数にした値は、外に出す数と残す数を取り違えている。次は係数を二乗して根号の中の数に掛け、初めの根号の中の数に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "extract_square_without_root",
+        "reason": "252に含まれる最大の平方数36を、その平方根6にせず外へ出した。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "swap_coefficient_and_radicand",
+        "reason": "残る因数7を外の係数と取り違えた。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "n": 252
+    },
+    "formula": "k=max positive integer with k² dividing n",
+    "oracle": {
+      "kind": "radical_coefficient",
+      "inputs": {
+        "n": 252
+      },
+      "expected": 6
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「2章 平方根／2節 根号をふくむ式の計算」、教科書参照ページ51～62",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "6",
+        "method": "252=36×7。6²×7=252で、7は平方数の因数をもたない。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "根号の中の数を9072に変えれば係数36になる。",
+          "result": "設問の根号の中は252で、その数ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "係数を7として同じ√7を残せば表す数は√343になる。",
+          "result": "343は252と異なり、元の根号と等しくない。"
+        }
+      ],
+      "c": "正の係数6を求める条件なので負号の別解はなく、6,36,7は相異なる。",
+      "d": "誤答の係数を用いると残す数の条件を守ったまま元の平方根を表せない。平方数の因数の有無を含めて確認。",
+      "e": "根号の中の因数分解で求める技能。mの条件は既約表示の一意性に必要で、正答値の直接提示ではない。",
+      "f": "第2文で平方根を取る操作の欠落、第3文で係数と根号内の交換を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q01",
+    "subject": "math",
+    "grade": 3,
+    "unit": "二次方程式：二つの解の比較",
+    "skill": "因数分解して二つの実数解を求め大きい方を選ぶ",
+    "family_id": "C1-MAT-G3-F02",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "二次方程式 x² + 3x - 10 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+    "choices": [
+      "2",
+      "-5",
+      "-3"
+    ],
+    "answer": 0,
+    "correct_answer": "2",
+    "explanation": "定数項が二つの数の積、xの係数の符号を変えた数がその和になるように因数分解し、二つの解のうち大きい方を選ぶ。小さい方の解も方程式を満たすが、問いが指定する大きい方には当たらない。二つの解の和を答えた値は、係数が表す和と個々の解を取り違えている。次は二つの解を両方書いて大小を比べ、選んだ方を元の式に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "choose_smaller_root",
+        "reason": "-5も方程式の解だが、大きい方の解2ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_sum_as_root",
+        "reason": "-3は二つの解の和であって解自体ではない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "sum": -3,
+      "product": -10
+    },
+    "formula": "(sum+sqrt(sum²-4*product))/2",
+    "oracle": {
+      "kind": "quadratic_larger_root",
+      "inputs": {
+        "sum": -3,
+        "product": -10
+      },
+      "expected": 2
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「3章 2次方程式／1節 2次方程式とその解き方」、教科書参照ページ69～84",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "2",
+        "method": "(x-(-5))(x-(2))=0と因数分解し、解-5,2を比較。因数の一方が0になるので、この二つだけが解。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "「小さい方の解」を問えば-5が正しい。",
+          "result": "設問の対象は大きい方に固定されている。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "「二つの解の和」を問えば-3が正しい。",
+          "result": "問いは個々の解であり、-3を代入すると左辺は-10となって0ではない。"
+        }
+      ],
+      "c": "二つの解は-5と2で異なる。和-3はどちらの解とも等しくない。小さい解が正答にならないよう対象を限定。",
+      "d": "誤答の一つは解だが大きい方の条件を満たさず、もう一つは方程式を満たさない。条件と方程式を別に確認。",
+      "e": "方程式を解いて比べるのが意図。係数は解の計算に必要な数で、正答だけの直接記載はない。",
+      "f": "第2文で「方程式の解」と「指定された解」を区別し、第3文で解の和との混同を説明する。 初稿では正の二根とその和を並べ、正答が全問で三候補の中央値になる偏りがあった。family内の根に正負を混在させ、正答が中央の値にも最大の値にもなることを確かめた。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q02",
+    "subject": "math",
+    "grade": 3,
+    "unit": "二次方程式：二つの解の比較",
+    "skill": "因数分解して二つの実数解を求め大きい方を選ぶ",
+    "family_id": "C1-MAT-G3-F02",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "二次方程式 x² - 10x + 21 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+    "choices": [
+      "7",
+      "3",
+      "10"
+    ],
+    "answer": 0,
+    "correct_answer": "7",
+    "explanation": "定数項が二つの数の積、xの係数の符号を変えた数がその和になるように因数分解し、二つの解のうち大きい方を選ぶ。小さい方の解も方程式を満たすが、問いが指定する大きい方には当たらない。二つの解の和を答えた値は、係数が表す和と個々の解を取り違えている。次は二つの解を両方書いて大小を比べ、選んだ方を元の式に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "choose_smaller_root",
+        "reason": "3も方程式の解だが、大きい方の解7ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_sum_as_root",
+        "reason": "10は二つの解の和であって解自体ではない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "sum": 10,
+      "product": 21
+    },
+    "formula": "(sum+sqrt(sum²-4*product))/2",
+    "oracle": {
+      "kind": "quadratic_larger_root",
+      "inputs": {
+        "sum": 10,
+        "product": 21
+      },
+      "expected": 7
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「3章 2次方程式／1節 2次方程式とその解き方」、教科書参照ページ69～84",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "7",
+        "method": "(x-(3))(x-(7))=0と因数分解し、解3,7を比較。因数の一方が0になるので、この二つだけが解。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "「小さい方の解」を問えば3が正しい。",
+          "result": "設問の対象は大きい方に固定されている。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "「二つの解の和」を問えば10が正しい。",
+          "result": "問いは個々の解であり、10を代入すると左辺は21となって0ではない。"
+        }
+      ],
+      "c": "二つの解は3と7で異なる。和10はどちらの解とも等しくない。小さい解が正答にならないよう対象を限定。",
+      "d": "誤答の一つは解だが大きい方の条件を満たさず、もう一つは方程式を満たさない。条件と方程式を別に確認。",
+      "e": "方程式を解いて比べるのが意図。係数は解の計算に必要な数で、正答だけの直接記載はない。",
+      "f": "第2文で「方程式の解」と「指定された解」を区別し、第3文で解の和との混同を説明する。 初稿では正の二根とその和を並べ、正答が全問で三候補の中央値になる偏りがあった。family内の根に正負を混在させ、正答が中央の値にも最大の値にもなることを確かめた。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q03",
+    "subject": "math",
+    "grade": 3,
+    "unit": "二次方程式：二つの解の比較",
+    "skill": "因数分解して二つの実数解を求め大きい方を選ぶ",
+    "family_id": "C1-MAT-G3-F02",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "二次方程式 x² + 9x + 8 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+    "choices": [
+      "-1",
+      "-8",
+      "-9"
+    ],
+    "answer": 0,
+    "correct_answer": "-1",
+    "explanation": "定数項が二つの数の積、xの係数の符号を変えた数がその和になるように因数分解し、二つの解のうち大きい方を選ぶ。小さい方の解も方程式を満たすが、問いが指定する大きい方には当たらない。二つの解の和を答えた値は、係数が表す和と個々の解を取り違えている。次は二つの解を両方書いて大小を比べ、選んだ方を元の式に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "choose_smaller_root",
+        "reason": "-8も方程式の解だが、大きい方の解-1ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_sum_as_root",
+        "reason": "-9は二つの解の和であって解自体ではない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "sum": -9,
+      "product": 8
+    },
+    "formula": "(sum+sqrt(sum²-4*product))/2",
+    "oracle": {
+      "kind": "quadratic_larger_root",
+      "inputs": {
+        "sum": -9,
+        "product": 8
+      },
+      "expected": -1
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「3章 2次方程式／1節 2次方程式とその解き方」、教科書参照ページ69～84",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-1",
+        "method": "(x-(-8))(x-(-1))=0と因数分解し、解-8,-1を比較。因数の一方が0になるので、この二つだけが解。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "「小さい方の解」を問えば-8が正しい。",
+          "result": "設問の対象は大きい方に固定されている。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "「二つの解の和」を問えば-9が正しい。",
+          "result": "問いは個々の解であり、-9を代入すると左辺は8となって0ではない。"
+        }
+      ],
+      "c": "二つの解は-8と-1で異なる。和-9はどちらの解とも等しくない。小さい解が正答にならないよう対象を限定。",
+      "d": "誤答の一つは解だが大きい方の条件を満たさず、もう一つは方程式を満たさない。条件と方程式を別に確認。",
+      "e": "方程式を解いて比べるのが意図。係数は解の計算に必要な数で、正答だけの直接記載はない。",
+      "f": "第2文で「方程式の解」と「指定された解」を区別し、第3文で解の和との混同を説明する。 初稿では正の二根とその和を並べ、正答が全問で三候補の中央値になる偏りがあった。family内の根に正負を混在させ、正答が中央の値にも最大の値にもなることを確かめた。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q04",
+    "subject": "math",
+    "grade": 3,
+    "unit": "二次方程式：二つの解の比較",
+    "skill": "因数分解して二つの実数解を求め大きい方を選ぶ",
+    "family_id": "C1-MAT-G3-F02",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "二次方程式 x² - 13x + 36 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+    "choices": [
+      "9",
+      "4",
+      "13"
+    ],
+    "answer": 0,
+    "correct_answer": "9",
+    "explanation": "定数項が二つの数の積、xの係数の符号を変えた数がその和になるように因数分解し、二つの解のうち大きい方を選ぶ。小さい方の解も方程式を満たすが、問いが指定する大きい方には当たらない。二つの解の和を答えた値は、係数が表す和と個々の解を取り違えている。次は二つの解を両方書いて大小を比べ、選んだ方を元の式に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "choose_smaller_root",
+        "reason": "4も方程式の解だが、大きい方の解9ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_sum_as_root",
+        "reason": "13は二つの解の和であって解自体ではない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "sum": 13,
+      "product": 36
+    },
+    "formula": "(sum+sqrt(sum²-4*product))/2",
+    "oracle": {
+      "kind": "quadratic_larger_root",
+      "inputs": {
+        "sum": 13,
+        "product": 36
+      },
+      "expected": 9
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「3章 2次方程式／1節 2次方程式とその解き方」、教科書参照ページ69～84",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "9",
+        "method": "(x-(4))(x-(9))=0と因数分解し、解4,9を比較。因数の一方が0になるので、この二つだけが解。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "「小さい方の解」を問えば4が正しい。",
+          "result": "設問の対象は大きい方に固定されている。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "「二つの解の和」を問えば13が正しい。",
+          "result": "問いは個々の解であり、13を代入すると左辺は36となって0ではない。"
+        }
+      ],
+      "c": "二つの解は4と9で異なる。和13はどちらの解とも等しくない。小さい解が正答にならないよう対象を限定。",
+      "d": "誤答の一つは解だが大きい方の条件を満たさず、もう一つは方程式を満たさない。条件と方程式を別に確認。",
+      "e": "方程式を解いて比べるのが意図。係数は解の計算に必要な数で、正答だけの直接記載はない。",
+      "f": "第2文で「方程式の解」と「指定された解」を区別し、第3文で解の和との混同を説明する。 初稿では正の二根とその和を並べ、正答が全問で三候補の中央値になる偏りがあった。family内の根に正負を混在させ、正答が中央の値にも最大の値にもなることを確かめた。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F02-Q05",
+    "subject": "math",
+    "grade": 3,
+    "unit": "二次方程式：二つの解の比較",
+    "skill": "因数分解して二つの実数解を求め大きい方を選ぶ",
+    "family_id": "C1-MAT-G3-F02",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "二次方程式 x² - 2x - 24 = 0 の二つの実数解のうち、大きい方の値はどれか。",
+    "choices": [
+      "6",
+      "-4",
+      "2"
+    ],
+    "answer": 0,
+    "correct_answer": "6",
+    "explanation": "定数項が二つの数の積、xの係数の符号を変えた数がその和になるように因数分解し、二つの解のうち大きい方を選ぶ。小さい方の解も方程式を満たすが、問いが指定する大きい方には当たらない。二つの解の和を答えた値は、係数が表す和と個々の解を取り違えている。次は二つの解を両方書いて大小を比べ、選んだ方を元の式に代入して確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "choose_smaller_root",
+        "reason": "-4も方程式の解だが、大きい方の解6ではない。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "use_sum_as_root",
+        "reason": "2は二つの解の和であって解自体ではない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "sum": 2,
+      "product": -24
+    },
+    "formula": "(sum+sqrt(sum²-4*product))/2",
+    "oracle": {
+      "kind": "quadratic_larger_root",
+      "inputs": {
+        "sum": 2,
+        "product": -24
+      },
+      "expected": 6
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「3章 2次方程式／1節 2次方程式とその解き方」、教科書参照ページ69～84",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "6",
+        "method": "(x-(-4))(x-(6))=0と因数分解し、解-4,6を比較。因数の一方が0になるので、この二つだけが解。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "「小さい方の解」を問えば-4が正しい。",
+          "result": "設問の対象は大きい方に固定されている。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "「二つの解の和」を問えば2が正しい。",
+          "result": "問いは個々の解であり、2を代入すると左辺は-24となって0ではない。"
+        }
+      ],
+      "c": "二つの解は-4と6で異なる。和2はどちらの解とも等しくない。小さい解が正答にならないよう対象を限定。",
+      "d": "誤答の一つは解だが大きい方の条件を満たさず、もう一つは方程式を満たさない。条件と方程式を別に確認。",
+      "e": "方程式を解いて比べるのが意図。係数は解の計算に必要な数で、正答だけの直接記載はない。",
+      "f": "第2文で「方程式の解」と「指定された解」を区別し、第3文で解の和との混同を説明する。 初稿では正の二根とその和を並べ、正答が全問で三候補の中央値になる偏りがあった。family内の根に正負を混在させ、正答が中央の値にも最大の値にもなることを確かめた。",
+      "counterexample_found": true,
+      "fixed": true,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q01",
+    "subject": "math",
+    "grade": 3,
+    "unit": "関数y=ax²：区間の変化の割合",
+    "skill": "端点のyの増加量をxの増加量で割る",
+    "family_id": "C1-MAT-G3-F03",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "関数y=2x²で、xが1から4まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "10",
+      "6",
+      "30"
+    ],
+    "answer": 0,
+    "correct_answer": "10",
+    "explanation": "両端のxからそれぞれyを計算し、その増加量をxの増加量で割って区間の変化の割合を求める。xの増加量にaを掛けた値は、二乗した値の差を求める代わりに、xの差を先に取っている。yの増加量だけを答えた値は、xの増加量で割る操作が抜けている。次は端点の座標を表にし、yの差とxの差を同じ向きに引いてから割ったか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_a_times_delta_x",
+        "reason": "2×(4-(1))=6はaにxの増加量を掛けただけ。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_delta_x",
+        "reason": "yの増加量30をxの増加量3で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 2,
+      "x1": 1,
+      "x2": 4
+    },
+    "formula": "a*(x2²-x1²)/(x2-x1)",
+    "oracle": {
+      "kind": "quadratic_average_rate",
+      "inputs": {
+        "a": 2,
+        "x1": 1,
+        "x2": 4
+      },
+      "expected": 10
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「4章 関数y=ax²／2節 性質と調べ方」、教科書参照ページ99～114",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "10",
+        "method": "端点のyは2と32。差30をxの増加量3で割り10。因数分解a(x1+x2)でも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "初めのxが0ならa×xの増加量が変化の割合と一致し得る。",
+          "result": "初めのxは1で0ではなく、実際の端点を使うと6ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xの増加量が1ならyの増加量だけでも同じ数になる。",
+          "result": "実際の増加量は3で1ではない。"
+        }
+      ],
+      "c": "整数10,6,30は相異なる。変化の割合は区間の値として問うため瞬間の傾きとの混同も避ける。",
+      "d": "各誤答をxの増加量で掛け戻しても実際のyの増加量に一致しない。二乗の差を先に作る条件を確認。",
+      "e": "区間と式があれば計算できる技能。グラフの見た目や選択肢長によらず定義から求める。",
+      "f": "第2文でaとxの差だけを使う誤り、第3文で割り忘れを説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q02",
+    "subject": "math",
+    "grade": 3,
+    "unit": "関数y=ax²：区間の変化の割合",
+    "skill": "端点のyの増加量をxの増加量で割る",
+    "family_id": "C1-MAT-G3-F03",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "関数y=3x²で、xが-4から-1まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "-15",
+      "9",
+      "-45"
+    ],
+    "answer": 0,
+    "correct_answer": "-15",
+    "explanation": "両端のxからそれぞれyを計算し、その増加量をxの増加量で割って区間の変化の割合を求める。xの増加量にaを掛けた値は、二乗した値の差を求める代わりに、xの差を先に取っている。yの増加量だけを答えた値は、xの増加量で割る操作が抜けている。次は端点の座標を表にし、yの差とxの差を同じ向きに引いてから割ったか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_a_times_delta_x",
+        "reason": "3×(-1-(-4))=9はaにxの増加量を掛けただけ。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_delta_x",
+        "reason": "yの増加量-45をxの増加量3で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 3,
+      "x1": -4,
+      "x2": -1
+    },
+    "formula": "a*(x2²-x1²)/(x2-x1)",
+    "oracle": {
+      "kind": "quadratic_average_rate",
+      "inputs": {
+        "a": 3,
+        "x1": -4,
+        "x2": -1
+      },
+      "expected": -15
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「4章 関数y=ax²／2節 性質と調べ方」、教科書参照ページ99～114",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-15",
+        "method": "端点のyは48と3。差-45をxの増加量3で割り-15。因数分解a(x1+x2)でも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "初めのxが0ならa×xの増加量が変化の割合と一致し得る。",
+          "result": "初めのxは-4で0ではなく、実際の端点を使うと9ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xの増加量が1ならyの増加量だけでも同じ数になる。",
+          "result": "実際の増加量は3で1ではない。"
+        }
+      ],
+      "c": "整数-15,9,-45は相異なる。変化の割合は区間の値として問うため瞬間の傾きとの混同も避ける。",
+      "d": "各誤答をxの増加量で掛け戻しても実際のyの増加量に一致しない。二乗の差を先に作る条件を確認。",
+      "e": "区間と式があれば計算できる技能。グラフの見た目や選択肢長によらず定義から求める。",
+      "f": "第2文でaとxの差だけを使う誤り、第3文で割り忘れを説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q03",
+    "subject": "math",
+    "grade": 3,
+    "unit": "関数y=ax²：区間の変化の割合",
+    "skill": "端点のyの増加量をxの増加量で割る",
+    "family_id": "C1-MAT-G3-F03",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "関数y=x²で、xが-2から5まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "3",
+      "7",
+      "21"
+    ],
+    "answer": 0,
+    "correct_answer": "3",
+    "explanation": "両端のxからそれぞれyを計算し、その増加量をxの増加量で割って区間の変化の割合を求める。xの増加量にaを掛けた値は、二乗した値の差を求める代わりに、xの差を先に取っている。yの増加量だけを答えた値は、xの増加量で割る操作が抜けている。次は端点の座標を表にし、yの差とxの差を同じ向きに引いてから割ったか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_a_times_delta_x",
+        "reason": "1×(5-(-2))=7はaにxの増加量を掛けただけ。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_delta_x",
+        "reason": "yの増加量21をxの増加量7で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 1,
+      "x1": -2,
+      "x2": 5
+    },
+    "formula": "a*(x2²-x1²)/(x2-x1)",
+    "oracle": {
+      "kind": "quadratic_average_rate",
+      "inputs": {
+        "a": 1,
+        "x1": -2,
+        "x2": 5
+      },
+      "expected": 3
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「4章 関数y=ax²／2節 性質と調べ方」、教科書参照ページ99～114",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "3",
+        "method": "端点のyは4と25。差21をxの増加量7で割り3。因数分解a(x1+x2)でも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "初めのxが0ならa×xの増加量が変化の割合と一致し得る。",
+          "result": "初めのxは-2で0ではなく、実際の端点を使うと7ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xの増加量が1ならyの増加量だけでも同じ数になる。",
+          "result": "実際の増加量は7で1ではない。"
+        }
+      ],
+      "c": "整数3,7,21は相異なる。変化の割合は区間の値として問うため瞬間の傾きとの混同も避ける。",
+      "d": "各誤答をxの増加量で掛け戻しても実際のyの増加量に一致しない。二乗の差を先に作る条件を確認。",
+      "e": "区間と式があれば計算できる技能。グラフの見た目や選択肢長によらず定義から求める。",
+      "f": "第2文でaとxの差だけを使う誤り、第3文で割り忘れを説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q04",
+    "subject": "math",
+    "grade": 3,
+    "unit": "関数y=ax²：区間の変化の割合",
+    "skill": "端点のyの増加量をxの増加量で割る",
+    "family_id": "C1-MAT-G3-F03",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "関数y=-2x²で、xが1から5まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "-12",
+      "-8",
+      "-48"
+    ],
+    "answer": 0,
+    "correct_answer": "-12",
+    "explanation": "両端のxからそれぞれyを計算し、その増加量をxの増加量で割って区間の変化の割合を求める。xの増加量にaを掛けた値は、二乗した値の差を求める代わりに、xの差を先に取っている。yの増加量だけを答えた値は、xの増加量で割る操作が抜けている。次は端点の座標を表にし、yの差とxの差を同じ向きに引いてから割ったか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_a_times_delta_x",
+        "reason": "-2×(5-(1))=-8はaにxの増加量を掛けただけ。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_delta_x",
+        "reason": "yの増加量-48をxの増加量4で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": -2,
+      "x1": 1,
+      "x2": 5
+    },
+    "formula": "a*(x2²-x1²)/(x2-x1)",
+    "oracle": {
+      "kind": "quadratic_average_rate",
+      "inputs": {
+        "a": -2,
+        "x1": 1,
+        "x2": 5
+      },
+      "expected": -12
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「4章 関数y=ax²／2節 性質と調べ方」、教科書参照ページ99～114",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-12",
+        "method": "端点のyは-2と-50。差-48をxの増加量4で割り-12。因数分解a(x1+x2)でも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "初めのxが0ならa×xの増加量が変化の割合と一致し得る。",
+          "result": "初めのxは1で0ではなく、実際の端点を使うと-8ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xの増加量が1ならyの増加量だけでも同じ数になる。",
+          "result": "実際の増加量は4で1ではない。"
+        }
+      ],
+      "c": "整数-12,-8,-48は相異なる。変化の割合は区間の値として問うため瞬間の傾きとの混同も避ける。",
+      "d": "各誤答をxの増加量で掛け戻しても実際のyの増加量に一致しない。二乗の差を先に作る条件を確認。",
+      "e": "区間と式があれば計算できる技能。グラフの見た目や選択肢長によらず定義から求める。",
+      "f": "第2文でaとxの差だけを使う誤り、第3文で割り忘れを説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F03-Q05",
+    "subject": "math",
+    "grade": 3,
+    "unit": "関数y=ax²：区間の変化の割合",
+    "skill": "端点のyの増加量をxの増加量で割る",
+    "family_id": "C1-MAT-G3-F03",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "関数y=4x²で、xが-3から2まで増加するときの変化の割合はどれか。",
+    "choices": [
+      "-4",
+      "20",
+      "-20"
+    ],
+    "answer": 0,
+    "correct_answer": "-4",
+    "explanation": "両端のxからそれぞれyを計算し、その増加量をxの増加量で割って区間の変化の割合を求める。xの増加量にaを掛けた値は、二乗した値の差を求める代わりに、xの差を先に取っている。yの増加量だけを答えた値は、xの増加量で割る操作が抜けている。次は端点の座標を表にし、yの差とxの差を同じ向きに引いてから割ったか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "use_a_times_delta_x",
+        "reason": "4×(2-(-3))=20はaにxの増加量を掛けただけ。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "omit_dividing_delta_x",
+        "reason": "yの増加量-20をxの増加量5で割っていない。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "a": 4,
+      "x1": -3,
+      "x2": 2
+    },
+    "formula": "a*(x2²-x1²)/(x2-x1)",
+    "oracle": {
+      "kind": "quadratic_average_rate",
+      "inputs": {
+        "a": 4,
+        "x1": -3,
+        "x2": 2
+      },
+      "expected": -4
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.2「4章 関数y=ax²／2節 性質と調べ方」、教科書参照ページ99～114",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "-4",
+        "method": "端点のyは36と16。差-20をxの増加量5で割り-4。因数分解a(x1+x2)でも一致。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "初めのxが0ならa×xの増加量が変化の割合と一致し得る。",
+          "result": "初めのxは-3で0ではなく、実際の端点を使うと20ではない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "xの増加量が1ならyの増加量だけでも同じ数になる。",
+          "result": "実際の増加量は5で1ではない。"
+        }
+      ],
+      "c": "整数-4,20,-20は相異なる。変化の割合は区間の値として問うため瞬間の傾きとの混同も避ける。",
+      "d": "各誤答をxの増加量で掛け戻しても実際のyの増加量に一致しない。二乗の差を先に作る条件を確認。",
+      "e": "区間と式があれば計算できる技能。グラフの見た目や選択肢長によらず定義から求める。",
+      "f": "第2文でaとxの差だけを使う誤り、第3文で割り忘れを説明する。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q01",
+    "subject": "math",
+    "grade": 3,
+    "unit": "三平方の定理：他方の辺の長さの二乗",
+    "skill": "斜辺の二乗から既知の直角を挟む辺の二乗を引く",
+    "family_id": "C1-MAT-G3-F04",
+    "variant_index": 1,
+    "type": "choice",
+    "prompt": "直角三角形の斜辺の長さは13 cmで、直角を挟む一方の辺の長さは5 cmである。直角を挟む他方の辺の長さの二乗はどれか。",
+    "choices": [
+      "144 cm²",
+      "194 cm²",
+      "64 cm²"
+    ],
+    "answer": 0,
+    "correct_answer": "144 cm²",
+    "explanation": "直角を挟む二辺の長さの二乗の和が斜辺の長さの二乗に等しいので、既知の辺の二乗を斜辺の二乗から引く。二つの二乗を足した値は、求める辺を斜辺として扱っている。斜辺と既知の辺の長さの差を二乗した値は、長さを先に引いており、二乗の差になっていない。次は求めた二乗の値と既知の辺の二乗を足し、斜辺の二乗に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_squared_lengths_for_leg",
+        "reason": "13²+5²=194は未知辺を斜辺と誤認した計算。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "square_difference_of_lengths",
+        "reason": "(13-5)²=64は二乗の差ではなく差の二乗。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "hypotenuse": 13,
+      "leg": 5
+    },
+    "formula": "hypotenuse²-leg²",
+    "oracle": {
+      "kind": "pythagorean_leg_square",
+      "inputs": {
+        "hypotenuse": 13,
+        "leg": 5
+      },
+      "expected": 144
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.3「7章 三平方の定理／1節 三平方の定理」、教科書参照ページ187～194",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "144 cm²",
+        "method": "求める二乗をtとするとt+25=169。t=144を戻して等号を確認。辺の長さは正で三角形も存在する。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "未知の辺が斜辺で、既知二辺が13 cmと5 cmなら194 cm²になる。",
+          "result": "斜辺は13 cmと明記済みで、未知辺を斜辺に変更できない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "三つの点が一直線に並ぶ長さの関係なら、長い線分から短い線分を引く計算が使える。",
+          "result": "設問は直角三角形で両方の直角を挟む辺が正の長さを持ち、一直線の退化形ではない。"
+        }
+      ],
+      "c": "全選択肢cm²で数値144,194,64は相異なる。求めるのは長さそのものではなくその二乗と明記。",
+      "d": "未知辺の二乗として各誤答を代入すると、既知辺の二乗との和が斜辺の二乗に一致しない。",
+      "e": "二つの長さと直角・斜辺条件から計算する技能。二乗を問うため平方根の表記による消去を生まない。",
+      "f": "第2文が斜辺の取り違え、第3文が二乗の差と差の二乗の混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q02",
+    "subject": "math",
+    "grade": 3,
+    "unit": "三平方の定理：他方の辺の長さの二乗",
+    "skill": "斜辺の二乗から既知の直角を挟む辺の二乗を引く",
+    "family_id": "C1-MAT-G3-F04",
+    "variant_index": 2,
+    "type": "choice",
+    "prompt": "直角三角形の斜辺の長さは17 cmで、直角を挟む一方の辺の長さは8 cmである。直角を挟む他方の辺の長さの二乗はどれか。",
+    "choices": [
+      "225 cm²",
+      "353 cm²",
+      "81 cm²"
+    ],
+    "answer": 0,
+    "correct_answer": "225 cm²",
+    "explanation": "直角を挟む二辺の長さの二乗の和が斜辺の長さの二乗に等しいので、既知の辺の二乗を斜辺の二乗から引く。二つの二乗を足した値は、求める辺を斜辺として扱っている。斜辺と既知の辺の長さの差を二乗した値は、長さを先に引いており、二乗の差になっていない。次は求めた二乗の値と既知の辺の二乗を足し、斜辺の二乗に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_squared_lengths_for_leg",
+        "reason": "17²+8²=353は未知辺を斜辺と誤認した計算。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "square_difference_of_lengths",
+        "reason": "(17-8)²=81は二乗の差ではなく差の二乗。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "hypotenuse": 17,
+      "leg": 8
+    },
+    "formula": "hypotenuse²-leg²",
+    "oracle": {
+      "kind": "pythagorean_leg_square",
+      "inputs": {
+        "hypotenuse": 17,
+        "leg": 8
+      },
+      "expected": 225
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.3「7章 三平方の定理／1節 三平方の定理」、教科書参照ページ187～194",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "225 cm²",
+        "method": "求める二乗をtとするとt+64=289。t=225を戻して等号を確認。辺の長さは正で三角形も存在する。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "未知の辺が斜辺で、既知二辺が17 cmと8 cmなら353 cm²になる。",
+          "result": "斜辺は17 cmと明記済みで、未知辺を斜辺に変更できない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "三つの点が一直線に並ぶ長さの関係なら、長い線分から短い線分を引く計算が使える。",
+          "result": "設問は直角三角形で両方の直角を挟む辺が正の長さを持ち、一直線の退化形ではない。"
+        }
+      ],
+      "c": "全選択肢cm²で数値225,353,81は相異なる。求めるのは長さそのものではなくその二乗と明記。",
+      "d": "未知辺の二乗として各誤答を代入すると、既知辺の二乗との和が斜辺の二乗に一致しない。",
+      "e": "二つの長さと直角・斜辺条件から計算する技能。二乗を問うため平方根の表記による消去を生まない。",
+      "f": "第2文が斜辺の取り違え、第3文が二乗の差と差の二乗の混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q03",
+    "subject": "math",
+    "grade": 3,
+    "unit": "三平方の定理：他方の辺の長さの二乗",
+    "skill": "斜辺の二乗から既知の直角を挟む辺の二乗を引く",
+    "family_id": "C1-MAT-G3-F04",
+    "variant_index": 3,
+    "type": "choice",
+    "prompt": "直角三角形の斜辺の長さは25 cmで、直角を挟む一方の辺の長さは7 cmである。直角を挟む他方の辺の長さの二乗はどれか。",
+    "choices": [
+      "576 cm²",
+      "674 cm²",
+      "324 cm²"
+    ],
+    "answer": 0,
+    "correct_answer": "576 cm²",
+    "explanation": "直角を挟む二辺の長さの二乗の和が斜辺の長さの二乗に等しいので、既知の辺の二乗を斜辺の二乗から引く。二つの二乗を足した値は、求める辺を斜辺として扱っている。斜辺と既知の辺の長さの差を二乗した値は、長さを先に引いており、二乗の差になっていない。次は求めた二乗の値と既知の辺の二乗を足し、斜辺の二乗に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_squared_lengths_for_leg",
+        "reason": "25²+7²=674は未知辺を斜辺と誤認した計算。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "square_difference_of_lengths",
+        "reason": "(25-7)²=324は二乗の差ではなく差の二乗。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "hypotenuse": 25,
+      "leg": 7
+    },
+    "formula": "hypotenuse²-leg²",
+    "oracle": {
+      "kind": "pythagorean_leg_square",
+      "inputs": {
+        "hypotenuse": 25,
+        "leg": 7
+      },
+      "expected": 576
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.3「7章 三平方の定理／1節 三平方の定理」、教科書参照ページ187～194",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "576 cm²",
+        "method": "求める二乗をtとするとt+49=625。t=576を戻して等号を確認。辺の長さは正で三角形も存在する。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "未知の辺が斜辺で、既知二辺が25 cmと7 cmなら674 cm²になる。",
+          "result": "斜辺は25 cmと明記済みで、未知辺を斜辺に変更できない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "三つの点が一直線に並ぶ長さの関係なら、長い線分から短い線分を引く計算が使える。",
+          "result": "設問は直角三角形で両方の直角を挟む辺が正の長さを持ち、一直線の退化形ではない。"
+        }
+      ],
+      "c": "全選択肢cm²で数値576,674,324は相異なる。求めるのは長さそのものではなくその二乗と明記。",
+      "d": "未知辺の二乗として各誤答を代入すると、既知辺の二乗との和が斜辺の二乗に一致しない。",
+      "e": "二つの長さと直角・斜辺条件から計算する技能。二乗を問うため平方根の表記による消去を生まない。",
+      "f": "第2文が斜辺の取り違え、第3文が二乗の差と差の二乗の混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q04",
+    "subject": "math",
+    "grade": 3,
+    "unit": "三平方の定理：他方の辺の長さの二乗",
+    "skill": "斜辺の二乗から既知の直角を挟む辺の二乗を引く",
+    "family_id": "C1-MAT-G3-F04",
+    "variant_index": 4,
+    "type": "choice",
+    "prompt": "直角三角形の斜辺の長さは29 cmで、直角を挟む一方の辺の長さは20 cmである。直角を挟む他方の辺の長さの二乗はどれか。",
+    "choices": [
+      "441 cm²",
+      "1241 cm²",
+      "81 cm²"
+    ],
+    "answer": 0,
+    "correct_answer": "441 cm²",
+    "explanation": "直角を挟む二辺の長さの二乗の和が斜辺の長さの二乗に等しいので、既知の辺の二乗を斜辺の二乗から引く。二つの二乗を足した値は、求める辺を斜辺として扱っている。斜辺と既知の辺の長さの差を二乗した値は、長さを先に引いており、二乗の差になっていない。次は求めた二乗の値と既知の辺の二乗を足し、斜辺の二乗に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_squared_lengths_for_leg",
+        "reason": "29²+20²=1241は未知辺を斜辺と誤認した計算。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "square_difference_of_lengths",
+        "reason": "(29-20)²=81は二乗の差ではなく差の二乗。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "hypotenuse": 29,
+      "leg": 20
+    },
+    "formula": "hypotenuse²-leg²",
+    "oracle": {
+      "kind": "pythagorean_leg_square",
+      "inputs": {
+        "hypotenuse": 29,
+        "leg": 20
+      },
+      "expected": 441
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.3「7章 三平方の定理／1節 三平方の定理」、教科書参照ページ187～194",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "441 cm²",
+        "method": "求める二乗をtとするとt+400=841。t=441を戻して等号を確認。辺の長さは正で三角形も存在する。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "未知の辺が斜辺で、既知二辺が29 cmと20 cmなら1241 cm²になる。",
+          "result": "斜辺は29 cmと明記済みで、未知辺を斜辺に変更できない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "三つの点が一直線に並ぶ長さの関係なら、長い線分から短い線分を引く計算が使える。",
+          "result": "設問は直角三角形で両方の直角を挟む辺が正の長さを持ち、一直線の退化形ではない。"
+        }
+      ],
+      "c": "全選択肢cm²で数値441,1241,81は相異なる。求めるのは長さそのものではなくその二乗と明記。",
+      "d": "未知辺の二乗として各誤答を代入すると、既知辺の二乗との和が斜辺の二乗に一致しない。",
+      "e": "二つの長さと直角・斜辺条件から計算する技能。二乗を問うため平方根の表記による消去を生まない。",
+      "f": "第2文が斜辺の取り違え、第3文が二乗の差と差の二乗の混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  },
+  {
+    "id": "C1-MAT-G3-F04-Q05",
+    "subject": "math",
+    "grade": 3,
+    "unit": "三平方の定理：他方の辺の長さの二乗",
+    "skill": "斜辺の二乗から既知の直角を挟む辺の二乗を引く",
+    "family_id": "C1-MAT-G3-F04",
+    "variant_index": 5,
+    "type": "choice",
+    "prompt": "直角三角形の斜辺の長さは37 cmで、直角を挟む一方の辺の長さは12 cmである。直角を挟む他方の辺の長さの二乗はどれか。",
+    "choices": [
+      "1225 cm²",
+      "1513 cm²",
+      "625 cm²"
+    ],
+    "answer": 0,
+    "correct_answer": "1225 cm²",
+    "explanation": "直角を挟む二辺の長さの二乗の和が斜辺の長さの二乗に等しいので、既知の辺の二乗を斜辺の二乗から引く。二つの二乗を足した値は、求める辺を斜辺として扱っている。斜辺と既知の辺の長さの差を二乗した値は、長さを先に引いており、二乗の差になっていない。次は求めた二乗の値と既知の辺の二乗を足し、斜辺の二乗に戻るか確かめよう。",
+    "misconceptions": [
+      {
+        "choice_index": 1,
+        "tag": "add_squared_lengths_for_leg",
+        "reason": "37²+12²=1513は未知辺を斜辺と誤認した計算。"
+      },
+      {
+        "choice_index": 2,
+        "tag": "square_difference_of_lengths",
+        "reason": "(37-12)²=625は二乗の差ではなく差の二乗。"
+      }
+    ],
+    "semantic_class": "numeric",
+    "family_kind": "numeric_drill",
+    "parameters": {
+      "hypotenuse": 37,
+      "leg": 12
+    },
+    "formula": "hypotenuse²-leg²",
+    "oracle": {
+      "kind": "pythagorean_leg_square",
+      "inputs": {
+        "hypotenuse": 37,
+        "leg": 12
+      },
+      "expected": 1225
+    },
+    "sources": [
+      {
+        "url": "https://ten.tokyo-shoseki.co.jp/text/chu/sugaku/download/documents/R7sugaku_keikaku_3.pdf",
+        "retrieval": "body_obtained",
+        "locator": "3年計画PDF p.3「7章 三平方の定理／1節 三平方の定理」、教科書参照ページ187～194",
+        "scope": "令和7年度用東京書籍の公開年間指導計画で学年・学習内容を確認。数学の採択社は未確認であり、採択教科書との完全対応や個々の数値解答の照合を意味しない。"
+      },
+      {
+        "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2018/05/07/1384661_5_4.pdf",
+        "retrieval": "body_obtained",
+        "locator": "第2章 第3節 数学 第2 各学年の目標及び内容（第3学年）",
+        "scope": "公開本文を取得し数学の学年別内容を参照。今回の数値解答は独立oracleで検証する予定であり、出典に同一問題が掲載されているとの主張ではない。"
+      }
+    ],
+    "status": "unaudited",
+    "claude_audit_status": "not_submitted",
+    "freeze_status": "not_frozen",
+    "self_audit": {
+      "a": {
+        "solved_answer": "1225 cm²",
+        "method": "求める二乗をtとするとt+144=1369。t=1225を戻して等号を確認。辺の長さは正で三角形も存在する。 制作者による再計算であり、答えを知らない独立解答とは扱わない。"
+      },
+      "b": [
+        {
+          "choice_index": 1,
+          "counterexample_attempt": "未知の辺が斜辺で、既知二辺が37 cmと12 cmなら1513 cm²になる。",
+          "result": "斜辺は37 cmと明記済みで、未知辺を斜辺に変更できない。"
+        },
+        {
+          "choice_index": 2,
+          "counterexample_attempt": "三つの点が一直線に並ぶ長さの関係なら、長い線分から短い線分を引く計算が使える。",
+          "result": "設問は直角三角形で両方の直角を挟む辺が正の長さを持ち、一直線の退化形ではない。"
+        }
+      ],
+      "c": "全選択肢cm²で数値1225,1513,625は相異なる。求めるのは長さそのものではなくその二乗と明記。",
+      "d": "未知辺の二乗として各誤答を代入すると、既知辺の二乗との和が斜辺の二乗に一致しない。",
+      "e": "二つの長さと直角・斜辺条件から計算する技能。二乗を問うため平方根の表記による消去を生まない。",
+      "f": "第2文が斜辺の取り違え、第3文が二乗の差と差の二乗の混同を退ける。",
+      "counterexample_found": false,
+      "fixed": false,
+      "remaining_concerns": [
+        "長さそのものや図の読取りではなく、三平方の関係を立式して二乗の値を求める限定的な技能。"
+      ],
+      "method": "ChatGPT adversarial self-check; not Claude audit"
+    }
+  }
+]
