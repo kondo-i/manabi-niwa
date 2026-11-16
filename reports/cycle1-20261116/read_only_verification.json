@@ -1,0 +1,39 @@
+{
+  "source_commit": "d9be032ba3ae2199137798b4203e830e11f778bb",
+  "tracked_files_hashed": 478,
+  "tracked_files_changed_by_default_checks": [],
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/cycle1-20261116/prepare.py",
+        "--blind-results",
+        "reports/cycle1-20261116"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"output_dir\": \"/tmp/manabi-cycle1-prepare-9l206ijl\", \"repository\": \"kondo-i/manabi-niwa\", \"branch\": \"draft/cycle1-20261116\", \"comparison_base\": \"ba1c965789f0c1785b452e0988bcd644e10bb92c\", \"question_count\": 300, \"family_count\": 60, \"sha256_questions\": \"736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b\", \"sample_count\": 142, \"claude_reviewed\": 0, \"app_integration\": false, \"publishing\": false, \"source_inputs_sha256\": {\"japanese.json\": \"984ea85fed949d6b497c64b60c09c553931966a5ccbc23a3b5aae51df3b0f98e\", \"families_japanese.json\": \"b18909094c334dc163d4146a8082e80e209f815e48df046768678da5381e6747\", \"author_changes_japanese.json\": \"8f96518088770b17c640db8eab758b6e8f8b1c94d672e2f6efd0b74cde90b88d\", \"math.json\": \"847410c3e1556651dd8be25fbce2325c5db2bdf2d640eb139aca5154efb36148\", \"families_math.json\": \"69d69d791cf848134f976dce621592f1f842dd7068aad8b20517401d7bc5f1cd\", \"author_changes_math.json\": \"0b36cbfbb73521bfa02cacc639065e54390b92e58ee24a31aaaa2c65ded7623f\", \"english.json\": \"7f5b1a802c874fafad29708f04ddf444493f7053afc9202d1f4ade991badbf6e\", \"families_english.json\": \"6e6d3875b6759f19329ed31707bb4da54a0f4921979199e1f63767a3c0975ee3\", \"author_changes_english.json\": \"210f4cfc0fd3fa63527432fc5764932d2a5ca29666dcf44cd87e2e6e0bec293d\", \"science.json\": \"e2cdaca7923381c2ac93f353b765dd3583e71190ade22e95de5be907daa0d55d\", \"families_science.json\": \"6dfa67ccf183ba747c8e2b19e173be234f9985ff79086bcb01ad122843e81552\", \"author_changes_science.json\": \"58e963b6e5730aca1364dbf37e53b474ca90e57d6dc73738328bcc4a250a6718\", \"social.json\": \"9bcef0dfad278b567c7ab34bb12c11ed9888aff063f0446af58fcf84420cc550\", \"families_social.json\": \"b74a2ea0b5be05a7c12552af446dd0b2aa163185f75160d0697ed157206780cd\", \"author_changes_social.json\": \"5c6b4a72627a259e5ff97a55da9e53d3819718aeb1acba2e3345492dcfff77c1\"}, \"csv_contract\": \"Each nonempty cell is JSON; empty means absent field, null is literal null\"}"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/cycle1-20261116/verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"output_dir\": \"/tmp/manabi-cycle1-verify-buaf1n1y\", \"machine_gate\": \"PASS\", \"counts\": {\"questions\": 300, \"unique_ids\": 300, \"subjects\": {\"japanese\": 60, \"math\": 60, \"english\": 60, \"science\": 60, \"social\": 60}, \"families\": 60, \"grade_subject_cells\": 15, \"questions_per_cell\": [20], \"unique_normalized_prompts\": 300, \"choice_errors\": 0, \"answer_errors\": 0, \"misconception_errors\": 0, \"selected_pending\": 142, \"not_submitted\": 158, \"unaudited\": 300, \"claude_reviewed\": 0}, \"csv\": {\"questions\": {\"rows\": 300, \"columns\": 24, \"json_cells\": 7200, \"absent_field_cells\": 0, \"json_null_cells\": 180, \"empty_string_values\": 0}, \"changes\": {\"rows\": 7200, \"columns\": 5, \"json_cells\": 36000, \"absent_field_cells\": 0, \"json_null_cells\": 180, \"empty_string_values\": 0}, \"full_field_equal\": true}, \"duplicate_metrics\": {\"normalized_exact_groups\": 0, \"near_pairs_3gram_072\": 166, \"near_pairs_cross_family\": 0, \"near_pairs_declared_numeric_drill\": 153, \"number_masked_structure_groups\": 24, \"number_masked_question_count\": 119, \"baseline_question_rows\": 8998, \"baseline_exact_matches\": [], \"baseline_scope\": \"Only normalized exact prompts checked against prior teacher CSV; no full historical semantic audit\"}, \"oracle_checked\": 120, \"oracle_failed\": 0, \"self_audit_recorded\": 300, \"blind_mismatches\": [], \"heuristic_warnings\": [{\"kind\": \"answer_leak_literal\", \"candidate_count\": 22, \"scope\": \"Needs recorded producer contextual review; not Claude verdict\"}, {\"kind\": \"old_definition\", \"candidate_count\": 6, \"scope\": \"Needs recorded producer contextual review; not Claude verdict\"}], \"failures\": []}"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/cycle1-20261116/oracle.py",
+        "data/cycle1-20261116/final/questions.json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"scope\": \"Independent mathematical recomputation and display consistency only; not content approval.\", \"inputs\": [\"data/cycle1-20261116/final/questions.json\"], \"input_sha256\": {\"data/cycle1-20261116/final/questions.json\": \"736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b\"}, \"checked\": 120, \"passed\": 120, \"failed\": 0, \"skipped_non_numeric\": 180, \"error_model_choices_checked\": 240, \"error_model_choices_failed\": 0, \"error_model_unimplemented_questions\": 0, \"unsupported_kinds_fail\": true, \"arithmetic\": \"fractions.Fraction (exact)\"}\nReport: /tmp/manabi-cycle1-oracle-d4tgs_6l/oracle_results.json"
+    }
+  ],
+  "local_main_sha": "c1074a75059a8654e7c7e9c8c12d08e44de962b8",
+  "scope": "Default outputs are temporary; this report was written explicitly after checking"
+}

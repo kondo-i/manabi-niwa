@@ -1,0 +1,19 @@
+{
+  "repository": "kondo-i/manabi-niwa",
+  "branch": "draft/cycle1-20261116",
+  "source_commit": "d9be032ba3ae2199137798b4203e830e11f778bb",
+  "comparison_base": "ba1c965789f0c1785b452e0988bcd644e10bb92c",
+  "questions_sha256": "736b5210a25421a914174673175936b3d5c9de25c013744e305cce523cb4a08b",
+  "note": "The next commit adds audit documents only; source_commit identifies questions and verification code. All questions remain unaudited/not_frozen.",
+  "pack_counts": {
+    "japanese": 30,
+    "math": 28,
+    "english": 28,
+    "science": 28,
+    "social": 28
+  },
+  "claude_reviewed": 0,
+  "unaudited": 300,
+  "app_integration": false,
+  "publishing": false
+}
